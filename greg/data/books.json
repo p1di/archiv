@@ -751,5 +751,3236 @@
         "size": 5548339
       }
     ]
+  },
+  {
+    "id": 4,
+    "band": 4,
+    "title": "4 - Gregs Tagebuch: Ich war's nicht!",
+    "shortTitle": "Ich war's nicht!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-4",
+    "cover": "covers/4.jpg",
+    "chapterCount": 38,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/01%20-%20Kapitel%201%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011337
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/02%20-%20Kapitel%202%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011337
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/03%20-%20Kapitel%203%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011337
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/04%20-%20Kapitel%204%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011361
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/05%20-%20Kapitel%205%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011361
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/06%20-%20Kapitel%206%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011349
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/07%20-%20Kapitel%207%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011337
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/08%20-%20Kapitel%208%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011349
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/09%20-%20Kapitel%209%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011337
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/10%20-%20Kapitel%2010%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/11%20-%20Kapitel%2011%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/12%20-%20Kapitel%2012%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/13%20-%20Kapitel%2013%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/14%20-%20Kapitel%2014%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/15%20-%20Kapitel%2015%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/16%20-%20Kapitel%2016%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/17%20-%20Kapitel%2017%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/18%20-%20Kapitel%2018%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/19%20-%20Kapitel%2019%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011350
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/20%20-%20Kapitel%2020%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/21%20-%20Kapitel%2021%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/22%20-%20Kapitel%2022%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/23%20-%20Kapitel%2023%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011350
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/24%20-%20Kapitel%2024%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/25%20-%20Kapitel%2025%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 26",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/26%20-%20Kapitel%2026%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011350
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 27",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/27%20-%20Kapitel%2027%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 28",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/28%20-%20Kapitel%2028%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 29",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/29%20-%20Kapitel%2029%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 30",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/30%20-%20Kapitel%2030%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 31",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/31%20-%20Kapitel%2031%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 32",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/32%20-%20Kapitel%2032%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 33",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/33%20-%20Kapitel%2033%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 34",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/34%20-%20Kapitel%2034%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011374
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 35",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/35%20-%20Kapitel%2035%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 36",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/36%20-%20Kapitel%2036%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011362
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 37",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-4/37%20-%20Kapitel%2037%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 5011338
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 38",
+        "duration": "00:02:57",
+        "url": "https://archive.org/download/gregs-tagebuch-4/38%20-%20Kapitel%2038%20-%20Folge%204%20Ich%20war%27s%20nicht%21.m4a",
+        "size": 7308828
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "band": 5,
+    "title": "5 - Gregs Tagebuch: Geht's noch?",
+    "shortTitle": "Geht's noch?",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-5",
+    "cover": "covers/5.jpg",
+    "chapterCount": 37,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/01%20-%20Kapitel%201%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079733
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/02%20-%20Kapitel%202%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079733
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/03%20-%20Kapitel%203%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079721
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:02:01",
+        "url": "https://archive.org/download/gregs-tagebuch-5/04%20-%20Kapitel%204%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5123550
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/05%20-%20Kapitel%205%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079721
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/06%20-%20Kapitel%206%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079721
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/07%20-%20Kapitel%207%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079709
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/08%20-%20Kapitel%208%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079733
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/09%20-%20Kapitel%209%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079721
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/10%20-%20Kapitel%2010%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079722
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/11%20-%20Kapitel%2011%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/12%20-%20Kapitel%2012%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/13%20-%20Kapitel%2013%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079722
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/14%20-%20Kapitel%2014%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/15%20-%20Kapitel%2015%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079746
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/16%20-%20Kapitel%2016%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/17%20-%20Kapitel%2017%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/18%20-%20Kapitel%2018%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/19%20-%20Kapitel%2019%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/20%20-%20Kapitel%2020%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/21%20-%20Kapitel%2021%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/22%20-%20Kapitel%2022%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/23%20-%20Kapitel%2023%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079746
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/24%20-%20Kapitel%2024%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/25%20-%20Kapitel%2025%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 26",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/26%20-%20Kapitel%2026%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 27",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/27%20-%20Kapitel%2027%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079722
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 28",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/28%20-%20Kapitel%2028%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 29",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/29%20-%20Kapitel%2029%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 30",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/30%20-%20Kapitel%2030%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079722
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 31",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/31%20-%20Kapitel%2031%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079746
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 32",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/32%20-%20Kapitel%2032%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 33",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/33%20-%20Kapitel%2033%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 34",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/34%20-%20Kapitel%2034%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 35",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/35%20-%20Kapitel%2035%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079734
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 36",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-5/36%20-%20Kapitel%2036%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 5079710
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 37",
+        "duration": "00:03:04",
+        "url": "https://archive.org/download/gregs-tagebuch-5/37%20-%20Kapitel%2037%20-%20Folge%205%20Geht%27s%20noch.m4a",
+        "size": 7644008
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "band": 6,
+    "title": "6 - Gregs Tagebuch: Keine Panik!",
+    "shortTitle": "Keine Panik!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-6",
+    "cover": "covers/6.jpg",
+    "chapterCount": 38,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/01%20-%20Kapitel%201%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022152
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/02%20-%20Kapitel%202%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022140
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/03%20-%20Kapitel%203%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022128
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/04%20-%20Kapitel%204%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022128
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/05%20-%20Kapitel%205%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022128
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/06%20-%20Kapitel%206%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022152
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/07%20-%20Kapitel%207%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022128
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/08%20-%20Kapitel%208%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022140
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/09%20-%20Kapitel%209%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022128
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/10%20-%20Kapitel%2010%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/11%20-%20Kapitel%2011%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/12%20-%20Kapitel%2012%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022141
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/13%20-%20Kapitel%2013%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/14%20-%20Kapitel%2014%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/15%20-%20Kapitel%2015%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/16%20-%20Kapitel%2016%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022141
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/17%20-%20Kapitel%2017%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/18%20-%20Kapitel%2018%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022141
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/19%20-%20Kapitel%2019%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/20%20-%20Kapitel%2020%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/21%20-%20Kapitel%2021%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/22%20-%20Kapitel%2022%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/23%20-%20Kapitel%2023%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/24%20-%20Kapitel%2024%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/25%20-%20Kapitel%2025%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 26",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/26%20-%20Kapitel%2026%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022165
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 27",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/27%20-%20Kapitel%2027%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022141
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 28",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/28%20-%20Kapitel%2028%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 29",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/29%20-%20Kapitel%2029%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 30",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/30%20-%20Kapitel%2030%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 31",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/31%20-%20Kapitel%2031%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 32",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/32%20-%20Kapitel%2032%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022141
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 33",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/33%20-%20Kapitel%2033%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 34",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/34%20-%20Kapitel%2034%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 35",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/35%20-%20Kapitel%2035%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022153
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 36",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/36%20-%20Kapitel%2036%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022165
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 37",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-6/37%20-%20Kapitel%2037%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 5022129
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 38",
+        "duration": "00:03:05",
+        "url": "https://archive.org/download/gregs-tagebuch-6/38%20-%20Kapitel%2038%20-%20Folge%206%20Keine%20Panik%21.m4a",
+        "size": 7621873
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "band": 7,
+    "title": "7 - Gregs Tagebuch: Dumm gelaufen!",
+    "shortTitle": "Dumm gelaufen!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-7",
+    "cover": "covers/7.jpg",
+    "chapterCount": 24,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/1.%20Kapitel%201%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/2.%20Kapitel%202%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/3.%20Kapitel%203%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/4.%20Kapitel%204%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/5.%20Kapitel%205%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/6.%20Kapitel%206%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/7.%20Kapitel%207%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/8.%20Kapitel%208%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/9.%20Kapitel%209%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/10.%20Kapitel%2010%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/11.%20Kapitel%2011%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/12.%20Kapitel%2012%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/13.%20Kapitel%2013%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/14.%20Kapitel%2014%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/15.%20Kapitel%2015%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/16.%20Kapitel%2016%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/17.%20Kapitel%2017%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/18.%20Kapitel%2018%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/19.%20Kapitel%2019%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/20.%20Kapitel%2020%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7364319
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/21.%20Kapitel%2021%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/22.%20Kapitel%2022%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/23.%20Kapitel%2023%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7363274
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-7/24.%20Kapitel%2024%20-%20Folge%207%EF%BC%9A%20Dumm%20gelaufen%21.mp3",
+        "size": 7381038
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "band": 8,
+    "title": "8 - Gregs Tagebuch: Echt übel!",
+    "shortTitle": "Echt übel!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-8",
+    "cover": "covers/8.jpg",
+    "chapterCount": 21,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/1.%20Kapitel%201%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/2.%20Kapitel%202%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/3.%20Kapitel%203%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/4.%20Kapitel%204%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/5.%20Kapitel%205%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/6.%20Kapitel%206%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/7.%20Kapitel%207%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/8.%20Kapitel%208%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/9.%20Kapitel%209%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/10.%20Kapitel%2010%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/11.%20Kapitel%2011%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/12.%20Kapitel%2012%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/13.%20Kapitel%2013%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/14.%20Kapitel%2014%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/15.%20Kapitel%2015%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/16.%20Kapitel%2016%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/17.%20Kapitel%2017%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7391799
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/19.%20Kapitel%2019%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/20.%20Kapitel%2020%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-8/21.%20Kapitel%2021%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 7390754
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:04:47",
+        "url": "https://archive.org/download/gregs-tagebuch-8/22.%20Kapitel%2022%20-%20Folge%208%EF%BC%9A%20Echt%20%C3%BCbel%21.mp3",
+        "size": 11683195
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "band": 9,
+    "title": "9 - Gregs Tagebuch: Böse Falle!",
+    "shortTitle": "Böse Falle!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-9",
+    "cover": "covers/9.jpg",
+    "chapterCount": 25,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%201%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522871
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%202%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522244
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%203%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522244
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%204%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522244
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%205%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522244
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%206%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522244
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%207%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522244
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%208%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522871
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%209%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522244
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2010%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522874
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2011%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2012%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522874
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2013%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2014%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522874
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2015%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2016%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2017%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522874
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2018%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2019%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2020%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2021%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2022%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2023%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522874
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2024%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 4522247
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:04:57",
+        "url": "https://archive.org/download/gregs-tagebuch-9/Kapitel%2025%20-%20Folge%209%EF%BC%9A%20B%C3%B6se%20Falle%21.mp3",
+        "size": 7328425
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "band": 10,
+    "title": "10 - Gregs Tagebuch: So ein Mist!",
+    "shortTitle": "So ein Mist!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-10",
+    "cover": "covers/10.jpg",
+    "chapterCount": 23,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%201%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%202%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514391
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%203%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%204%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%205%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%206%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%207%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%208%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%209%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513764
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2010%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513766
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2011%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513766
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2012%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513766
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2013%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513766
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2014%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513766
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2015%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514393
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2016%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514393
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2017%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514393
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2018%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514393
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2019%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4513766
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2020%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514393
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2021%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514393
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2022%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 4514393
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:04:47",
+        "url": "https://archive.org/download/gregs-tagebuch-10/Kapitel%2023%20-%20Folge%2010%EF%BC%9A%20So%20ein%20Mist%21.mp3",
+        "size": 7071676
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "band": 11,
+    "title": "11 - Gregs Tagebuch: Alles Käse!",
+    "shortTitle": "Alles Käse!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-11",
+    "cover": "covers/11.jpg",
+    "chapterCount": 18,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/1.%20Kapitel%201%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/2.%20Kapitel%202%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/3.%20Kapitel%203%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/4.%20Kapitel%204%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7388423
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/5.%20Kapitel%205%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/6.%20Kapitel%206%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/7.%20Kapitel%207%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/8.%20Kapitel%208%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/9.%20Kapitel%209%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7388423
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/10.%20Kapitel%2010%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/11.%20Kapitel%2011%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/12.%20Kapitel%2012%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7388423
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/13.%20Kapitel%2013%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/14.%20Kapitel%2014%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/15.%20Kapitel%2015%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/16.%20Kapitel%2016%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-11/17.%20Kapitel%2017%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 7389468
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:05:40",
+        "url": "https://archive.org/download/gregs-tagebuch-11/18.%20Kapitel%2018%20-%20Folge%2011%EF%BC%9A%20Alles%20K%C3%A4se%21.mp3",
+        "size": 13797827
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "band": 12,
+    "title": "12 - Gregs Tagebuch: Und tschüss!",
+    "shortTitle": "Und tschüss!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-12",
+    "cover": "covers/12.jpg",
+    "chapterCount": 26,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/1.%20Kapitel%201%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/2.%20Kapitel%202%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/3.%20Kapitel%203%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/4.%20Kapitel%204%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/5.%20Kapitel%205%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/6.%20Kapitel%206%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/7.%20Kapitel%207%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/8.%20Kapitel%208%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/9.%20Kapitel%209%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/10.%20Kapitel%2010%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/11.%20Kapitel%2011%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/12.%20Kapitel%2012%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/13.%20Kapitel%2013%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/14.%20Kapitel%2014%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/15.%20Kapitel%2015%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/16.%20Kapitel%2016%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/17.%20Kapitel%2017%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/18.%20Kapitel%2018%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/19.%20Kapitel%2019%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/20.%20Kapitel%2020%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/21.%20Kapitel%2021%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/22.%20Kapitel%2022%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/23.%20Kapitel%2023%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7383989
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/24.%20Kapitel%2024%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-12/25.%20Kapitel%2025%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 7385034
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 26",
+        "duration": "00:03:52",
+        "url": "https://archive.org/download/gregs-tagebuch-12/26.%20Kapitel%2026%20-%20Folge%2012%EF%BC%9A%20Und%20tsch%C3%BCss%21.mp3",
+        "size": 9479010
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "band": 13,
+    "title": "13 - Gregs Tagebuch: Eiskalt erwischt!",
+    "shortTitle": "Eiskalt erwischt!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-13",
+    "cover": "covers/13.jpg",
+    "chapterCount": 26,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/1.%20Kapitel%201%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/2.%20Kapitel%202%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/3.%20Kapitel%203%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/4.%20Kapitel%204%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/5.%20Kapitel%205%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/6.%20Kapitel%206%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/7.%20Kapitel%207%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/8.%20Kapitel%208%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/9.%20Kapitel%209%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/10.%20Kapitel%2010%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/11.%20Kapitel%2011%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/12.%20Kapitel%2012%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/13.%20Kapitel%2013%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/14.%20Kapitel%2014%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/15.%20Kapitel%2015%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/16.%20Kapitel%2016%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/17.%20Kapitel%2017%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/18.%20Kapitel%2018%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/19.%20Kapitel%2019%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/20.%20Kapitel%2020%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/21.%20Kapitel%2021%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/22.%20Kapitel%2022%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/23.%20Kapitel%2023%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/24.%20Kapitel%2024%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7348766
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-13/25.%20Kapitel%2025%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 7349811
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 26",
+        "duration": "00:04:46",
+        "url": "https://archive.org/download/gregs-tagebuch-13/26.%20Kapitel%2026%20-%20Folge%2013%EF%BC%9A%20Eiskalt%20erwischt%21.mp3",
+        "size": 11575379
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "band": 14,
+    "title": "14 - Gregs Tagebuch: Voll daneben!",
+    "shortTitle": "Voll daneben!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-14",
+    "cover": "covers/14.jpg",
+    "chapterCount": 26,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/1.%20Kapitel%201%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/2.%20Kapitel%202%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/3.%20Kapitel%203%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/4.%20Kapitel%204%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-14/5.%20Kapitel%205%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7464454
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/6.%20Kapitel%206%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/7.%20Kapitel%207%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/8.%20Kapitel%208%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/9.%20Kapitel%209%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/10.%20Kapitel%2010%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/11.%20Kapitel%2011%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/12.%20Kapitel%2012%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/13.%20Kapitel%2013%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/14.%20Kapitel%2014%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/15.%20Kapitel%2015%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/16.%20Kapitel%2016%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/17.%20Kapitel%2017%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/18.%20Kapitel%2018%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/19.%20Kapitel%2019%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/20.%20Kapitel%2020%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/21.%20Kapitel%2021%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7402805
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/22.%20Kapitel%2022%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/23.%20Kapitel%2023%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/24.%20Kapitel%2024%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-14/25.%20Kapitel%2025%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 7403850
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 26",
+        "duration": "00:04:55",
+        "url": "https://archive.org/download/gregs-tagebuch-14/26.%20Kapitel%2026%20-%20Folge%2014%EF%BC%9A%20Voll%20daneben%21.mp3",
+        "size": 12003491
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "band": 15,
+    "title": "15 - Gregs Tagebuch: Halt mal die Luft an!",
+    "shortTitle": "Halt mal die Luft an!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-15",
+    "cover": "covers/15.jpg",
+    "chapterCount": 25,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:01",
+        "url": "https://archive.org/download/gregs-tagebuch-15/1.%20Kapitel%201%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7424802
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/2.%20Kapitel%202%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/3.%20Kapitel%203%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7370467
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/4.%20Kapitel%204%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7370467
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/5.%20Kapitel%205%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/6.%20Kapitel%206%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/7.%20Kapitel%207%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/8.%20Kapitel%208%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7370467
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/9.%20Kapitel%209%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/10.%20Kapitel%2010%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/11.%20Kapitel%2011%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/12.%20Kapitel%2012%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/13.%20Kapitel%2013%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/14.%20Kapitel%2014%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7370467
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/15.%20Kapitel%2015%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/16.%20Kapitel%2016%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7370467
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/17.%20Kapitel%2017%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/18.%20Kapitel%2018%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7370467
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/19.%20Kapitel%2019%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/20.%20Kapitel%2020%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/21.%20Kapitel%2021%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7370467
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/22.%20Kapitel%2022%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/23.%20Kapitel%2023%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-15/24.%20Kapitel%2024%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 7371512
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:03:36",
+        "url": "https://archive.org/download/gregs-tagebuch-15/25.%20Kapitel%2025%20-%20Folge%2015%EF%BC%9A%20Halt%20mal%20die%20Luft%20an%21.mp3",
+        "size": 8796753
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "band": 16,
+    "title": "16 - Gregs Tagebuch: Volltreffer!",
+    "shortTitle": "Volltreffer!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-16",
+    "cover": "covers/16.jpg",
+    "chapterCount": 25,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-16/1.%20Kapitel%201%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7400637
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-16/2.%20Kapitel%202%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7480049
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:07",
+        "url": "https://archive.org/download/gregs-tagebuch-16/3.%20Kapitel%203%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7645143
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:03",
+        "url": "https://archive.org/download/gregs-tagebuch-16/4.%20Kapitel%204%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7522890
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:03",
+        "url": "https://archive.org/download/gregs-tagebuch-16/5.%20Kapitel%205%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7513486
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:07",
+        "url": "https://archive.org/download/gregs-tagebuch-16/6.%20Kapitel%206%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7650367
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-16/7.%20Kapitel%207%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7466465
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:05",
+        "url": "https://archive.org/download/gregs-tagebuch-16/8.%20Kapitel%208%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7588718
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:01",
+        "url": "https://archive.org/download/gregs-tagebuch-16/9.%20Kapitel%209%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7431984
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-16/10.%20Kapitel%2010%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7456016
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-16/11.%20Kapitel%2011%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7625290
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:03",
+        "url": "https://archive.org/download/gregs-tagebuch-16/12.%20Kapitel%2012%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7499902
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-16/13.%20Kapitel%2013%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7623200
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-16/14.%20Kapitel%2014%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7463331
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:01",
+        "url": "https://archive.org/download/gregs-tagebuch-16/15.%20Kapitel%2015%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7419445
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-16/16.%20Kapitel%2016%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7466465
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:04",
+        "url": "https://archive.org/download/gregs-tagebuch-16/17.%20Kapitel%2017%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7543788
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-16/18.%20Kapitel%2018%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7450792
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-16/19.%20Kapitel%2019%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7604392
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:11",
+        "url": "https://archive.org/download/gregs-tagebuch-16/20.%20Kapitel%2020%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7812327
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-16/21.%20Kapitel%2021%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7621110
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:01",
+        "url": "https://archive.org/download/gregs-tagebuch-16/22.%20Kapitel%2022%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7423625
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:07",
+        "url": "https://archive.org/download/gregs-tagebuch-16/23.%20Kapitel%2023%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7661861
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:05",
+        "url": "https://archive.org/download/gregs-tagebuch-16/24.%20Kapitel%2024%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 7602302
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:02:40",
+        "url": "https://archive.org/download/gregs-tagebuch-16/25.%20Kapitel%2025%20-%20Folge%2016%EF%BC%9A%20Volltreffer%21.mp3",
+        "size": 6578302
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "band": 17,
+    "title": "17 - Gregs Tagebuch: Voll aufgedreht!",
+    "shortTitle": "Voll aufgedreht!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-17",
+    "cover": "covers/17.jpg",
+    "chapterCount": 16,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:35",
+        "url": "https://archive.org/download/gregs-tagebuch-17/1.%20Kapitel%201%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 8806954
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:04:47",
+        "url": "https://archive.org/download/gregs-tagebuch-17/2.%20Kapitel%202%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 11673109
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:19",
+        "url": "https://archive.org/download/gregs-tagebuch-17/3.%20Kapitel%203%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 8167477
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:25",
+        "url": "https://archive.org/download/gregs-tagebuch-17/4.%20Kapitel%204%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 8404668
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:45",
+        "url": "https://archive.org/download/gregs-tagebuch-17/5.%20Kapitel%205%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 9215509
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:04:12",
+        "url": "https://archive.org/download/gregs-tagebuch-17/6.%20Kapitel%206%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 10288620
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:40",
+        "url": "https://archive.org/download/gregs-tagebuch-17/7.%20Kapitel%207%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 9015934
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:05:30",
+        "url": "https://archive.org/download/gregs-tagebuch-17/8.%20Kapitel%208%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 13417044
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:05:14",
+        "url": "https://archive.org/download/gregs-tagebuch-17/9.%20Kapitel%209%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 12758758
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:11",
+        "url": "https://archive.org/download/gregs-tagebuch-17/10.%20Kapitel%2010%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 7844603
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:34",
+        "url": "https://archive.org/download/gregs-tagebuch-17/12.%20Kapitel%2012%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 8764113
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:04:28",
+        "url": "https://archive.org/download/gregs-tagebuch-17/13.%20Kapitel%2013%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 10935411
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:45",
+        "url": "https://archive.org/download/gregs-tagebuch-17/14.%20Kapitel%2014%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 9228048
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:04:29",
+        "url": "https://archive.org/download/gregs-tagebuch-17/15.%20Kapitel%2015%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 10973028
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:33",
+        "url": "https://archive.org/download/gregs-tagebuch-17/16.%20Kapitel%2016%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 8745305
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:43",
+        "url": "https://archive.org/download/gregs-tagebuch-17/17.%20Kapitel%2017%20-%20Folge%2017%EF%BC%9A%20Voll%20aufgedreht%21.mp3",
+        "size": 9149681
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "band": 18,
+    "title": "18 - Gregs Tagebuch: Kein Plan von nix",
+    "shortTitle": "Kein Plan von nix",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-18",
+    "cover": "covers/18.jpg",
+    "chapterCount": 23,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:04",
+        "url": "https://archive.org/download/gregs-tagebuch-18/1.%20Kapitel%201%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7586251
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-18/2.%20Kapitel%202%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7500569
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:01",
+        "url": "https://archive.org/download/gregs-tagebuch-18/3.%20Kapitel%203%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7467132
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:01",
+        "url": "https://archive.org/download/gregs-tagebuch-18/4.%20Kapitel%204%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7471312
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-18/5.%20Kapitel%205%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7490120
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:08",
+        "url": "https://archive.org/download/gregs-tagebuch-18/6.%20Kapitel%206%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7742985
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-18/7.%20Kapitel%207%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7670888
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:11",
+        "url": "https://archive.org/download/gregs-tagebuch-18/8.%20Kapitel%208%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7848520
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:04",
+        "url": "https://archive.org/download/gregs-tagebuch-18/9.%20Kapitel%209%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7566398
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:05",
+        "url": "https://archive.org/download/gregs-tagebuch-18/10.%20Kapitel%2010%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7615508
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:05",
+        "url": "https://archive.org/download/gregs-tagebuch-18/11.%20Kapitel%2011%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7632226
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-18/12.%20Kapitel%2012%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7665663
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:10",
+        "url": "https://archive.org/download/gregs-tagebuch-18/13.%20Kapitel%2013%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7805679
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:05",
+        "url": "https://archive.org/download/gregs-tagebuch-18/14.%20Kapitel%2014%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7607149
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:09",
+        "url": "https://archive.org/download/gregs-tagebuch-18/15.%20Kapitel%2015%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7773288
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:11",
+        "url": "https://archive.org/download/gregs-tagebuch-18/17.%20Kapitel%2017%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7866283
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-18/18.%20Kapitel%2018%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7667753
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:04",
+        "url": "https://archive.org/download/gregs-tagebuch-18/19.%20Kapitel%2019%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7578937
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:14",
+        "url": "https://archive.org/download/gregs-tagebuch-18/20.%20Kapitel%2020%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7959279
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:07",
+        "url": "https://archive.org/download/gregs-tagebuch-18/21.%20Kapitel%2021%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7705369
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:03",
+        "url": "https://archive.org/download/gregs-tagebuch-18/22.%20Kapitel%2022%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7541320
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:11",
+        "url": "https://archive.org/download/gregs-tagebuch-18/23.%20Kapitel%2023%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 7872553
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:04:20",
+        "url": "https://archive.org/download/gregs-tagebuch-18/24.%20Kapitel%2024%20-%20Folge%2018%EF%BC%9A%20Kein%20Plan%20von%20nix.mp3",
+        "size": 10616455
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "band": 19,
+    "title": "19 - Gregs Tagebuch: So ein Schlamassel!",
+    "shortTitle": "So ein Schlamassel!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-19",
+    "cover": "covers/19.jpg",
+    "chapterCount": 17,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:14",
+        "url": "https://archive.org/download/gregs-tagebuch-19/1.%20Kapitel%201%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 8011413
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:40",
+        "url": "https://archive.org/download/gregs-tagebuch-19/2.%20Kapitel%202%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 9060490
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:04:00",
+        "url": "https://archive.org/download/gregs-tagebuch-19/3.%20Kapitel%203%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 9849388
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:04:09",
+        "url": "https://archive.org/download/gregs-tagebuch-19/4.%20Kapitel%204%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 10194205
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:05:10",
+        "url": "https://archive.org/download/gregs-tagebuch-19/5.%20Kapitel%205%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 12672703
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:10",
+        "url": "https://archive.org/download/gregs-tagebuch-19/6.%20Kapitel%206%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 7857813
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:38",
+        "url": "https://archive.org/download/gregs-tagebuch-19/7.%20Kapitel%207%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 8990482
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:27",
+        "url": "https://archive.org/download/gregs-tagebuch-19/8.%20Kapitel%208%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 8543266
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:04:02",
+        "url": "https://archive.org/download/gregs-tagebuch-19/9.%20Kapitel%209%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 9951788
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:41",
+        "url": "https://archive.org/download/gregs-tagebuch-19/10.%20Kapitel%2010%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 9096017
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:11",
+        "url": "https://archive.org/download/gregs-tagebuch-19/11.%20Kapitel%2011%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 7907968
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:17",
+        "url": "https://archive.org/download/gregs-tagebuch-19/12.%20Kapitel%2012%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 8134711
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:29",
+        "url": "https://archive.org/download/gregs-tagebuch-19/13.%20Kapitel%2013%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 8625813
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:04:13",
+        "url": "https://archive.org/download/gregs-tagebuch-19/14.%20Kapitel%2014%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 10364523
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:05:18",
+        "url": "https://archive.org/download/gregs-tagebuch-19/15.%20Kapitel%2015%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 12969454
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:54",
+        "url": "https://archive.org/download/gregs-tagebuch-19/16.%20Kapitel%2016%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 9617421
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:05:09",
+        "url": "https://archive.org/download/gregs-tagebuch-19/17.%20Kapitel%2017%20-%20Folge%2019%EF%BC%9A%20So%20ein%20Schlamassel%21.mp3",
+        "size": 12594335
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "band": 20,
+    "title": "20 - Gregs Tagebuch: Bock auf Party?",
+    "shortTitle": "Bock auf Party?",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-20",
+    "cover": "covers/20.jpg",
+    "chapterCount": 22,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:24",
+        "url": "https://archive.org/download/gregs-tagebuch-20/1.%20Kapitel%201%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8405223
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:04",
+        "url": "https://archive.org/download/gregs-tagebuch-20/2.%20Kapitel%202%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7593338
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:11",
+        "url": "https://archive.org/download/gregs-tagebuch-20/3.%20Kapitel%203%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7887999
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-20/4.%20Kapitel%204%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7670660
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:29",
+        "url": "https://archive.org/download/gregs-tagebuch-20/5.%20Kapitel%205%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8596440
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:21",
+        "url": "https://archive.org/download/gregs-tagebuch-20/6.%20Kapitel%206%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8274611
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:08",
+        "url": "https://archive.org/download/gregs-tagebuch-20/7.%20Kapitel%207%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7759476
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:12",
+        "url": "https://archive.org/download/gregs-tagebuch-20/8.%20Kapitel%208%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7891133
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:30",
+        "url": "https://archive.org/download/gregs-tagebuch-20/9.%20Kapitel%209%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8623607
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:31",
+        "url": "https://archive.org/download/gregs-tagebuch-20/10.%20Kapitel%2010%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8655999
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:19",
+        "url": "https://archive.org/download/gregs-tagebuch-20/11.%20Kapitel%2011%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8204603
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:20",
+        "url": "https://archive.org/download/gregs-tagebuch-20/12.%20Kapitel%2012%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8242219
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:06",
+        "url": "https://archive.org/download/gregs-tagebuch-20/13.%20Kapitel%2013%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7689468
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:17",
+        "url": "https://archive.org/download/gregs-tagebuch-20/14.%20Kapitel%2014%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8107427
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:04",
+        "url": "https://archive.org/download/gregs-tagebuch-20/16.%20Kapitel%2016%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7597517
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:03",
+        "url": "https://archive.org/download/gregs-tagebuch-20/17.%20Kapitel%2017%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7539003
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:05",
+        "url": "https://archive.org/download/gregs-tagebuch-20/18.%20Kapitel%2018%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7640358
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:07",
+        "url": "https://archive.org/download/gregs-tagebuch-20/19.%20Kapitel%2019%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7712456
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:09",
+        "url": "https://archive.org/download/gregs-tagebuch-20/20.%20Kapitel%2020%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 7777240
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:37",
+        "url": "https://archive.org/download/gregs-tagebuch-20/22.%20Kapitel%2022%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8897370
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:29",
+        "url": "https://archive.org/download/gregs-tagebuch-20/23.%20Kapitel%2023%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8602709
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:30",
+        "url": "https://archive.org/download/gregs-tagebuch-20/24.%20Kapitel%2024%20-%20Folge%2020%EF%BC%9A%20Bock%20auf%20Party%EF%BC%9F.mp3",
+        "size": 8635101
+      }
+    ]
   }
 ]
