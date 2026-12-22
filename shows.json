@@ -30,5 +30,13 @@
     "status": "active",
     "badge": "49 Folgen",
     "cover": "alf/cover.jpg"
+  },
+  {
+    "id": "greg",
+    "path": "greg",
+    "title": "Gregs Tagebuch",
+    "status": "active",
+    "badge": "2 Bände",
+    "cover": "greg/cover.jpg"
   }
 ]

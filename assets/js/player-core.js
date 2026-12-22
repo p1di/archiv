@@ -779,6 +779,8 @@ class ArchivAudioPlayer {
         showId = 'hp';
       } else if (loc.includes('/alf') || this.showName.toLowerCase().includes('alf')) {
         showId = 'alf';
+      } else if (loc.includes('/greg') || this.showName.toLowerCase().includes('greg')) {
+        showId = 'greg';
       }
 
       const item = {
@@ -865,6 +867,7 @@ class ArchivAudioPlayer {
     if (p.includes('/hp')) return 'hp';
     if (p.includes('/ddf')) return 'ddf';
     if (p.includes('/alf')) return 'alf';
+    if (p.includes('/greg')) return 'greg';
     return 'root';
   }
 

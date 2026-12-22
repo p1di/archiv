@@ -1,0 +1,469 @@
+[
+  {
+    "id": 1,
+    "band": 1,
+    "title": "1 - Gregs Tagebuch: Von Idioten umzingelt!",
+    "shortTitle": "Von Idioten umzingelt!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-1",
+    "cover": "covers/1.jpg",
+    "chapterCount": 25,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%201%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507066
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%202%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507693
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%203%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507066
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%204%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507693
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%205%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507066
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%206%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507693
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%207%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507693
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%208%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507693
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%209%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507066
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2010%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507068
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2011%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2012%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2013%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2014%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507068
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2015%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2016%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2017%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2018%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2019%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507068
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2020%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2021%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2022%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507068
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2023%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:03:00",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2024%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 4507695
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:05:59",
+        "url": "https://archive.org/download/gregs-tagebuch-1/Kapitel%2025%20-%20Folge%201%EF%BC%9A%20Von%20Idioten%20umzingelt%21.mp3",
+        "size": 8807241
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "band": 2,
+    "title": "2 - Gregs Tagebuch: Gibt's Probleme?",
+    "shortTitle": "Gibt's Probleme?",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-2",
+    "cover": "covers/2.jpg",
+    "chapterCount": 38,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/01%20-%20Kapitel%201%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123186
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/02%20-%20Kapitel%202%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123174
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/03%20-%20Kapitel%203%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123174
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/04%20-%20Kapitel%204%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123162
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/05%20-%20Kapitel%205%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123174
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/06%20-%20Kapitel%206%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123198
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/07%20-%20Kapitel%207%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123174
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/08%20-%20Kapitel%208%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123186
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/09%20-%20Kapitel%209%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123162
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/10%20-%20Kapitel%2010%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/11%20-%20Kapitel%2011%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123175
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/12%20-%20Kapitel%2012%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123175
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/13%20-%20Kapitel%2013%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/14%20-%20Kapitel%2014%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/15%20-%20Kapitel%2015%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/16%20-%20Kapitel%2016%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/17%20-%20Kapitel%2017%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/18%20-%20Kapitel%2018%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123175
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/19%20-%20Kapitel%2019%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123175
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/20%20-%20Kapitel%2020%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123175
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/21%20-%20Kapitel%2021%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/22%20-%20Kapitel%2022%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5130649
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/23%20-%20Kapitel%2023%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/24%20-%20Kapitel%2024%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 25",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/25%20-%20Kapitel%2025%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 26",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/26%20-%20Kapitel%2026%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 27",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/27%20-%20Kapitel%2027%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 28",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/28%20-%20Kapitel%2028%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 29",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/29%20-%20Kapitel%2029%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123175
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 30",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/30%20-%20Kapitel%2030%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 31",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/31%20-%20Kapitel%2031%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 32",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/32%20-%20Kapitel%2032%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123175
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 33",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/33%20-%20Kapitel%2033%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 34",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/34%20-%20Kapitel%2034%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 35",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/35%20-%20Kapitel%2035%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 36",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/36%20-%20Kapitel%2036%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123163
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 37",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-2/37%20-%20Kapitel%2037%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5123187
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 38",
+        "duration": "00:02:04",
+        "url": "https://archive.org/download/gregs-tagebuch-2/38%20-%20Kapitel%2038%20-%20Folge%202%20Gibt%27s%20Probleme.m4a",
+        "size": 5286427
+      }
+    ]
+  }
+]

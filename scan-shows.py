@@ -39,7 +39,7 @@ def find_cover(folder_path):
 
 def main():
     shows = []
-    preferred_order = ['ddf', 'hp', 'tkkg', 'alf']
+    preferred_order = ['ddf', 'hp', 'tkkg', 'alf', 'greg']
 
     
     # Load existing shows to preserve badges or custom ordering
