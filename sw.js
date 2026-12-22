@@ -1,5 +1,5 @@
 /* sw.js — Service Worker für das Hörspielarchiv */
-const CACHE_VERSION = 'archiv-shell-v2';
+const CACHE_VERSION = 'archiv-shell-v3';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -57,6 +57,7 @@ const APP_SHELL_ASSETS = [
   './greg/covers/18.jpg',
   './greg/covers/19.jpg',
   './greg/covers/20.jpg',
+  './greg/covers/21.jpg',
   './tkkg/index.html',
   './tkkg/cover.jpg',
   './tkkg/metadata.md'

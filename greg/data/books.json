@@ -3982,5 +3982,179 @@
         "size": 8635101
       }
     ]
+  },
+  {
+    "id": 21,
+    "band": 21,
+    "title": "21 - Gregs Tagebuch: Ach du dickes Ei!",
+    "shortTitle": "Ach du dickes Ei!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-21",
+    "cover": "covers/21.jpg",
+    "chapterCount": 23,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:03:35",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%201%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 20378351
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:03:48",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%202%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 22046116
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:03:56",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%203%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 20725608
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:03:30",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%204%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 19524198
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:03:19",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%205%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 18726774
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:03:08",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%206%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 16913843
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:03:08",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%207%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 15865332
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:03:02",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%208%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 17188372
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:03:33",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%209%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 19991393
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2010%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 18440065
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:03:54",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2011%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 19068301
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2012%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 18360314
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2013%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 18926136
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2014%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 18673647
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2015%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 20572455
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2016%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 21629261
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2017%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 18889631
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2018%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 19567486
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2019%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 16770000
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2020%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 18754919
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2021%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 21541790
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2022%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 20592251
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "",
+        "url": "https://archive.org/download/gregs-tagebuch-21/Kapitel%2023%20-%20Gregs%20Tagebuch%20%26%20Jeff%20Kinney.flac",
+        "size": 17419780
+      }
+    ]
   }
 ]
