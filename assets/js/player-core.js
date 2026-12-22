@@ -9,7 +9,16 @@ class ArchivAudioPlayer {
   constructor(options = {}) {
     this.storageKey = options.storageKey || 'archiv_last_played';
     this.audio = new Audio();
-    this.audio.preload = 'metadata';
+    this.audio.preload = 'auto';
+    this.preloadAudio = new Audio();
+    this.preloadAudio.preload = 'auto';
+    this._preloadedUrl = null;
+    this._onLoadedHandler = null;
+    this._shouldBePlaying = false;
+    this._advancing = false;
+    this._retryCount = 0;
+    this._retryTimer = null;
+    this._maxRetries = 3;
     
     // Restore saved volume
     try {
@@ -46,36 +55,112 @@ class ArchivAudioPlayer {
   setPlaylist(tracks) {
     this.playlist = tracks;
     this.updateNextBtnState();
+    if (this.currentIndex >= 0 && this.isPlaying) {
+      this.preloadNextTrack();
+    }
+  }
+
+  preloadNextTrack() {
+    const nextIdx = this.currentIndex + 1;
+    if (!this.playlist || nextIdx >= this.playlist.length) {
+      this._preloadedUrl = null;
+      return;
+    }
+    const nextTrack = this.playlist[nextIdx];
+    if (!nextTrack || !nextTrack.url || nextTrack.url === this._preloadedUrl) return;
+    try {
+      this._preloadedUrl = nextTrack.url;
+      this.preloadAudio.src = nextTrack.url;
+      this.preloadAudio.load();
+    } catch (_) {}
+  }
+
+  clearRetryTimer() {
+    if (this._retryTimer) {
+      clearTimeout(this._retryTimer);
+      this._retryTimer = null;
+    }
+  }
+
+  scheduleNetworkRetry(reason) {
+    if (!this._shouldBePlaying) return;
+    const track = this.playlist[this.currentIndex];
+    if (!track || !track.url) return;
+    if (this._retryCount >= this._maxRetries) {
+      console.warn('Wiedergabe nach mehreren Versuchen fehlgeschlagen:', reason);
+      return;
+    }
+    const attempt = ++this._retryCount;
+    const delayMs = 1000 * Math.pow(2, attempt - 1); // 1s, 2s, 4s
+    const resumeAt = this.audio.currentTime || 0;
+    this.clearRetryTimer();
+    this._retryTimer = setTimeout(() => {
+      if (!this._shouldBePlaying) return;
+      const activeTrack = this.playlist[this.currentIndex];
+      if (!activeTrack || activeTrack.url !== track.url) return;
+      console.warn(`Versuche Wiedergabe erneut (${attempt}/${this._maxRetries})...`);
+      this.loadTrack(this.currentIndex, true, resumeAt, true);
+    }, delayMs);
   }
 
   initAudioEvents() {
     this.audio.addEventListener('play', () => {
       this.isPlaying = true;
+      this._shouldBePlaying = true;
+      this._advancing = false;
       this.onPlayStateChange(true);
       this.updateMediaSessionState();
       this.updateNowPlayingState(true);
     });
 
+    this.audio.addEventListener('playing', () => {
+      this.isPlaying = true;
+      this._shouldBePlaying = true;
+      this._advancing = false;
+      this._retryCount = 0;
+      this.clearRetryTimer();
+      this.onPlayStateChange(true);
+      this.updateMediaSessionState();
+      this.updateNowPlayingState(true);
+      this.preloadNextTrack();
+    });
+
     this.audio.addEventListener('pause', () => {
       this.isPlaying = false;
+      if (!this._advancing) {
+        this._shouldBePlaying = false;
+        this.clearRetryTimer();
+      }
       this.onPlayStateChange(false);
-      this.updateMediaSessionState();
+      if (!this._advancing) {
+        this.updateMediaSessionState();
+      }
       this.updateNowPlayingState(false);
-      this.saveProgress();
-      this.saveToHistory();
+      this.saveProgress(true);
     });
 
     this.audio.addEventListener('timeupdate', () => {
       if (!this.audio.duration) return;
       this.onTimeUpdate(this.audio.currentTime, this.audio.duration);
       this.updateNowPlayingTime(this.audio.currentTime, this.audio.duration);
-      this.saveProgress();
+      this.saveProgress(false);
       this.updateMediaSessionPosition();
     });
 
     this.audio.addEventListener('ended', () => {
-      this.saveToHistory();
-      this.next();
+      this.saveProgress(true);
+      if (this.currentIndex < this.playlist.length - 1) {
+        this._advancing = true;
+        this._shouldBePlaying = true;
+        this.next();
+      } else {
+        this._advancing = false;
+        this._shouldBePlaying = false;
+        this.isPlaying = false;
+        this.onPlayStateChange(false);
+        this.updateMediaSessionState();
+        this.updateNowPlayingState(false);
+      }
     });
 
     this.audio.addEventListener('volumechange', () => {
@@ -83,7 +168,18 @@ class ArchivAudioPlayer {
     });
 
     this.audio.addEventListener('error', (e) => {
-      console.warn("Audio Fehler:", e);
+      console.warn('Audio Fehler:', e);
+      this.scheduleNetworkRetry('error');
+    });
+
+    window.addEventListener('pagehide', () => {
+      this.saveProgress(true);
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden && this.currentIndex >= 0) {
+        this.saveProgress(true);
+      }
     });
   }
 
@@ -146,31 +242,69 @@ class ArchivAudioPlayer {
     }
   }
 
-  loadTrack(index, autoPlay = true, seekTo = 0) {
+  loadTrack(index, autoPlay = true, seekTo = 0, isRetry = false) {
     if (index < 0 || index >= this.playlist.length) return;
-    
+
+    // Save progress of the chapter we are leaving (unless retrying the same chapter)
+    if (!isRetry && this.currentIndex >= 0 && this.currentIndex !== index) {
+      this.saveProgress(true);
+    }
+
+    if (!isRetry) {
+      this._retryCount = 0;
+    }
+    this.clearRetryTimer();
+
+    if (this._onLoadedHandler) {
+      this.audio.removeEventListener('canplay', this._onLoadedHandler);
+      this.audio.removeEventListener('loadedmetadata', this._onLoadedHandler);
+      this._onLoadedHandler = null;
+    }
+
     this.currentIndex = index;
     const track = this.playlist[index];
-    
+    this._shouldBePlaying = !!autoPlay;
+
     this.audio.src = track.url;
     this.audio.playbackRate = this.speed;
-    
+
     this.updateMediaSessionMetadata(track);
+    if (autoPlay && 'mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = 'playing';
+    }
     this.updateNowPlayingTrack(track);
     this.onTrackChange(track, index);
-    
+
     const onLoaded = () => {
-      if (seekTo > 0 && seekTo < this.audio.duration) {
-        this.audio.currentTime = seekTo;
+      if (this._onLoadedHandler === onLoaded) {
+        this.audio.removeEventListener('canplay', onLoaded);
+        this.audio.removeEventListener('loadedmetadata', onLoaded);
+        this._onLoadedHandler = null;
       }
+      if (seekTo > 0 && this.audio.duration && seekTo < this.audio.duration) {
+        try {
+          this.audio.currentTime = seekTo;
+        } catch (_) {}
+      }
+      this.updateMediaSessionPosition();
       if (autoPlay) {
         this.play();
       }
-      this.audio.removeEventListener('canplay', onLoaded);
     };
-    
+
+    this._onLoadedHandler = onLoaded;
     this.audio.addEventListener('canplay', onLoaded);
+    this.audio.addEventListener('loadedmetadata', onLoaded);
     this.audio.load();
+
+    // Kick off play immediately when starting from 0 so iOS/Android keep background audio alive
+    if (autoPlay && seekTo <= 0) {
+      this.play();
+    }
+
+    if (autoPlay) {
+      this.preloadNextTrack();
+    }
   }
 
   play() {
@@ -178,12 +312,26 @@ class ArchivAudioPlayer {
       this.loadTrack(0, true);
       return;
     }
-    this.audio.play().catch(err => {
-      console.warn("Wiedergabe erfordert Benutzerinteraktion:", err);
-    });
+    this._shouldBePlaying = true;
+    const playPromise = this.audio.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(err => {
+        if (err && err.name === 'AbortError') return;
+        if (err && err.name === 'NotAllowedError') {
+          this._shouldBePlaying = false;
+          console.warn('Wiedergabe erfordert Benutzerinteraktion:', err);
+          return;
+        }
+        console.warn('Wiedergabe unterbrochen:', err);
+        this.scheduleNetworkRetry(err && err.name);
+      });
+    }
   }
 
   pause() {
+    this._shouldBePlaying = false;
+    this._advancing = false;
+    this.clearRetryTimer();
     this.audio.pause();
   }
 
@@ -744,7 +892,7 @@ class ArchivAudioPlayer {
     nextBtn.style.pointerEvents = hasNext ? 'auto' : 'none';
   }
 
-  saveProgress() {
+  saveProgress(forceHistory = false) {
     if (this.currentIndex < 0) return;
     const now = Date.now();
     try {
@@ -756,8 +904,9 @@ class ArchivAudioPlayer {
       localStorage.setItem(this.storageKey, JSON.stringify(state));
     } catch (e) {}
 
-    // Throttle history save to once every 4 seconds during active playback
-    if (!this._lastHistorySave || now - this._lastHistorySave > 4000) {
+    // Throttle history save to once every 4 seconds during active playback,
+    // unless explicitly forced (pause, pagehide, chapter change, ended).
+    if (forceHistory || !this._lastHistorySave || now - this._lastHistorySave > 4000) {
       this._lastHistorySave = now;
       this.saveToHistory();
     }

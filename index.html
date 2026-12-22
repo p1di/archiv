@@ -11,9 +11,114 @@
   <title>Hörspielarchiv</title>
   
   <link rel="stylesheet" href="assets/css/app.css">
-  
-  <!-- Minimalist Vector Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4f4f6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 18v-6a9 9 0 0 1 18 0v6'%3E%3C/path%3E%3Cpath d='M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z'%3E%3C/path%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <script src="assets/js/pwa.js" data-sw="./sw.js" defer></script>
+  <style>
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .install-header-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-light);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .install-header-btn:hover {
+      background: var(--surface-hover);
+    }
+    .install-header-btn:active {
+      transform: scale(0.96);
+    }
+    .install-header-btn.hidden {
+      display: none;
+    }
+    .install-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .install-tab {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .install-tab.active {
+      background: #ffffff;
+      color: #09090b;
+      border-color: #ffffff;
+    }
+    .install-steps {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .install-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+    }
+    .install-step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #09090b;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .install-step-text {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: var(--text);
+    }
+    .install-step-text span {
+      color: var(--text-muted);
+      display: block;
+      font-size: 0.82rem;
+      margin-top: 2px;
+    }
+    .install-tip {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+  </style>
 </head>
 <body>
 
@@ -27,7 +132,17 @@
         </svg>
         <span>Hörspielarchiv</span>
       </a>
-      <span class="brand-badge" id="shows-count-badge">Lade...</span>
+      <div class="header-actions">
+        <button id="openInstallBtn" type="button" class="install-header-btn" title="Als App installieren">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>App</span>
+        </button>
+        <span class="brand-badge" id="shows-count-badge">Lade...</span>
+      </div>
     </div>
   </header>
 
@@ -137,6 +252,99 @@
       <div class="modal-actions" style="flex-wrap: wrap;">
         <button id="infoModalDismissBtn" type="button" class="btn-secondary">Nicht mehr anzeigen</button>
         <button id="infoModalOkBtn" type="button" class="btn-primary">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Install as App (PWA) Tutorial Modal -->
+  <div id="installModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="installModalTitle" class="modal-title">Als App speichern</h2>
+          <p style="margin-top:4px; font-size:0.86rem; color:var(--text-muted);">Kostenlos &amp; ohne App Store – direkt auf deinem Startbildschirm.</p>
+        </div>
+        <button id="installModalClose" class="modal-close" aria-label="Schließen">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="install-tabs" role="tablist">
+          <button id="tabAndroid" type="button" class="install-tab active" role="tab" aria-selected="true">Android (Chrome)</button>
+          <button id="tabIOS" type="button" class="install-tab" role="tab" aria-selected="false">iPhone / iPad (Safari)</button>
+        </div>
+
+        <div id="panelAndroid">
+          <ol class="install-steps">
+            <li class="install-step">
+              <div class="install-step-num">1</div>
+              <div class="install-step-text">
+                <strong>Menü öffnen</strong>
+                <span>Tippe oben rechts in Chrome auf die <strong>drei Punkte (⋮)</strong>.</span>
+              </div>
+            </li>
+            <li class="install-step">
+              <div class="install-step-num">2</div>
+              <div class="install-step-text">
+                <strong>„App installieren“ wählen</strong>
+                <span>Falls dort <em>„Zum Startbildschirm hinzufügen“</em> steht, tippe einfach darauf.</span>
+              </div>
+            </li>
+            <li class="install-step">
+              <div class="install-step-num">3</div>
+              <div class="install-step-text">
+                <strong>Mit „Installieren“ bestätigen</strong>
+                <span>Fertig! Das Kopfhörer-Symbol erscheint jetzt wie eine normale App auf deinem Handy.</span>
+              </div>
+            </li>
+          </ol>
+          <div class="install-tip">
+            Tipp: Wenn unten ein Button <strong>„Jetzt installieren“</strong> erscheint, reicht ein einziger Tipp darauf.
+          </div>
+        </div>
+
+        <div id="panelIOS" style="display: none;">
+          <ol class="install-steps">
+            <li class="install-step">
+              <div class="install-step-num">1</div>
+              <div class="install-step-text">
+                <strong>Seite in Safari öffnen</strong>
+                <span>Wichtig: Nicht im Browser von WhatsApp, Instagram oder Chrome öffnen, sondern direkt in <strong>Safari</strong>.</span>
+              </div>
+            </li>
+            <li class="install-step">
+              <div class="install-step-num">2</div>
+              <div class="install-step-text">
+                <strong>Auf „Teilen“ tippen</strong>
+                <span>Unten in der Mitte auf das <strong>Quadrat mit dem Pfeil nach oben</strong> tippen.</span>
+              </div>
+            </li>
+            <li class="install-step">
+              <div class="install-step-num">3</div>
+              <div class="install-step-text">
+                <strong>„Zum Home-Bildschirm“ wählen</strong>
+                <span>Im Menü etwas nach unten scrollen und diesen Punkt antippen.</span>
+              </div>
+            </li>
+            <li class="install-step">
+              <div class="install-step-num">4</div>
+              <div class="install-step-text">
+                <strong>Oben rechts „Hinzufügen“ drücken</strong>
+                <span>Fertig! Ab sofort öffnet sich das Hörspielarchiv im Vollbild wie eine echte App.</span>
+              </div>
+            </li>
+          </ol>
+          <div class="install-tip">
+            Gut zu wissen: Als App auf dem Home-Bildschirm laufen die Kapitel im Hintergrund und bei gesperrtem Bildschirm deutlich zuverlässiger weiter.
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions" style="flex-wrap: wrap;">
+        <button id="installNativeBtn" type="button" class="btn-primary" style="display: none;">Jetzt installieren</button>
+        <button id="installModalDoneBtn" type="button" class="btn-secondary" style="flex: 1;">Verstanden</button>
       </div>
     </div>
   </div>
@@ -475,11 +683,76 @@
       });
     }
 
+    // Install as App (PWA) Tutorial Modal
+    function initInstallModal() {
+      const openBtn = document.getElementById('openInstallBtn');
+      const modal = document.getElementById('installModal');
+      const closeBtn = document.getElementById('installModalClose');
+      const doneBtn = document.getElementById('installModalDoneBtn');
+      const nativeBtn = document.getElementById('installNativeBtn');
+      const tabAndroid = document.getElementById('tabAndroid');
+      const tabIOS = document.getElementById('tabIOS');
+      const panelAndroid = document.getElementById('panelAndroid');
+      const panelIOS = document.getElementById('panelIOS');
+      if (!openBtn || !modal) return;
+
+      const selectTab = (platform) => {
+        const isIosTab = platform === 'ios';
+        tabAndroid.classList.toggle('active', !isIosTab);
+        tabAndroid.setAttribute('aria-selected', String(!isIosTab));
+        tabIOS.classList.toggle('active', isIosTab);
+        tabIOS.setAttribute('aria-selected', String(isIosTab));
+        panelAndroid.style.display = isIosTab ? 'none' : 'block';
+        panelIOS.style.display = isIosTab ? 'block' : 'none';
+      };
+
+      const syncInstallUI = () => {
+        const pwa = window.ArchivPWA;
+        const standalone = pwa ? pwa.isStandalone() : false;
+        openBtn.classList.toggle('hidden', standalone);
+        if (nativeBtn) {
+          nativeBtn.style.display = pwa && pwa.canPrompt() && !standalone ? 'inline-flex' : 'none';
+        }
+      };
+
+      const isIOSDevice = /iphone|ipad|ipod/i.test(navigator.userAgent);
+      selectTab(isIOSDevice ? 'ios' : 'android');
+      syncInstallUI();
+
+      openBtn.addEventListener('click', () => {
+        syncInstallUI();
+        modal.classList.add('active');
+      });
+      const closeInstall = () => modal.classList.remove('active');
+      closeBtn.addEventListener('click', closeInstall);
+      doneBtn.addEventListener('click', closeInstall);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeInstall();
+      });
+      tabAndroid.addEventListener('click', () => selectTab('android'));
+      tabIOS.addEventListener('click', () => selectTab('ios'));
+
+      nativeBtn.addEventListener('click', async () => {
+        if (window.ArchivPWA && window.ArchivPWA.canPrompt()) {
+          const accepted = await window.ArchivPWA.promptInstall();
+          if (accepted) closeInstall();
+          syncInstallUI();
+        }
+      });
+
+      window.addEventListener('archiv_install_available', syncInstallUI);
+      window.addEventListener('archiv_app_installed', () => {
+        syncInstallUI();
+        closeInstall();
+      });
+    }
+
     // Init
     updateGreeting();
     fetchShowList();
     renderHistorySection();
     initInfoModal();
+    initInstallModal();
   </script>
 </body>
 </html>
