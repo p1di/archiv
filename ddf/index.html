@@ -13,14 +13,51 @@
   <link rel="stylesheet" href="../assets/css/app.css">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4f4f6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 18v-6a9 9 0 0 1 18 0v6'%3E%3C/path%3E%3Cpath d='M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z'%3E%3C/path%3E%3C/svg%3E">
   <style>
-    .track-item-cover {
+    .track-item-cover-wrap {
       width: 40px;
       height: 40px;
       border-radius: var(--radius-sm);
-      object-fit: cover;
+      overflow: hidden;
       flex-shrink: 0;
+      background: linear-gradient(90deg, rgba(255,255,255,0.04) 25%, rgba(255,255,255,0.11) 50%, rgba(255,255,255,0.04) 75%);
+      background-size: 200% 100%;
+      animation: ddf-shimmer 1.4s ease-in-out infinite;
+      border: 1px solid var(--border);
+    }
+    .track-item-cover-wrap.loaded {
+      animation: none;
+      background: var(--surface);
+    }
+    .track-item-cover {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .track-item-cover.loaded {
+      opacity: 1;
+    }
+    .ddf-skeleton-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
       background: var(--surface);
       border: 1px solid var(--border);
+      pointer-events: none;
+    }
+    .ddf-skeleton-line {
+      border-radius: 6px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.04) 25%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.04) 75%);
+      background-size: 200% 100%;
+      animation: ddf-shimmer 1.4s ease-in-out infinite;
+    }
+    @keyframes ddf-shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
     }
     .parts-modal {
       position: fixed;
@@ -135,9 +172,11 @@
 
     <!-- Episodes List -->
     <div id="ddfList" class="track-list">
-      <div class="empty-state">
-        <div class="empty-title">Lade Folgen...</div>
-      </div>
+      <div class="ddf-skeleton-row"><div class="track-item-cover-wrap"></div><div class="track-info" style="display:flex;flex-direction:column;gap:8px;"><div class="ddf-skeleton-line" style="height:14px;width:58%;"></div><div class="ddf-skeleton-line" style="height:11px;width:36%;"></div></div></div>
+      <div class="ddf-skeleton-row"><div class="track-item-cover-wrap"></div><div class="track-info" style="display:flex;flex-direction:column;gap:8px;"><div class="ddf-skeleton-line" style="height:14px;width:70%;"></div><div class="ddf-skeleton-line" style="height:11px;width:42%;"></div></div></div>
+      <div class="ddf-skeleton-row"><div class="track-item-cover-wrap"></div><div class="track-info" style="display:flex;flex-direction:column;gap:8px;"><div class="ddf-skeleton-line" style="height:14px;width:50%;"></div><div class="ddf-skeleton-line" style="height:11px;width:30%;"></div></div></div>
+      <div class="ddf-skeleton-row"><div class="track-item-cover-wrap"></div><div class="track-info" style="display:flex;flex-direction:column;gap:8px;"><div class="ddf-skeleton-line" style="height:14px;width:64%;"></div><div class="ddf-skeleton-line" style="height:11px;width:38%;"></div></div></div>
+      <div class="ddf-skeleton-row"><div class="track-item-cover-wrap"></div><div class="track-info" style="display:flex;flex-direction:column;gap:8px;"><div class="ddf-skeleton-line" style="height:14px;width:55%;"></div><div class="ddf-skeleton-line" style="height:11px;width:34%;"></div></div></div>
     </div>
 
   </main>
@@ -419,8 +458,112 @@
       document.getElementById('ddfClear').classList.remove('visible');
     }
 
+    // Throttled viewport-based cover loader (max 5 fetches/sec)
+    const MAX_COVERS_PER_SEC = 5;
+    let coverObserver = null;
+    let coverQueue = [];
+    let coverFetchTimestamps = [];
+    let coverQueueTimer = null;
+
+    function resetCoverLoader() {
+      if (coverObserver) {
+        coverObserver.disconnect();
+        coverObserver = null;
+      }
+      if (coverQueueTimer) {
+        clearTimeout(coverQueueTimer);
+        coverQueueTimer = null;
+      }
+      coverQueue = [];
+    }
+
+    function markCoverLoaded(img) {
+      img.classList.add('loaded');
+      const wrap = img.closest('.track-item-cover-wrap');
+      if (wrap) wrap.classList.add('loaded');
+    }
+
+    function startCoverFetch(img) {
+      if (!img || img.dataset.loading === '1' || img.dataset.loaded === '1') return;
+      const src = img.dataset.src;
+      if (!src) {
+        markCoverLoaded(img);
+        return;
+      }
+      img.dataset.loading = '1';
+      img.onload = () => {
+        img.dataset.loaded = '1';
+        markCoverLoaded(img);
+      };
+      img.onerror = () => {
+        if (img.dataset.fallbackUsed === '1') {
+          img.dataset.loaded = '1';
+          markCoverLoaded(img);
+          return;
+        }
+        img.dataset.fallbackUsed = '1';
+        img.src = 'cover.png';
+      };
+      img.src = src;
+    }
+
+    function processCoverQueue() {
+      if (coverQueueTimer) {
+        clearTimeout(coverQueueTimer);
+        coverQueueTimer = null;
+      }
+      const now = Date.now();
+      coverFetchTimestamps = coverFetchTimestamps.filter(t => now - t < 1000);
+
+      while (coverQueue.length > 0 && coverFetchTimestamps.length < MAX_COVERS_PER_SEC) {
+        const img = coverQueue.shift();
+        if (!img || !img.isConnected || img.dataset.loading === '1' || img.dataset.loaded === '1') {
+          continue;
+        }
+        coverFetchTimestamps.push(Date.now());
+        startCoverFetch(img);
+      }
+
+      if (coverQueue.length > 0) {
+        const oldest = coverFetchTimestamps[0] || now;
+        const waitMs = Math.max(200, 1000 - (Date.now() - oldest) + 10);
+        coverQueueTimer = setTimeout(processCoverQueue, waitMs);
+      }
+    }
+
+    function observeLazyCovers(container) {
+      resetCoverLoader();
+      const imgs = container.querySelectorAll('img.track-item-cover[data-src]');
+      if (imgs.length === 0) return;
+
+      if (!('IntersectionObserver' in window)) {
+        imgs.forEach(img => coverQueue.push(img));
+        processCoverQueue();
+        return;
+      }
+
+      coverObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          const img = entry.target;
+          if (entry.isIntersecting) {
+            if (img.dataset.loading !== '1' && img.dataset.loaded !== '1' && !coverQueue.includes(img)) {
+              coverQueue.push(img);
+            }
+          } else {
+            // Skip covers the user already scrolled past before fetch started
+            const idx = coverQueue.indexOf(img);
+            if (idx !== -1) coverQueue.splice(idx, 1);
+          }
+        });
+        processCoverQueue();
+      }, { rootMargin: '120px 0px' });
+
+      imgs.forEach(img => coverObserver.observe(img));
+    }
+
     function renderList(list) {
       const container = document.getElementById('ddfList');
+      resetCoverLoader();
       container.innerHTML = '';
 
       if (list.length === 0) {
@@ -450,7 +593,9 @@
         const coverSrc = ep.cover || 'cover.png';
 
         item.innerHTML = `
-          <img src="${coverSrc}" class="track-item-cover" alt="Cover" onerror="this.src='cover.png'">
+          <div class="track-item-cover-wrap">
+            <img data-src="${coverSrc}" class="track-item-cover" alt="Cover" decoding="async">
+          </div>
           <div class="track-info">
             <div class="track-title">${ep.numStr ? ep.numStr + ': ' : ''}${ep.title}</div>
             <div class="track-sub">${subText}</div>
@@ -472,6 +617,8 @@
 
         container.appendChild(item);
       });
+
+      observeLazyCovers(container);
 
       if (activeEpisode) {
         highlightActiveTrack(activeEpisode.id);
