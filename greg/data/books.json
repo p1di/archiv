@@ -465,5 +465,186 @@
         "size": 5286427
       }
     ]
+  },
+  {
+    "id": 3,
+    "band": 3,
+    "title": "3 - Gregs Tagebuch: Jetzt reicht's!",
+    "shortTitle": "Jetzt reicht's!",
+    "author": "Jeff Kinney",
+    "narrator": "Nick Romeo Reimann",
+    "archiveUrl": "https://archive.org/details/gregs-tagebuch-3",
+    "cover": "covers/3.jpg",
+    "chapterCount": 24,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Kapitel 1",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/01%20-%20Kapitel%201%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103377
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 2",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/02%20-%20Kapitel%202%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103389
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 3",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/03%20-%20Kapitel%203%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103377
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 4",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/04%20-%20Kapitel%204%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103365
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 5",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/05%20-%20Kapitel%205%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103389
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 6",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/06%20-%20Kapitel%206%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103389
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 7",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/07%20-%20Kapitel%207%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103365
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 8",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/08%20-%20Kapitel%208%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103365
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 9",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/09%20-%20Kapitel%209%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103365
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 10",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/10%20-%20Kapitel%2010%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103378
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 11",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/11%20-%20Kapitel%2011%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103366
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 12",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/12%20-%20Kapitel%2012%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103402
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 13",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/13%20-%20Kapitel%2013%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103378
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 14",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/14%20-%20Kapitel%2014%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103366
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 15",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/15%20-%20Kapitel%2015%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103366
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 16",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/16%20-%20Kapitel%2016%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103366
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 17",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/17%20-%20Kapitel%2017%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103402
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 18",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/18%20-%20Kapitel%2018%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103366
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 19",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/19%20-%20Kapitel%2019%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103390
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 20",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/20%20-%20Kapitel%2020%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103366
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 21",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/21%20-%20Kapitel%2021%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103366
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 22",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/22%20-%20Kapitel%2022%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103378
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 23",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/23%20-%20Kapitel%2023%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103390
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 24",
+        "duration": "00:02:00",
+        "url": "https://archive.org/download/gregs-tagebuch-3/24%20-%20Kapitel%2024%20-%20Folge%203%20Jetzt%20reicht%27s%21.m4a",
+        "size": 5103390
+      }
+    ]
   }
 ]
