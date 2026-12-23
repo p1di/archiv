@@ -133,6 +133,12 @@
         <span>Hörspielarchiv</span>
       </a>
       <div class="header-actions">
+        <button id="openDownloadsBtn" type="button" class="install-header-btn" title="Offline-Downloads verwalten">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span id="downloadsBtnLabel">Downloads</span>
+        </button>
         <button id="openInstallBtn" type="button" class="install-header-btn" title="Als App installieren">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -349,6 +355,32 @@
     </div>
   </div>
 
+  <!-- Offline Downloads Manager Modal -->
+  <div id="downloadsModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="downloadsModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="downloadsModalTitle" class="modal-title">Offline-Downloads</h2>
+          <p id="downloadsStorageInfo" style="margin-top:4px; font-size:0.86rem; color:var(--text-muted);">Lade Speicherplatz…</p>
+        </div>
+        <button id="downloadsModalClose" class="modal-close" aria-label="Schließen">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="downloadsListContainer" style="max-height:55vh; overflow-y:auto;">
+        <p>Noch keine Folgen oder Bände offline gespeichert.</p>
+      </div>
+      <div class="modal-actions" style="flex-wrap: wrap;">
+        <button id="clearAllDownloadsBtn" type="button" class="btn-secondary" style="display:none;">Alle löschen</button>
+        <button id="downloadsModalDoneBtn" type="button" class="btn-primary">Fertig</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/offline.js"></script>
   <script src="assets/js/player-core.js"></script>
   <script>
     // Fallback known shows list
@@ -747,12 +779,116 @@
       });
     }
 
+    // Offline Downloads Manager Modal
+    function initDownloadsModal() {
+      const openBtn = document.getElementById('openDownloadsBtn');
+      const label = document.getElementById('downloadsBtnLabel');
+      const modal = document.getElementById('downloadsModal');
+      const closeBtn = document.getElementById('downloadsModalClose');
+      const doneBtn = document.getElementById('downloadsModalDoneBtn');
+      const clearBtn = document.getElementById('clearAllDownloadsBtn');
+      const listEl = document.getElementById('downloadsListContainer');
+      const infoEl = document.getElementById('downloadsStorageInfo');
+      if (!openBtn || !modal || !window.ArchivOffline) return;
+
+      const render = () => {
+        const all = window.ArchivOffline.getAll();
+        const totalSize = window.ArchivOffline.getTotalSize();
+        if (label) {
+          label.textContent = all.length > 0 ? `Downloads (${all.length})` : 'Downloads';
+        }
+        if (infoEl) {
+          infoEl.textContent = all.length > 0
+            ? `${all.length} Titel • ${window.ArchivOffline.formatBytes(totalSize)} offline gespeichert`
+            : 'Noch nichts offline gespeichert';
+        }
+        if (clearBtn) {
+          clearBtn.style.display = all.length > 0 ? 'inline-flex' : 'none';
+        }
+
+        if (all.length === 0) {
+          listEl.innerHTML = `<p>Tippe in einem Hörbuch auf <strong>„Band offline speichern“</strong> oder im Vollbild-Player oben auf das Download-Symbol, um Titel ohne Internet zu hören.</p>`;
+          return;
+        }
+
+        // Group by showId + album
+        const groups = {};
+        all.forEach((item) => {
+          const key = `${item.showId}__${item.album || item.title}`;
+          if (!groups[key]) {
+            groups[key] = {
+              showId: item.showId,
+              showName: item.showName || item.showId.toUpperCase(),
+              label: item.album || item.title,
+              cover: item.cover,
+              bandId: item.bandId,
+              firstUrl: item.url,
+              items: [],
+              size: 0
+            };
+          }
+          groups[key].items.push(item);
+          groups[key].size += Number(item.size) || 0;
+        });
+
+        listEl.innerHTML = '';
+        Object.values(groups).forEach((g) => {
+          const row = document.createElement('div');
+          row.style.cssText = 'display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid var(--border);margin-bottom:8px;';
+          const coverSrc = ArchivAudioPlayer.resolveCoverPath(g.cover, g.showId, 'root');
+          const resumeParams = new URLSearchParams();
+          if (g.firstUrl) resumeParams.set('url', g.firstUrl);
+          if (g.bandId) resumeParams.set('band', g.bandId);
+          const resumeHref = `${g.showId}/index.html?${resumeParams.toString()}`;
+          const countLabel = g.items.length === 1 ? '1 Datei' : `${g.items.length} Kapitel`;
+          row.innerHTML = `
+            <img src="${coverSrc}" alt="" style="width:42px;height:42px;border-radius:8px;object-fit:cover;flex-shrink:0;" onerror="this.src=FALLBACK_COVER_SVG;">
+            <a href="${resumeHref}" style="flex:1;min-width:0;text-decoration:none;color:inherit;">
+              <div style="font-size:0.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${g.label}</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);">${g.showName} • ${countLabel} • ${window.ArchivOffline.formatBytes(g.size)}</div>
+            </a>
+            <button type="button" class="modal-close" title="Löschen" aria-label="Löschen" style="flex-shrink:0;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          `;
+          row.querySelector('button').addEventListener('click', async () => {
+            await window.ArchivOffline.removeGroup(g.items.map((x) => x.url));
+            render();
+          });
+          listEl.appendChild(row);
+        });
+      };
+
+      const close = () => modal.classList.remove('active');
+      openBtn.addEventListener('click', () => {
+        render();
+        modal.classList.add('active');
+      });
+      closeBtn.addEventListener('click', close);
+      doneBtn.addEventListener('click', close);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) close();
+      });
+      clearBtn.addEventListener('click', async () => {
+        if (confirm('Alle offline gespeicherten Hörbücher und Folgen wirklich löschen?')) {
+          await window.ArchivOffline.clearAll();
+          render();
+        }
+      });
+      window.addEventListener('archiv_offline_updated', render);
+      render();
+    }
+
     // Init
     updateGreeting();
     fetchShowList();
     renderHistorySection();
     initInfoModal();
     initInstallModal();
+    initDownloadsModal();
   </script>
 </body>
 </html>

@@ -1,5 +1,6 @@
 /* sw.js — Service Worker für das Hörspielarchiv */
-const CACHE_VERSION = 'archiv-shell-v4';
+const CACHE_VERSION = 'archiv-shell-v5';
+const OFFLINE_AUDIO_CACHE = 'archiv-offline-audio-v1';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -8,6 +9,7 @@ const APP_SHELL_ASSETS = [
   './shows.json',
   './assets/css/app.css',
   './assets/js/player-core.js',
+  './assets/js/offline.js',
   './assets/js/pwa.js',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
@@ -93,7 +95,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((key) => key !== CACHE_VERSION)
+          .filter((key) => key !== CACHE_VERSION && key !== OFFLINE_AUDIO_CACHE)
           .map((key) => caches.delete(key))
       )
     ).then(() => self.clients.claim())
@@ -149,8 +151,16 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Always let audio streams, range requests, and Archive.org bypass the SW cache
+  // Serve explicitly downloaded offline audiobooks even when completely offline;
+  // otherwise let audio streams, range requests, and Archive.org bypass the SW cache.
   if (shouldBypassCache(request, url)) {
+    if (request.method === 'GET' && !request.headers.has('range') && (request.destination === 'audio' || AUDIO_EXT_RE.test(url.pathname))) {
+      event.respondWith(
+        caches.open(OFFLINE_AUDIO_CACHE).then((cache) =>
+          cache.match(request.url).then((cached) => cached || fetch(request))
+        )
+      );
+    }
     return;
   }
 

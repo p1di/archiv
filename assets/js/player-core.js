@@ -13,6 +13,8 @@ class ArchivAudioPlayer {
     this.preloadAudio = new Audio();
     this.preloadAudio.preload = 'auto';
     this._preloadedUrl = null;
+    this._activeBlobUrl = null;
+    this._preloadBlobUrl = null;
     this._onLoadedHandler = null;
     this._shouldBePlaying = false;
     this._advancing = false;
@@ -68,11 +70,30 @@ class ArchivAudioPlayer {
     }
     const nextTrack = this.playlist[nextIdx];
     if (!nextTrack || !nextTrack.url || nextTrack.url === this._preloadedUrl) return;
-    try {
-      this._preloadedUrl = nextTrack.url;
-      this.preloadAudio.src = nextTrack.url;
-      this.preloadAudio.load();
-    } catch (_) {}
+    this._preloadedUrl = nextTrack.url;
+    const applyPreload = (src, isBlob) => {
+      if (this._preloadedUrl !== nextTrack.url) {
+        if (isBlob && src) try { URL.revokeObjectURL(src); } catch (_) {}
+        return;
+      }
+      if (this._preloadBlobUrl && this._preloadBlobUrl !== src) {
+        try { URL.revokeObjectURL(this._preloadBlobUrl); } catch (_) {}
+        this._preloadBlobUrl = null;
+      }
+      if (isBlob) this._preloadBlobUrl = src;
+      try {
+        this.preloadAudio.src = src;
+        this.preloadAudio.load();
+      } catch (_) {}
+    };
+
+    if (window.ArchivOffline && window.ArchivOffline.isDownloaded(nextTrack.url)) {
+      window.ArchivOffline.getPlaybackUrl(nextTrack.url).then((res) => {
+        applyPreload(res.src, res.isBlob);
+      });
+    } else {
+      applyPreload(nextTrack.url, false);
+    }
   }
 
   clearRetryTimer() {
@@ -306,6 +327,11 @@ class ArchivAudioPlayer {
       this.audio = newAudio;
       this.preloadAudio = oldAudio;
       this._preloadedUrl = null;
+      if (this._activeBlobUrl && this._activeBlobUrl !== this._preloadBlobUrl) {
+        try { URL.revokeObjectURL(this._activeBlobUrl); } catch (_) {}
+      }
+      this._activeBlobUrl = this._preloadBlobUrl;
+      this._preloadBlobUrl = null;
 
       try {
         oldAudio.pause();
@@ -326,47 +352,67 @@ class ArchivAudioPlayer {
     }
 
     const activeAudio = this.audio;
-    activeAudio.src = track.url;
-    activeAudio.playbackRate = this.speed;
-
-    this.updateMediaSessionMetadata(track);
-    if (autoPlay && 'mediaSession' in navigator) {
-      navigator.mediaSession.playbackState = 'playing';
-    }
-    this.updateNowPlayingTrack(track);
-    this.onTrackChange(track, index);
-
-    const onLoaded = () => {
-      if (this._onLoadedHandler === onLoaded) {
-        activeAudio.removeEventListener('canplay', onLoaded);
-        activeAudio.removeEventListener('loadedmetadata', onLoaded);
-        this._onLoadedHandler = null;
+    const startWithSrc = (resolvedSrc, isBlob) => {
+      if (this.currentIndex !== index || activeAudio !== this.audio) {
+        if (isBlob && resolvedSrc) try { URL.revokeObjectURL(resolvedSrc); } catch (_) {}
+        return;
       }
-      if (activeAudio !== this.audio) return;
-      if (seekTo > 0 && activeAudio.duration && seekTo < activeAudio.duration) {
-        try {
-          activeAudio.currentTime = seekTo;
-        } catch (_) {}
+      if (this._activeBlobUrl && this._activeBlobUrl !== resolvedSrc) {
+        try { URL.revokeObjectURL(this._activeBlobUrl); } catch (_) {}
+        this._activeBlobUrl = null;
       }
-      this.updateMediaSessionPosition();
-      if (autoPlay) {
+      if (isBlob) this._activeBlobUrl = resolvedSrc;
+
+      activeAudio.src = resolvedSrc;
+      activeAudio.playbackRate = this.speed;
+
+      this.updateMediaSessionMetadata(track);
+      if (autoPlay && 'mediaSession' in navigator) {
+        navigator.mediaSession.playbackState = 'playing';
+      }
+      this.updateNowPlayingTrack(track);
+      this.onTrackChange(track, index);
+
+      const onLoaded = () => {
+        if (this._onLoadedHandler === onLoaded) {
+          activeAudio.removeEventListener('canplay', onLoaded);
+          activeAudio.removeEventListener('loadedmetadata', onLoaded);
+          this._onLoadedHandler = null;
+        }
+        if (activeAudio !== this.audio) return;
+        if (seekTo > 0 && activeAudio.duration && seekTo < activeAudio.duration) {
+          try {
+            activeAudio.currentTime = seekTo;
+          } catch (_) {}
+        }
+        this.updateMediaSessionPosition();
+        if (autoPlay) {
+          this.play();
+        }
+      };
+
+      this._onLoadedHandler = onLoaded;
+      activeAudio.addEventListener('canplay', onLoaded);
+      activeAudio.addEventListener('loadedmetadata', onLoaded);
+
+      if (seekTo > 0 || !autoPlay) {
+        activeAudio.load();
+      } else {
+        // Setting src already starts loading; avoid an extra load() that can abort handoff on Android
         this.play();
+      }
+
+      if (autoPlay) {
+        this.preloadNextTrack();
       }
     };
 
-    this._onLoadedHandler = onLoaded;
-    activeAudio.addEventListener('canplay', onLoaded);
-    activeAudio.addEventListener('loadedmetadata', onLoaded);
-
-    if (seekTo > 0 || !autoPlay) {
-      activeAudio.load();
+    if (window.ArchivOffline && window.ArchivOffline.isDownloaded(track.url)) {
+      window.ArchivOffline.getPlaybackUrl(track.url).then((res) => {
+        startWithSrc(res.src, res.isBlob);
+      });
     } else {
-      // Setting src already starts loading; avoid an extra load() that can abort handoff on Android
-      this.play();
-    }
-
-    if (autoPlay) {
-      this.preloadNextTrack();
+      startWithSrc(track.url, false);
     }
   }
 
@@ -463,12 +509,21 @@ class ArchivAudioPlayer {
             <span class="np-label">Aktuelle Wiedergabe</span>
             <span class="np-show-name" id="npShowName">${this.showName}</span>
           </div>
-          <button class="np-history-btn" id="npHistoryBtn" aria-label="Hörverlauf anzeigen" title="Hörverlauf">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg>
-          </button>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <button class="np-history-btn" id="npDownloadBtn" aria-label="Offline speichern" title="Offline speichern">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </button>
+            <button class="np-history-btn" id="npHistoryBtn" aria-label="Hörverlauf anzeigen" title="Hörverlauf">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </button>
+          </div>
         </div>
 
         <div class="np-artwork-wrap">
@@ -749,6 +804,34 @@ class ArchivAudioPlayer {
       this.updateVolumeUI();
     });
 
+    // Download / Offline button in Now Playing header
+    const dlBtn = document.getElementById('npDownloadBtn');
+    if (dlBtn) {
+      dlBtn.addEventListener('click', async () => {
+        if (!window.ArchivOffline || this.currentIndex < 0) return;
+        const track = this.playlist[this.currentIndex];
+        if (!track || !track.url) return;
+        if (window.ArchivOffline.isDownloaded(track.url)) {
+          await window.ArchivOffline.removeTrack(track.url);
+          this.updateDownloadBtnState();
+          return;
+        }
+        dlBtn.disabled = true;
+        dlBtn.style.opacity = '0.5';
+        try {
+          await window.ArchivOffline.downloadTrack({ ...track, showName: this.showName });
+        } catch (err) {
+          console.warn('Offline-Download fehlgeschlagen:', err);
+          alert('Download fehlgeschlagen. Bitte überprüfe deine Internetverbindung.');
+        } finally {
+          dlBtn.disabled = false;
+          dlBtn.style.opacity = '1';
+          this.updateDownloadBtnState();
+        }
+      });
+    }
+    window.addEventListener('archiv_offline_updated', () => this.updateDownloadBtnState());
+
     // History drawer controls
     const histBtn = document.getElementById('npHistoryBtn');
     if (histBtn) {
@@ -899,6 +982,25 @@ class ArchivAudioPlayer {
       coverEl.onerror = () => { coverEl.src = this.defaultCover; };
     }
     this.updateNextBtnState();
+    this.updateDownloadBtnState();
+  }
+
+  updateDownloadBtnState() {
+    const dlBtn = document.getElementById('npDownloadBtn');
+    if (!dlBtn) return;
+    if (!window.ArchivOffline || !window.ArchivOffline.isSupported() || this.currentIndex < 0) {
+      dlBtn.style.display = 'none';
+      return;
+    }
+    const track = this.playlist[this.currentIndex];
+    const saved = track && track.url && window.ArchivOffline.isDownloaded(track.url);
+    dlBtn.style.display = 'inline-flex';
+    dlBtn.style.color = saved ? '#4ade80' : '';
+    dlBtn.title = saved ? 'Offline gespeichert (klicken zum Entfernen)' : 'Offline speichern';
+    dlBtn.setAttribute('aria-label', dlBtn.title);
+    dlBtn.innerHTML = saved
+      ? `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`
+      : `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>`;
   }
 
   updateNowPlayingState(isPlaying) {

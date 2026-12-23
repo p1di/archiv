@@ -47,6 +47,9 @@
           <span class="pill-tag">Rufus Beck</span>
           <span class="pill-tag">7 Bände</span>
           <span class="pill-tag" id="currentBandChapterCount">Lade...</span>
+          <button id="downloadBandBtn" class="pill-tag" style="cursor:pointer; border:1px solid var(--border-light); background: var(--surface);">
+            <span>Band offline speichern</span>
+          </button>
           <button id="openAltBtn" class="pill-tag" style="cursor:pointer; border:1px solid var(--border-light); background: var(--surface);">
             <span>Alternative Quellen ↗</span>
           </button>
@@ -172,6 +175,7 @@
     </div>
   </div>
 
+  <script src="../assets/js/offline.js"></script>
   <script src="../assets/js/player-core.js"></script>
   <script>
     let booksData = [];
@@ -447,6 +451,81 @@
     document.getElementById('openAltBtn').onclick = () => {
       document.getElementById('altBox').scrollIntoView({ behavior: 'smooth' });
     };
+
+    // Offline Band Download button
+    const downloadBandBtn = document.getElementById('downloadBandBtn');
+    let bandDownloadAbort = null;
+
+    function updateBandDownloadUI() {
+      if (!downloadBandBtn || !window.ArchivOffline || !window.ArchivOffline.isSupported()) {
+        if (downloadBandBtn) downloadBandBtn.style.display = 'none';
+        return;
+      }
+      if (bandDownloadAbort) return;
+      const urls = currentChapters.map(c => c.url);
+      const count = window.ArchivOffline.getDownloadedCount(urls);
+      const total = urls.length;
+      if (total > 0 && count === total) {
+        downloadBandBtn.style.color = '#4ade80';
+        downloadBandBtn.innerHTML = `<span>Offline (${count}/${total}) • Entfernen</span>`;
+      } else if (count > 0) {
+        downloadBandBtn.style.color = '';
+        downloadBandBtn.innerHTML = `<span>Offline (${count}/${total}) • Rest laden</span>`;
+      } else {
+        downloadBandBtn.style.color = '';
+        downloadBandBtn.innerHTML = `<span>Band offline speichern</span>`;
+      }
+    }
+
+    if (downloadBandBtn) {
+      downloadBandBtn.onclick = async () => {
+        if (!window.ArchivOffline || !currentChapters.length) return;
+        if (bandDownloadAbort) {
+          bandDownloadAbort.abort();
+          bandDownloadAbort = null;
+          updateBandDownloadUI();
+          return;
+        }
+        const urls = currentChapters.map(c => c.url);
+        const count = window.ArchivOffline.getDownloadedCount(urls);
+        if (count === urls.length) {
+          if (confirm('Alle offline gespeicherten Kapitel dieses Bands entfernen?')) {
+            await window.ArchivOffline.removeGroup(urls);
+          }
+          updateBandDownloadUI();
+          return;
+        }
+        bandDownloadAbort = new AbortController();
+        downloadBandBtn.style.color = '';
+        try {
+          const res = await window.ArchivOffline.downloadGroup(
+            currentChapters.map(c => ({ ...c, showId: 'hp', showName: 'Harry Potter' })),
+            {
+              signal: bandDownloadAbort.signal,
+              onProgress: ({ done, total }) => {
+                downloadBandBtn.innerHTML = `<span>Lade ${done}/${total}… (Abbrechen)</span>`;
+              }
+            }
+          );
+          if (res.failed > 0) {
+            alert(`${res.done}/${res.total} Kapitel gespeichert. ${res.failed} fehlgeschlagen.`);
+          }
+        } catch (err) {
+          if (!err || err.name !== 'AbortError') {
+            alert('Download fehlgeschlagen.');
+          }
+        } finally {
+          bandDownloadAbort = null;
+          updateBandDownloadUI();
+        }
+      };
+      window.addEventListener('archiv_offline_updated', updateBandDownloadUI);
+      const _origSelectBand = selectBand;
+      selectBand = function(bandId) {
+        _origSelectBand(bandId);
+        updateBandDownloadUI();
+      };
+    }
 
     loadBooks();
   </script>
