@@ -103,8 +103,12 @@ class ArchivAudioPlayer {
     }, delayMs);
   }
 
-  initAudioEvents() {
-    this.audio.addEventListener('play', () => {
+  bindAudioEvents(el) {
+    if (!el || el._archivBound) return;
+    el._archivBound = true;
+
+    el.addEventListener('play', () => {
+      if (el !== this.audio) return;
       this.isPlaying = true;
       this._shouldBePlaying = true;
       this._advancing = false;
@@ -113,7 +117,8 @@ class ArchivAudioPlayer {
       this.updateNowPlayingState(true);
     });
 
-    this.audio.addEventListener('playing', () => {
+    el.addEventListener('playing', () => {
+      if (el !== this.audio) return;
       this.isPlaying = true;
       this._shouldBePlaying = true;
       this._advancing = false;
@@ -125,7 +130,8 @@ class ArchivAudioPlayer {
       this.preloadNextTrack();
     });
 
-    this.audio.addEventListener('pause', () => {
+    el.addEventListener('pause', () => {
+      if (el !== this.audio) return;
       this.isPlaying = false;
       if (!this._advancing) {
         this._shouldBePlaying = false;
@@ -139,15 +145,16 @@ class ArchivAudioPlayer {
       this.saveProgress(true);
     });
 
-    this.audio.addEventListener('timeupdate', () => {
-      if (!this.audio.duration) return;
-      this.onTimeUpdate(this.audio.currentTime, this.audio.duration);
-      this.updateNowPlayingTime(this.audio.currentTime, this.audio.duration);
+    el.addEventListener('timeupdate', () => {
+      if (el !== this.audio || !el.duration) return;
+      this.onTimeUpdate(el.currentTime, el.duration);
+      this.updateNowPlayingTime(el.currentTime, el.duration);
       this.saveProgress(false);
       this.updateMediaSessionPosition();
     });
 
-    this.audio.addEventListener('ended', () => {
+    el.addEventListener('ended', () => {
+      if (el !== this.audio) return;
       this.saveProgress(true);
       if (this.currentIndex < this.playlist.length - 1) {
         this._advancing = true;
@@ -163,14 +170,21 @@ class ArchivAudioPlayer {
       }
     });
 
-    this.audio.addEventListener('volumechange', () => {
+    el.addEventListener('volumechange', () => {
+      if (el !== this.audio) return;
       this.updateVolumeUI();
     });
 
-    this.audio.addEventListener('error', (e) => {
+    el.addEventListener('error', (e) => {
+      if (el !== this.audio) return;
       console.warn('Audio Fehler:', e);
       this.scheduleNetworkRetry('error');
     });
+  }
+
+  initAudioEvents() {
+    this.bindAudioEvents(this.audio);
+    this.bindAudioEvents(this.preloadAudio);
 
     window.addEventListener('pagehide', () => {
       this.saveProgress(true);
@@ -265,8 +279,55 @@ class ArchivAudioPlayer {
     const track = this.playlist[index];
     this._shouldBePlaying = !!autoPlay;
 
-    this.audio.src = track.url;
-    this.audio.playbackRate = this.speed;
+    // If the next track is already preloaded, swap the buffered Audio element
+    // directly to avoid a cold fetch/gap that Android Chrome may suspend.
+    const canSwapPreloaded =
+      !isRetry &&
+      autoPlay &&
+      seekTo <= 0 &&
+      this._preloadedUrl === track.url &&
+      this.preloadAudio &&
+      this.preloadAudio.readyState >= 1;
+
+    if (canSwapPreloaded) {
+      const oldAudio = this.audio;
+      const newAudio = this.preloadAudio;
+      const prevVolume = oldAudio.volume;
+      const prevMuted = oldAudio.muted;
+
+      this.bindAudioEvents(newAudio);
+      newAudio.volume = prevVolume;
+      newAudio.muted = prevMuted;
+      newAudio.playbackRate = this.speed;
+      try {
+        newAudio.currentTime = 0;
+      } catch (_) {}
+
+      this.audio = newAudio;
+      this.preloadAudio = oldAudio;
+      this._preloadedUrl = null;
+
+      try {
+        oldAudio.pause();
+        oldAudio.removeAttribute('src');
+        oldAudio.load();
+      } catch (_) {}
+
+      this.updateMediaSessionMetadata(track);
+      if ('mediaSession' in navigator) {
+        navigator.mediaSession.playbackState = 'playing';
+      }
+      this.updateNowPlayingTrack(track);
+      this.onTrackChange(track, index);
+      this.updateMediaSessionPosition();
+      this.play();
+      this.preloadNextTrack();
+      return;
+    }
+
+    const activeAudio = this.audio;
+    activeAudio.src = track.url;
+    activeAudio.playbackRate = this.speed;
 
     this.updateMediaSessionMetadata(track);
     if (autoPlay && 'mediaSession' in navigator) {
@@ -277,13 +338,14 @@ class ArchivAudioPlayer {
 
     const onLoaded = () => {
       if (this._onLoadedHandler === onLoaded) {
-        this.audio.removeEventListener('canplay', onLoaded);
-        this.audio.removeEventListener('loadedmetadata', onLoaded);
+        activeAudio.removeEventListener('canplay', onLoaded);
+        activeAudio.removeEventListener('loadedmetadata', onLoaded);
         this._onLoadedHandler = null;
       }
-      if (seekTo > 0 && this.audio.duration && seekTo < this.audio.duration) {
+      if (activeAudio !== this.audio) return;
+      if (seekTo > 0 && activeAudio.duration && seekTo < activeAudio.duration) {
         try {
-          this.audio.currentTime = seekTo;
+          activeAudio.currentTime = seekTo;
         } catch (_) {}
       }
       this.updateMediaSessionPosition();
@@ -293,12 +355,13 @@ class ArchivAudioPlayer {
     };
 
     this._onLoadedHandler = onLoaded;
-    this.audio.addEventListener('canplay', onLoaded);
-    this.audio.addEventListener('loadedmetadata', onLoaded);
-    this.audio.load();
+    activeAudio.addEventListener('canplay', onLoaded);
+    activeAudio.addEventListener('loadedmetadata', onLoaded);
 
-    // Kick off play immediately when starting from 0 so iOS/Android keep background audio alive
-    if (autoPlay && seekTo <= 0) {
+    if (seekTo > 0 || !autoPlay) {
+      activeAudio.load();
+    } else {
+      // Setting src already starts loading; avoid an extra load() that can abort handoff on Android
       this.play();
     }
 

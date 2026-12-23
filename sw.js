@@ -1,5 +1,5 @@
 /* sw.js — Service Worker für das Hörspielarchiv */
-const CACHE_VERSION = 'archiv-shell-v3';
+const CACHE_VERSION = 'archiv-shell-v4';
 
 const APP_SHELL_ASSETS = [
   './',
