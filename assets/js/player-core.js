@@ -21,6 +21,8 @@ class ArchivAudioPlayer {
     this._retryCount = 0;
     this._retryTimer = null;
     this._maxRetries = 3;
+    this._loadingTimer = null;
+    this._loadingOverlay = null;
     
     // Restore saved volume
     try {
@@ -145,10 +147,22 @@ class ArchivAudioPlayer {
       this._advancing = false;
       this._retryCount = 0;
       this.clearRetryTimer();
+      this.hideLoadingOverlay();
       this.onPlayStateChange(true);
       this.updateMediaSessionState();
       this.updateNowPlayingState(true);
       this.preloadNextTrack();
+    });
+
+    el.addEventListener('waiting', () => {
+      if (el !== this.audio || !this._shouldBePlaying) return;
+      const t = this.playlist[this.currentIndex];
+      this.showLoadingOverlay(t, 'Puffert…', 200);
+    });
+
+    el.addEventListener('canplay', () => {
+      if (el !== this.audio) return;
+      this.hideLoadingOverlay();
     });
 
     el.addEventListener('pause', () => {
@@ -157,6 +171,7 @@ class ArchivAudioPlayer {
       if (!this._advancing) {
         this._shouldBePlaying = false;
         this.clearRetryTimer();
+        this.hideLoadingOverlay();
       }
       this.onPlayStateChange(false);
       if (!this._advancing) {
@@ -199,6 +214,7 @@ class ArchivAudioPlayer {
     el.addEventListener('error', (e) => {
       if (el !== this.audio) return;
       console.warn('Audio Fehler:', e);
+      this.hideLoadingOverlay();
       this.scheduleNetworkRetry('error');
     });
   }
@@ -406,6 +422,11 @@ class ArchivAudioPlayer {
         this.preloadNextTrack();
       }
     };
+
+    if (autoPlay && this.audio.readyState < 3) {
+      const offline = window.ArchivOffline && window.ArchivOffline.isDownloaded(track.url);
+      this.showLoadingOverlay(track, offline ? 'Offline wird geladen…' : 'Kapitel wird geladen…', 160);
+    }
 
     if (window.ArchivOffline && window.ArchivOffline.isDownloaded(track.url)) {
       window.ArchivOffline.getPlaybackUrl(track.url).then((res) => {
@@ -983,6 +1004,74 @@ class ArchivAudioPlayer {
     }
     this.updateNextBtnState();
     this.updateDownloadBtnState();
+  }
+
+  ensureLoadingOverlay() {
+    if (this._loadingOverlay) return this._loadingOverlay;
+    let el = document.getElementById('archivLoadingOverlay');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'archivLoadingOverlay';
+      el.className = 'audio-loading-overlay';
+      el.setAttribute('role', 'status');
+      el.setAttribute('aria-live', 'polite');
+      el.innerHTML = `
+        <div class="audio-loading-card">
+          <div class="audio-loading-art-wrap">
+            <img id="archivLoadingArt" class="audio-loading-art" src="${this.defaultCover}" alt="">
+            <div class="audio-loading-spinner">
+              <div class="audio-loading-ring"></div>
+            </div>
+          </div>
+          <div id="archivLoadingTitle" class="audio-loading-title">Lade Kapitel…</div>
+          <div id="archivLoadingStatus" class="audio-loading-status">Bitte kurz warten…</div>
+          <button id="archivLoadingCancel" type="button" class="audio-loading-cancel">Abbrechen</button>
+        </div>
+      `;
+      document.body.appendChild(el);
+      const cancelBtn = el.querySelector('#archivLoadingCancel');
+      if (cancelBtn) {
+        cancelBtn.addEventListener('click', () => {
+          this.pause();
+          this.hideLoadingOverlay();
+        });
+      }
+    }
+    this._loadingOverlay = el;
+    return el;
+  }
+
+  showLoadingOverlay(track, statusText = 'Kapitel wird geladen…', delayMs = 160) {
+    if (this._loadingTimer) {
+      clearTimeout(this._loadingTimer);
+      this._loadingTimer = null;
+    }
+    const trigger = () => {
+      if (!this._shouldBePlaying) return;
+      const el = this.ensureLoadingOverlay();
+      const art = el.querySelector('#archivLoadingArt');
+      const titleEl = el.querySelector('#archivLoadingTitle');
+      const statusEl = el.querySelector('#archivLoadingStatus');
+      if (art) art.src = (track && track.cover) || this.defaultCover || FALLBACK_COVER_SVG;
+      if (titleEl) titleEl.textContent = (track && (track.episodeTitle || track.title)) || this.showName;
+      if (statusEl) statusEl.textContent = statusText;
+      el.classList.add('visible');
+    };
+    if (delayMs > 0) {
+      this._loadingTimer = setTimeout(trigger, delayMs);
+    } else {
+      trigger();
+    }
+  }
+
+  hideLoadingOverlay() {
+    if (this._loadingTimer) {
+      clearTimeout(this._loadingTimer);
+      this._loadingTimer = null;
+    }
+    if (this._loadingOverlay) {
+      this._loadingOverlay.classList.remove('visible');
+    }
   }
 
   updateDownloadBtnState() {

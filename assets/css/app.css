@@ -49,8 +49,8 @@ body {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  background: radial-gradient(circle at 50% 0%, #16161c 0%, #09090b 70%);
-  background-attachment: fixed;
+  background-color: var(--bg);
+  color: var(--text);
   overflow-x: hidden;
 }
 
@@ -59,9 +59,9 @@ body {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(9, 9, 11, 0.82);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(9, 9, 11, 0.78);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
   border-bottom: 1px solid var(--border);
   padding-top: var(--safe-top);
 }
@@ -69,7 +69,7 @@ body {
 .header-inner {
   max-width: 960px;
   margin: 0 auto;
-  padding: 14px 20px;
+  padding: 12px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -82,31 +82,34 @@ body {
   gap: 10px;
   text-decoration: none;
   color: var(--text);
-  font-weight: 700;
-  font-size: 1.05rem;
-  letter-spacing: -0.02em;
+  font-weight: 600;
+  font-size: 1.02rem;
+  letter-spacing: -0.015em;
   transition: opacity 0.15s ease;
+  touch-action: manipulation;
 }
 
 .brand-link:active {
-  opacity: 0.7;
+  opacity: 0.65;
 }
 
 .brand-badge {
-  font-size: 0.65rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  padding: 2px 7px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  padding: 4px 10px;
   border-radius: var(--radius-full);
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
   color: var(--text-muted);
 }
 
 .back-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  min-height: 36px;
   padding: 8px 14px;
   border-radius: var(--radius-full);
   background: var(--surface);
@@ -115,12 +118,18 @@ body {
   text-decoration: none;
   font-size: 0.85rem;
   font-weight: 500;
-  transition: all 0.2s ease;
+  touch-action: manipulation;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
 }
 
-.back-btn:hover, .back-btn:active {
+.back-btn:hover {
   background: var(--surface-hover);
   border-color: var(--border-light);
+}
+
+.back-btn:active {
+  transform: scale(0.97);
+  background: var(--surface-active);
 }
 
 /* Main Container */
@@ -138,46 +147,45 @@ body {
 }
 
 .hero-subtitle {
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text-dim);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  color: var(--text-muted);
   margin-bottom: 6px;
 }
 
 .hero-title {
-  font-size: 2.1rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1.15;
-  color: #ffffff;
+  font-size: clamp(1.75rem, 4.2vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  color: #f4f4f6;
   margin-bottom: 10px;
 }
 
 .hero-desc {
-  font-size: 1rem;
+  font-size: 0.97rem;
   color: var(--text-muted);
   line-height: 1.5;
-  max-width: 600px;
+  max-width: 560px;
 }
 
 /* Search Bar */
 .search-wrapper {
   position: relative;
-  margin-bottom: 26px;
+  margin-bottom: 24px;
 }
 
 .search-input {
   width: 100%;
-  padding: 13px 18px 13px 44px;
+  padding: 12px 16px 12px 44px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   color: var(--text);
   font-size: 0.95rem;
   outline: none;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
   -webkit-appearance: none;
 }
 
@@ -1895,4 +1903,180 @@ body {
   font-size: 0.82rem;
   line-height: 1.4;
   color: var(--text-dim);
+}
+
+/* ==========================================================================
+   Audio Loading Overlay + Native Polish (Apple Design / Unslop)
+   ========================================================================== */
+
+button, a, .track-item, .card, .pill-btn, .ctrl-btn, .np-btn {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.72);
+  outline-offset: 2px;
+}
+
+.time-label, .track-duration, .np-time, .history-card-meta, .card-badge {
+  font-variant-numeric: tabular-nums;
+}
+
+.audio-loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(9, 9, 11, 0.56);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.22s ease;
+}
+
+.audio-loading-overlay.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.audio-loading-card {
+  width: 100%;
+  max-width: 300px;
+  padding: 24px 20px 20px;
+  border-radius: 20px;
+  background: rgba(24, 24, 28, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  transform: scale(0.95) translateY(8px);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.audio-loading-overlay.visible .audio-loading-card {
+  transform: scale(1) translateY(0);
+}
+
+.audio-loading-art-wrap {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.audio-loading-art {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0.72;
+}
+
+.audio-loading-spinner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(9, 9, 11, 0.35);
+}
+
+.audio-loading-ring {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2.2px solid rgba(255, 255, 255, 0.24);
+  border-top-color: #ffffff;
+  animation: archiv-spin 0.75s linear infinite;
+}
+
+@keyframes archiv-spin {
+  to { transform: rotate(360deg); }
+}
+
+.audio-loading-title {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.audio-loading-status {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: -6px;
+}
+
+.audio-loading-cancel {
+  margin-top: 4px;
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-light);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.audio-loading-cancel:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.audio-loading-cancel:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) {
+  .card:hover {
+    background: var(--surface-hover);
+    border-color: var(--border-light);
+  }
+  .track-item:hover {
+    background: var(--surface-hover);
+  }
+}
+
+.ctrl-btn, .speed-btn, .pill-btn, .np-btn, .np-play-pause-btn {
+  transition: transform 0.1s ease, background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.ctrl-btn:active, .speed-btn:active, .pill-btn:active, .np-btn:active, .np-play-pause-btn:active {
+  transform: scale(0.94);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .audio-loading-ring {
+    animation: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .app-header, .player-bar, .audio-loading-overlay, .modal-overlay {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: rgba(9, 9, 11, 0.98) !important;
+  }
 }
