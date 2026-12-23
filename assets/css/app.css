@@ -3,20 +3,21 @@
    ========================================================================== */
 
 :root {
-  --bg: #09090b;
-  --bg-subtle: #111114;
-  --surface: #18181c;
-  --surface-hover: #222227;
-  --surface-active: #2a2a32;
+  --bg: #000000;
+  --bg-subtle: #121212;
+  --surface: #181818;
+  --surface-hover: #282828;
+  --surface-active: #333333;
   --border: rgba(255, 255, 255, 0.08);
   --border-light: rgba(255, 255, 255, 0.14);
-  --text: #f4f4f6;
-  --text-muted: #9c9ca4;
-  --text-dim: #63636e;
-  --accent: #22c55e;
-  --accent-dim: rgba(34, 197, 94, 0.15);
+  --text: #ffffff;
+  --text-muted: #b3b3b3;
+  --text-dim: #727272;
+  --accent: #1db954;
+  --accent-hover: #1ed760;
+  --accent-dim: rgba(29, 185, 84, 0.16);
   --accent-blue: #38bdf8;
-  --danger: #ef4444;
+  --danger: #e91429;
   
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -2079,4 +2080,320 @@ button, a, .track-item, .card, .pill-btn, .ctrl-btn, .np-btn {
     -webkit-backdrop-filter: none !important;
     background: rgba(9, 9, 11, 0.98) !important;
   }
+}
+
+/* ==========================================================================
+   Spotify 1:1 Dark Theme Layer + Circular Download Button
+   ========================================================================== */
+
+html, body {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.app-header {
+  background: rgba(18, 18, 18, 0.88);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.brand-badge {
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  color: #ffffff;
+}
+
+.back-btn {
+  background: rgba(0, 0, 0, 0.55);
+  border: none;
+  color: #ffffff;
+}
+
+.back-btn:hover {
+  background: #282828;
+}
+
+.hero-title {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.search-input {
+  background: #242424;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  color: #ffffff;
+}
+
+.search-input::placeholder {
+  color: #a7a7a7;
+}
+
+.search-input:focus {
+  background: #2a2a2a;
+  border-color: #ffffff;
+}
+
+.pill-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  padding: 8px 16px;
+}
+
+.pill-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.pill-btn.active {
+  background: #ffffff;
+  color: #000000;
+  font-weight: 700;
+}
+
+.card {
+  background: #181818;
+  border: none;
+  border-radius: 10px;
+  padding: 16px;
+  transition: background-color 0.2s ease, transform 0.12s ease;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    background: #282828;
+  }
+}
+
+.card-cover-wrapper {
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.card-title {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.card-short {
+  color: #b3b3b3;
+}
+
+.card-action {
+  color: #1db954;
+  font-weight: 600;
+}
+
+.track-item {
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  padding: 10px 12px;
+}
+
+@media (hover: hover) {
+  .track-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.track-item.playing {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.track-item.playing .track-title {
+  color: #1db954;
+}
+
+.track-item.playing .track-play-icon {
+  color: #1db954;
+}
+
+.track-duration {
+  color: #b3b3b3;
+}
+
+.btn-primary {
+  background: #1db954;
+  color: #000000;
+  font-weight: 700;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #1ed760;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #727272;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.btn-secondary:hover {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.player-bar {
+  background: rgba(18, 18, 18, 0.96);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+}
+
+.progress-track, .np-scrub-track {
+  background: #4d4d4d;
+}
+
+.progress-fill, .np-scrub-fill {
+  background: #1db954;
+}
+
+.np-scrub-handle {
+  background: #ffffff;
+}
+
+.ctrl-btn.play-pause, .np-play-pause-btn {
+  background: #ffffff;
+  color: #000000;
+}
+
+.ctrl-btn.play-pause:hover, .np-play-pause-btn:hover {
+  background: #f0f0f0;
+  transform: scale(1.04);
+}
+
+.now-playing-card {
+  background: linear-gradient(180deg, #222222 0%, #121212 42%, #000000 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal-card {
+  background: #242424;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Spotify 1:1 Circular Download Button */
+.sp-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 14px 6px 8px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #b3b3b3;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.1s ease;
+  touch-action: manipulation;
+}
+
+.sp-dl-btn:hover {
+  color: #ffffff;
+}
+
+.sp-dl-btn:active {
+  transform: scale(0.95);
+}
+
+.sp-dl-btn.icon-only {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.sp-dl-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.75px solid currentColor;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.sp-dl-btn.is-downloaded {
+  color: #1db954;
+}
+
+.sp-dl-btn.is-downloaded .sp-dl-circle {
+  background: #1db954;
+  border-color: #1db954;
+  color: #000000;
+}
+
+.sp-dl-btn.is-loading {
+  color: #1db954;
+}
+
+.sp-dl-btn.is-loading .sp-dl-circle {
+  border-color: rgba(29, 185, 84, 0.28);
+  border-top-color: #1db954;
+  animation: archiv-spin 0.8s linear infinite;
+}
+
+.sp-dl-btn.is-loading .sp-dl-circle svg {
+  opacity: 0;
+}
+
+.show-play-fab {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: #1db954;
+  color: #000000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: background-color 0.15s ease, transform 0.12s ease;
+  flex-shrink: 0;
+}
+
+.show-play-fab:hover {
+  background: #1ed760;
+  transform: scale(1.04);
+}
+
+.show-play-fab:active {
+  transform: scale(0.95);
+}
+
+@media (min-width: 900px) {
+  body {
+    background-color: #000000;
+  }
+  .main-content {
+    max-width: 1120px;
+    margin: 12px auto 0;
+    padding: 28px 32px calc(var(--player-height) + 48px);
+    background: #121212;
+    border-radius: 12px;
+  }
+  .app-header {
+    background: #000000;
+    border-bottom: none;
+  }
+  .header-inner {
+    max-width: 1120px;
+    padding: 12px 24px;
+  }
+}
+
+.audio-loading-ring {
+  border-color: rgba(29, 185, 84, 0.25);
+  border-top-color: #1db954;
 }

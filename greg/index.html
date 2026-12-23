@@ -47,8 +47,14 @@
           <span class="pill-tag">Jeff Kinney</span>
           <span class="pill-tag">21 Bände</span>
           <span class="pill-tag" id="currentBandChapterCount">Lade...</span>
-          <button id="downloadBandBtn" class="pill-tag" style="cursor:pointer; border:1px solid var(--border-light); background: var(--surface);">
-            <span>Band offline speichern</span>
+          <button id="downloadBandBtn" class="sp-dl-btn" title="Band herunterladen" aria-label="Band herunterladen">
+            <span class="sp-dl-circle">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="17"></line>
+                <polyline points="7 12 12 17 17 12"></polyline>
+              </svg>
+            </span>
+            <span>Herunterladen</span>
           </button>
           <button id="openAltBtn" class="pill-tag" style="cursor:pointer; border:1px solid var(--border-light); background: var(--surface);">
             <span>Alternative Quellen ↗</span>
@@ -461,15 +467,18 @@
       const urls = currentChapters.map(c => c.url);
       const count = window.ArchivOffline.getDownloadedCount(urls);
       const total = urls.length;
+      const spArrow = `<span class="sp-dl-circle"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="17"></line><polyline points="7 12 12 17 17 12"></polyline></svg></span>`;
+      const spCheck = `<span class="sp-dl-circle"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>`;
+      downloadBandBtn.classList.remove('is-loading');
       if (total > 0 && count === total) {
-        downloadBandBtn.style.color = '#4ade80';
-        downloadBandBtn.innerHTML = `<span>Offline (${count}/${total}) • Entfernen</span>`;
+        downloadBandBtn.classList.add('is-downloaded');
+        downloadBandBtn.innerHTML = `${spCheck}<span>Heruntergeladen (${count}/${total})</span>`;
       } else if (count > 0) {
-        downloadBandBtn.style.color = '';
-        downloadBandBtn.innerHTML = `<span>Offline (${count}/${total}) • Rest laden</span>`;
+        downloadBandBtn.classList.remove('is-downloaded');
+        downloadBandBtn.innerHTML = `${spArrow}<span>${count}/${total} gespeichert</span>`;
       } else {
-        downloadBandBtn.style.color = '';
-        downloadBandBtn.innerHTML = `<span>Band offline speichern</span>`;
+        downloadBandBtn.classList.remove('is-downloaded');
+        downloadBandBtn.innerHTML = `${spArrow}<span>Herunterladen</span>`;
       }
     }
 
@@ -492,14 +501,15 @@
           return;
         }
         bandDownloadAbort = new AbortController();
-        downloadBandBtn.style.color = '';
+        downloadBandBtn.classList.remove('is-downloaded');
+        downloadBandBtn.classList.add('is-loading');
         try {
           const res = await window.ArchivOffline.downloadGroup(
             currentChapters.map(c => ({ ...c, showId: 'greg', showName: 'Gregs Tagebuch' })),
             {
               signal: bandDownloadAbort.signal,
               onProgress: ({ done, total }) => {
-                downloadBandBtn.innerHTML = `<span>Lade ${done}/${total}… (Abbrechen)</span>`;
+                downloadBandBtn.innerHTML = `<span class="sp-dl-circle"></span><span>Lade ${done}/${total}…</span>`;
               }
             }
           );
