@@ -1,894 +1,378 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Hörspielarchiv">
-  <meta name="theme-color" content="#09090b">
-  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Hörspielarchiv" />
+  <meta name="theme-color" content="#121212" />
   <title>Hörspielarchiv</title>
-  
-  <link rel="stylesheet" href="assets/css/app.css">
-  <link rel="manifest" href="manifest.json">
-  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="stylesheet" href="assets/css/spotify-app.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
   <script src="assets/js/pwa.js" data-sw="./sw.js" defer></script>
-  <style>
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .install-header-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: var(--radius-full);
-      border: 1px solid var(--border-light);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 0.78rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-    .install-header-btn:hover {
-      background: var(--surface-hover);
-    }
-    .install-header-btn:active {
-      transform: scale(0.96);
-    }
-    .install-header-btn.hidden {
-      display: none;
-    }
-    .install-tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-    .install-tab {
-      flex: 1;
-      padding: 10px 12px;
-      border-radius: var(--radius-full);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .install-tab.active {
-      background: #ffffff;
-      color: #09090b;
-      border-color: #ffffff;
-    }
-    .install-steps {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .install-step {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      padding: 12px 14px;
-      border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-    }
-    .install-step-num {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: #ffffff;
-      color: #09090b;
-      font-size: 0.8rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-    .install-step-text {
-      font-size: 0.9rem;
-      line-height: 1.5;
-      color: var(--text);
-    }
-    .install-step-text span {
-      color: var(--text-muted);
-      display: block;
-      font-size: 0.82rem;
-      margin-top: 2px;
-    }
-    .install-tip {
-      margin-top: 14px;
-      padding: 10px 12px;
-      border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-  </style>
 </head>
 <body>
+  <div class="sp-shell">
+    <!-- HOME VIEW (Screenshot 1) -->
+    <section id="view-home" class="sp-view active">
+      <header class="sp-topbar">
+        <button type="button" class="sp-avatar-btn" data-open-drawer aria-label="Menü öffnen">p1di</button>
+        <div class="sp-chip-row" role="tablist">
+          <button type="button" class="sp-chip active" data-home-filter="all">Alle</button>
+          <button type="button" class="sp-chip" data-home-filter="hoerspiele">Hörspiele</button>
+          <button type="button" class="sp-chip" data-home-filter="hoerbuecher">Hörbücher</button>
+          <button type="button" class="sp-chip" data-home-filter="downloads">Downloads</button>
+        </div>
+      </header>
 
-  <!-- Top Navigation -->
-  <header class="app-header">
-    <div class="header-inner">
-      <a href="index.html" class="brand-link">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
-          <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
-        </svg>
-        <span>Hörspielarchiv</span>
-      </a>
-      <div class="header-actions">
-        <button id="openDownloadsBtn" type="button" class="install-header-btn" title="Offline-Downloads verwalten">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="20 6 9 17 4 12"></polyline>
+      <div id="sp-quick-grid" class="sp-quick-grid"></div>
+
+      <div class="sp-section">
+        <h2 class="sp-section-title">Deine Serien</h2>
+        <div id="sp-shows-carousel" class="sp-carousel"></div>
+      </div>
+
+      <div id="sp-history-section" class="sp-section hidden">
+        <h2 class="sp-section-title">Weiterhören</h2>
+        <div id="sp-history-carousel" class="sp-carousel"></div>
+      </div>
+
+      <footer class="sp-footer">
+        <a href="https://rentry.co/hoerspiele" target="_blank" rel="noopener noreferrer">
+          <span>rentry.co/hoerspiele</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
           </svg>
-          <span id="downloadsBtnLabel">Downloads</span>
-        </button>
-        <button id="openInstallBtn" type="button" class="install-header-btn" title="Als App installieren">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        </a>
+      </footer>
+    </section>
+
+    <!-- SEARCH VIEW (Screenshot 2 & 6) -->
+    <section id="view-search" class="sp-view">
+      <header class="sp-search-header">
+        <div class="sp-search-header-left">
+          <button type="button" class="sp-avatar-btn" data-open-drawer aria-label="Menü öffnen">p1di</button>
+          <h1 class="sp-page-title">Suche</h1>
+        </div>
+        <button type="button" id="sp-search-install-btn" class="sp-icon-btn" title="Als App installieren" aria-label="Als App installieren">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
             <polyline points="7 10 12 15 17 10"></polyline>
             <line x1="12" y1="15" x2="12" y2="3"></line>
           </svg>
-          <span>App</span>
         </button>
-        <span class="brand-badge" id="shows-count-badge">Lade...</span>
-      </div>
-    </div>
-  </header>
+      </header>
 
-  <!-- Main Content -->
-  <main class="main-content">
-    
-    <!-- Hero / Greeting -->
-    <section class="hero">
-      <div class="hero-subtitle" id="time-greeting">Willkommen</div>
-      <h1 class="hero-title">Was möchtest du hören?</h1>
-      <p class="hero-desc">Wähle eine Hörspielserie aus der Sammlung oder nutze die Suche.</p>
+      <div class="sp-search-bar-wrap">
+        <div class="sp-search-pill">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.4" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.5" y2="16.5"></line>
+          </svg>
+          <input id="sp-search-input" type="search" placeholder="Was möchtest du hören?" autocomplete="off" />
+          <button id="sp-search-clear" type="button" class="sp-search-clear" aria-label="Suche löschen">✕</button>
+        </div>
+      </div>
+
+      <div id="sp-browse-section">
+        <div id="sp-browse-grid" class="sp-browse-grid"></div>
+      </div>
+      <div id="sp-results-list" class="sp-results-list hidden"></div>
     </section>
 
-    <!-- Listening History Section -->
-    <section id="historySection" class="history-section" style="display: none;">
-      <div class="history-section-header">
-        <div class="history-title-wrap">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <polyline points="12 6 12 12 16 14"></polyline>
-          </svg>
-          <h2 class="history-heading">Zuletzt gehört</h2>
-        </div>
-        <button id="clearHistoryBtn" class="history-clear-link" title="Hörverlauf leeren">Verlauf leeren</button>
-      </div>
-      <div class="history-scroll-container">
-        <div id="historyList" class="history-cards-row">
-          <!-- Dynamically populated -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Search Bar -->
-    <div class="search-wrapper">
-      <svg class="search-icon" viewBox="0 0 24 24">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
-      <input type="text" id="searchInput" class="search-input" placeholder="Serie oder Stichwort suchen..." autocomplete="off">
-      <button id="searchClear" class="search-clear" aria-label="Suche löschen">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="18" y1="6" x2="6" y2="18"></line>
-          <line x1="6" y1="6" x2="18" y2="18"></line>
-        </svg>
-      </button>
-    </div>
-
-    <!-- Shows Grid Container -->
-    <div id="showsGrid" class="grid-cards">
-      <!-- Skeleton Loading Cards -->
-      <div class="card" style="opacity: 0.6; pointer-events: none;">
-        <div class="card-cover-wrapper"></div>
-        <div class="card-title" style="background: rgba(255,255,255,0.08); height: 24px; border-radius: 6px; width: 60%; margin-bottom: 12px;"></div>
-        <div class="card-short" style="background: rgba(255,255,255,0.05); height: 36px; border-radius: 6px;"></div>
-      </div>
-      <div class="card" style="opacity: 0.6; pointer-events: none;">
-        <div class="card-cover-wrapper"></div>
-        <div class="card-title" style="background: rgba(255,255,255,0.08); height: 24px; border-radius: 6px; width: 50%; margin-bottom: 12px;"></div>
-        <div class="card-short" style="background: rgba(255,255,255,0.05); height: 36px; border-radius: 6px;"></div>
-      </div>
-    </div>
-
-  </main>
-
-  <!-- Detail Modal for Long Description & Action -->
-  <div id="detailModal" class="modal-overlay">
-    <div class="modal-card">
-      <div class="modal-header">
-        <h2 id="modalTitle" class="modal-title">Serientitel</h2>
-        <button id="modalClose" class="modal-close" aria-label="Schließen">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div id="modalBody" class="modal-body">
-        <p id="modalLongDesc">Beschreibung</p>
-      </div>
-      <div class="modal-actions">
-        <a id="modalActionBtn" href="#" class="btn-primary">
-          <span>Zur Serie</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Info Modal (Announcement) -->
-  <div id="infoModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
-    <div class="modal-card">
-      <div class="modal-header">
-        <h2 id="infoModalTitle" class="modal-title">Neu im Archiv</h2>
-        <button id="infoModalClose" class="modal-close" aria-label="Schließen">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body">
-        <p><strong>Gregs Tagebuch</strong> (Band 1–21) ist jetzt verfügbar!</p>
-        <p><strong>TKKG</strong> kommt bald noch dazu.</p>
-      </div>
-      <div class="modal-actions" style="flex-wrap: wrap;">
-        <button id="infoModalDismissBtn" type="button" class="btn-secondary">Nicht mehr anzeigen</button>
-        <button id="infoModalOkBtn" type="button" class="btn-primary">OK</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Install as App (PWA) Tutorial Modal -->
-  <div id="installModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
-    <div class="modal-card">
-      <div class="modal-header">
-        <div>
-          <h2 id="installModalTitle" class="modal-title">Als App speichern</h2>
-          <p style="margin-top:4px; font-size:0.86rem; color:var(--text-muted);">Kostenlos &amp; ohne App Store – direkt auf deinem Startbildschirm.</p>
-        </div>
-        <button id="installModalClose" class="modal-close" aria-label="Schließen">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body">
-        <div class="install-tabs" role="tablist">
-          <button id="tabAndroid" type="button" class="install-tab active" role="tab" aria-selected="true">Android (Chrome)</button>
-          <button id="tabIOS" type="button" class="install-tab" role="tab" aria-selected="false">iPhone / iPad (Safari)</button>
-        </div>
-
-        <div id="panelAndroid">
-          <ol class="install-steps">
-            <li class="install-step">
-              <div class="install-step-num">1</div>
-              <div class="install-step-text">
-                <strong>Menü öffnen</strong>
-                <span>Tippe oben rechts in Chrome auf die <strong>drei Punkte (⋮)</strong>.</span>
-              </div>
-            </li>
-            <li class="install-step">
-              <div class="install-step-num">2</div>
-              <div class="install-step-text">
-                <strong>„App installieren“ wählen</strong>
-                <span>Falls dort <em>„Zum Startbildschirm hinzufügen“</em> steht, tippe einfach darauf.</span>
-              </div>
-            </li>
-            <li class="install-step">
-              <div class="install-step-num">3</div>
-              <div class="install-step-text">
-                <strong>Mit „Installieren“ bestätigen</strong>
-                <span>Fertig! Das Kopfhörer-Symbol erscheint jetzt wie eine normale App auf deinem Handy.</span>
-              </div>
-            </li>
-          </ol>
-          <div class="install-tip">
-            Tipp: Wenn unten ein Button <strong>„Jetzt installieren“</strong> erscheint, reicht ein einziger Tipp darauf.
+    <!-- YOUR LIBRARY VIEW (Screenshot 3) -->
+    <section id="view-library" class="sp-view">
+      <header class="sp-lib-header">
+        <div class="sp-lib-top">
+          <div class="sp-lib-top-left">
+            <button type="button" class="sp-avatar-btn" data-open-drawer aria-label="Menü öffnen">p1di</button>
+            <h1 class="sp-page-title">Bibliothek</h1>
           </div>
-        </div>
-
-        <div id="panelIOS" style="display: none;">
-          <ol class="install-steps">
-            <li class="install-step">
-              <div class="install-step-num">1</div>
-              <div class="install-step-text">
-                <strong>Seite in Safari öffnen</strong>
-                <span>Wichtig: Nicht im Browser von WhatsApp, Instagram oder Chrome öffnen, sondern direkt in <strong>Safari</strong>.</span>
-              </div>
-            </li>
-            <li class="install-step">
-              <div class="install-step-num">2</div>
-              <div class="install-step-text">
-                <strong>Auf „Teilen“ tippen</strong>
-                <span>Unten in der Mitte auf das <strong>Quadrat mit dem Pfeil nach oben</strong> tippen.</span>
-              </div>
-            </li>
-            <li class="install-step">
-              <div class="install-step-num">3</div>
-              <div class="install-step-text">
-                <strong>„Zum Home-Bildschirm“ wählen</strong>
-                <span>Im Menü etwas nach unten scrollen und diesen Punkt antippen.</span>
-              </div>
-            </li>
-            <li class="install-step">
-              <div class="install-step-num">4</div>
-              <div class="install-step-text">
-                <strong>Oben rechts „Hinzufügen“ drücken</strong>
-                <span>Fertig! Ab sofort öffnet sich das Hörspielarchiv im Vollbild wie eine echte App.</span>
-              </div>
-            </li>
-          </ol>
-          <div class="install-tip">
-            Gut zu wissen: Als App auf dem Home-Bildschirm laufen die Kapitel im Hintergrund und bei gesperrtem Bildschirm deutlich zuverlässiger weiter.
-          </div>
-        </div>
-      </div>
-      <div class="modal-actions" style="flex-wrap: wrap;">
-        <button id="installNativeBtn" type="button" class="btn-primary" style="display: none;">Jetzt installieren</button>
-        <button id="installModalDoneBtn" type="button" class="btn-secondary" style="flex: 1;">Verstanden</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Offline Downloads Manager Modal -->
-  <div id="downloadsModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="downloadsModalTitle">
-    <div class="modal-card">
-      <div class="modal-header">
-        <div>
-          <h2 id="downloadsModalTitle" class="modal-title">Offline-Downloads</h2>
-          <p id="downloadsStorageInfo" style="margin-top:4px; font-size:0.86rem; color:var(--text-muted);">Lade Speicherplatz…</p>
-        </div>
-        <button id="downloadsModalClose" class="modal-close" aria-label="Schließen">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body" id="downloadsListContainer" style="max-height:55vh; overflow-y:auto;">
-        <p>Noch keine Folgen oder Bände offline gespeichert.</p>
-      </div>
-      <div class="modal-actions" style="flex-wrap: wrap;">
-        <button id="clearAllDownloadsBtn" type="button" class="btn-secondary" style="display:none;">Alle löschen</button>
-        <button id="downloadsModalDoneBtn" type="button" class="btn-primary">Fertig</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="assets/js/offline.js"></script>
-  <script src="assets/js/player-core.js"></script>
-  <script>
-    // Fallback known shows list
-    const DEFAULT_SHOWS = [
-      { id: 'ddf', path: 'ddf', status: 'active', badge: '118 Folgen', cover: 'ddf/cover.png' },
-      { id: 'hp', path: 'hp', status: 'active', badge: '7 Bände', cover: 'hp/cover.jpg' },
-      { id: 'alf', path: 'alf', status: 'active', badge: '49 Folgen', cover: 'alf/cover.jpg' },
-      { id: 'greg', path: 'greg', status: 'active', badge: '21 Bände', cover: 'greg/cover.jpg' },
-      { id: 'tkkg', path: 'tkkg', status: 'coming_soon', badge: 'Bald verfügbar', cover: 'tkkg/cover.jpg' }
-    ];
-
-    let allShowsData = [];
-
-    // Set greeting based on current local hour
-    function updateGreeting() {
-      const hour = new Date().getHours();
-      const el = document.getElementById('time-greeting');
-      if (hour >= 5 && hour < 12) el.textContent = 'Guten Morgen';
-      else if (hour >= 12 && hour < 18) el.textContent = 'Guten Tag';
-      else if (hour >= 18 && hour < 22) el.textContent = 'Guten Abend';
-      else el.textContent = 'Gute Nacht';
-    }
-
-    // Markdown metadata parser for metadata.md
-    function parseMetadataMd(text) {
-      const res = {
-        title: '',
-        short: '',
-        long: ''
-      };
-
-      if (!text) return res;
-
-      // Title (# Title)
-      const titleMatch = text.match(/^#\s+(.+)$/m);
-      if (titleMatch) res.title = titleMatch[1].trim();
-
-      // Kurzbeschreibung (## Kurzbeschreibung ...)
-      const shortMatch = text.match(/##\s*Kurzbeschreibung\s*\n+([\s\S]*?)(?=\n##|$)/i);
-      if (shortMatch) res.short = shortMatch[1].trim();
-
-      // Beschreibung (## Beschreibung ...)
-      const longMatch = text.match(/##\s*Beschreibung\s*\n+([\s\S]*?)(?=\n##|$)/i);
-      if (longMatch) res.long = longMatch[1].trim();
-
-      return res;
-    }
-
-    // Fetch metadata for a show folder dynamically
-    async function loadShowDetails(show) {
-      let meta = { title: show.title || show.id, short: '', long: '' };
-      
-      try {
-        const metaRes = await fetch(`${show.path}/metadata.md`);
-        if (metaRes.ok) {
-          const text = await metaRes.text();
-          const parsed = parseMetadataMd(text);
-          if (parsed.title) meta.title = parsed.title;
-          if (parsed.short) meta.short = parsed.short;
-          if (parsed.long) meta.long = parsed.long;
-        }
-      } catch (err) {
-        console.warn(`Could not load metadata for ${show.path}:`, err);
-      }
-
-      // Check cover fallback
-      let cover = show.cover || `${show.path}/cover.jpg`;
-
-      return {
-        ...show,
-        title: meta.title,
-        short: meta.short,
-        long: meta.long || meta.short,
-        cover: cover
-      };
-    }
-
-    // Dynamic show discovery (loads shows.json, with optional GitHub Pages API scanning)
-    async function fetchShowList() {
-      let list = [];
-      try {
-        const res = await fetch('shows.json?t=' + Date.now());
-        if (res.ok) {
-          list = await res.json();
-        }
-      } catch (e) {
-        console.warn("shows.json nicht erreichbar, nutze Standard-Liste:", e);
-      }
-
-      if (!list || list.length === 0) {
-        list = DEFAULT_SHOWS;
-      }
-
-      // If running on GitHub Pages, try background discovery for newly added subfolders
-      const host = window.location.hostname;
-      const pathname = window.location.pathname.replace(/^\/|\/$/g, '');
-      if (host.endsWith('github.io') && pathname) {
-        try {
-          const parts = pathname.split('/');
-          const repo = parts[0];
-          const owner = host.split('.')[0];
-          const apiRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents`);
-          if (apiRes.ok) {
-            const contents = await apiRes.json();
-            const existingPaths = new Set(list.map(s => s.path));
-            const ignore = new Set(['assets', '.github', 'node_modules']);
-            
-            contents.forEach(item => {
-              if (item.type === 'dir' && !item.name.startsWith('.') && !ignore.has(item.name) && !existingPaths.has(item.name)) {
-                list.push({
-                  id: item.name,
-                  path: item.name,
-                  status: item.name === 'tkkg' ? 'coming_soon' : 'active',
-                  badge: 'Neu',
-                  cover: `${item.name}/cover.jpg`
-                });
-              }
-            });
-          }
-        } catch (err) {
-          // Ignore GitHub API errors / rate limits
-        }
-      }
-
-      // Load all metadata concurrently
-      allShowsData = await Promise.all(list.map(loadShowDetails));
-      renderShows(allShowsData);
-
-      const badge = document.getElementById('shows-count-badge');
-      if (badge) {
-        badge.textContent = `${allShowsData.length} Serien`;
-      }
-    }
-
-    // Render cards to DOM
-    function renderShows(shows) {
-      const container = document.getElementById('showsGrid');
-      container.innerHTML = '';
-
-      if (shows.length === 0) {
-        container.innerHTML = `
-          <div class="empty-state" style="grid-column: 1 / -1;">
-            <div class="empty-title">Keine Treffer</div>
-            <div class="empty-text">Für diesen Suchbegriff wurde keine Hörspielserie gefunden.</div>
-          </div>
-        `;
-        return;
-      }
-
-      shows.forEach(show => {
-        const card = document.createElement('a');
-        card.className = 'card';
-        card.href = `${show.path}/index.html`;
-
-        const isComingSoon = show.status === 'coming_soon';
-        const badgeText = show.badge || (isComingSoon ? 'Bald verfügbar' : 'Serie');
-
-        card.innerHTML = `
-          <div class="card-cover-wrapper">
-            <img class="card-cover" src="${show.cover}" alt="${show.title}" loading="lazy" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=\\'http://www.w3.org/2000/svg\\' viewBox=\\'0 0 100 100\\'%3E%3Crect width=\\'100\\' height=\\'100\\' fill=\\'%2318181c\\'/ %3E%3Ctext x=\\'50\\' y=\\'55\\' font-family=\\'sans-serif\\' font-size=\\'12\\' fill=\\'%23888\\' text-anchor=\\'middle\\'%3ECover%3C/text%3E%3C/svg%3E';">
-            <span class="card-badge ${isComingSoon ? 'coming-soon' : ''}">${badgeText}</span>
-          </div>
-          <h2 class="card-title">${show.title}</h2>
-          <p class="card-short">${show.short || 'Keine Beschreibung vorhanden.'}</p>
-          <div class="card-footer">
-            <span>${isComingSoon ? 'In Vorbereitung' : 'Hörspielreihe'}</span>
-            <span class="card-action">
-              ${isComingSoon ? 'Details ansehen' : 'Öffnen'}
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                <polyline points="9 18 15 12 9 6"></polyline>
-              </svg>
-            </span>
-          </div>
-        `;
-
-        container.appendChild(card);
-      });
-    }
-
-    // Modal helpers
-    function openModal(show) {
-      document.getElementById('modalTitle').textContent = show.title;
-      document.getElementById('modalLongDesc').textContent = show.long || show.short || 'Keine weitere Beschreibung vorhanden.';
-      const actionBtn = document.getElementById('modalActionBtn');
-      actionBtn.href = `${show.path}/index.html`;
-      actionBtn.querySelector('span').textContent = show.status === 'coming_soon' ? 'Vorschau öffnen' : 'Zur Serie';
-
-      const modal = document.getElementById('detailModal');
-      modal.classList.add('active');
-    }
-
-    function closeModal() {
-      document.getElementById('detailModal').classList.remove('active');
-    }
-
-    // Search filter
-    const searchInput = document.getElementById('searchInput');
-    const searchClear = document.getElementById('searchClear');
-
-    searchInput.addEventListener('input', (e) => {
-      const q = e.target.value.trim().toLowerCase();
-      searchClear.classList.toggle('visible', q.length > 0);
-
-      if (!q) {
-        renderShows(allShowsData);
-        return;
-      }
-
-      const filtered = allShowsData.filter(s => 
-        (s.title && s.title.toLowerCase().includes(q)) ||
-        (s.short && s.short.toLowerCase().includes(q)) ||
-        (s.long && s.long.toLowerCase().includes(q)) ||
-        (s.path && s.path.toLowerCase().includes(q))
-      );
-      renderShows(filtered);
-    });
-
-    searchClear.addEventListener('click', () => {
-      searchInput.value = '';
-      searchClear.classList.remove('visible');
-      renderShows(allShowsData);
-      searchInput.focus();
-    });
-
-    document.getElementById('modalClose').addEventListener('click', closeModal);
-    document.getElementById('detailModal').addEventListener('click', (e) => {
-      if (e.target === document.getElementById('detailModal')) closeModal();
-    });
-
-    // Listening History Section Rendering
-    function renderHistorySection() {
-      const section = document.getElementById('historySection');
-      const listContainer = document.getElementById('historyList');
-      if (!section || !listContainer) return;
-
-      const history = (typeof ArchivAudioPlayer !== 'undefined') ? ArchivAudioPlayer.getHistory() : [];
-      if (!history || history.length === 0) {
-        section.style.display = 'none';
-        listContainer.innerHTML = '';
-        return;
-      }
-
-      section.style.display = 'block';
-      listContainer.innerHTML = '';
-
-      history.forEach(item => {
-        const card = document.createElement('div');
-        card.className = 'history-card';
-
-        const coverSrc = ArchivAudioPlayer.resolveCoverPath(item.cover, item.showId, 'root');
-        const resumeUrl = ArchivAudioPlayer.getResumeUrl(item);
-
-        card.innerHTML = `
-          <a href="${resumeUrl}" class="history-card-link">
-            <div class="history-card-cover-wrap">
-              <img src="${coverSrc}" class="history-card-cover" alt="" onerror="this.src=FALLBACK_COVER_SVG;">
-              <div class="history-card-play-overlay">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                </svg>
-              </div>
-              <div class="history-card-progress-bar">
-                <div class="history-card-progress-fill" style="width: ${item.progressPct}%"></div>
-              </div>
-            </div>
-            <div class="history-card-info">
-              <div class="history-card-title" title="${item.title}">${item.title}</div>
-              <div class="history-card-sub">${item.showName} • ${ArchivAudioPlayer.formatTimeAgo(item.timestamp)}</div>
-              <div class="history-card-meta">${ArchivAudioPlayer.formatTime(item.currentTime)} / ${ArchivAudioPlayer.formatTime(item.duration)}</div>
-            </div>
-          </a>
-          <button class="history-card-del-btn" data-url="${item.url}" title="Aus Verlauf entfernen" aria-label="Entfernen">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <line x1="18" y1="6" x2="6" y2="18"></line>
-              <line x1="6" y1="6" x2="18" y2="18"></line>
-            </svg>
-          </button>
-        `;
-
-        card.querySelector('.history-card-del-btn').addEventListener('click', (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          ArchivAudioPlayer.removeFromHistory(item.url);
-          renderHistorySection();
-        });
-
-        listContainer.appendChild(card);
-      });
-    }
-
-    const clearBtn = document.getElementById('clearHistoryBtn');
-    if (clearBtn) {
-      clearBtn.addEventListener('click', () => {
-        ArchivAudioPlayer.clearHistory();
-        renderHistorySection();
-      });
-    }
-
-    window.addEventListener('archiv_history_updated', () => {
-      renderHistorySection();
-    });
-
-    // Announcement Info Modal
-    const INFO_MODAL_KEY = 'archiv_info_greg_tkkg_dismissed';
-    const infoModal = document.getElementById('infoModal');
-
-    function closeInfoModal() {
-      if (infoModal) infoModal.classList.remove('active');
-    }
-
-    function initInfoModal() {
-      if (!infoModal) return;
-      let dismissed = false;
-      try {
-        dismissed = localStorage.getItem(INFO_MODAL_KEY) === '1';
-      } catch (e) {}
-
-      if (!dismissed) {
-        infoModal.classList.add('active');
-      }
-
-      document.getElementById('infoModalOkBtn').addEventListener('click', closeInfoModal);
-      document.getElementById('infoModalClose').addEventListener('click', closeInfoModal);
-      document.getElementById('infoModalDismissBtn').addEventListener('click', () => {
-        try {
-          localStorage.setItem(INFO_MODAL_KEY, '1');
-        } catch (e) {}
-        closeInfoModal();
-      });
-      infoModal.addEventListener('click', (e) => {
-        if (e.target === infoModal) closeInfoModal();
-      });
-    }
-
-    // Install as App (PWA) Tutorial Modal
-    function initInstallModal() {
-      const openBtn = document.getElementById('openInstallBtn');
-      const modal = document.getElementById('installModal');
-      const closeBtn = document.getElementById('installModalClose');
-      const doneBtn = document.getElementById('installModalDoneBtn');
-      const nativeBtn = document.getElementById('installNativeBtn');
-      const tabAndroid = document.getElementById('tabAndroid');
-      const tabIOS = document.getElementById('tabIOS');
-      const panelAndroid = document.getElementById('panelAndroid');
-      const panelIOS = document.getElementById('panelIOS');
-      if (!openBtn || !modal) return;
-
-      const selectTab = (platform) => {
-        const isIosTab = platform === 'ios';
-        tabAndroid.classList.toggle('active', !isIosTab);
-        tabAndroid.setAttribute('aria-selected', String(!isIosTab));
-        tabIOS.classList.toggle('active', isIosTab);
-        tabIOS.setAttribute('aria-selected', String(isIosTab));
-        panelAndroid.style.display = isIosTab ? 'none' : 'block';
-        panelIOS.style.display = isIosTab ? 'block' : 'none';
-      };
-
-      const syncInstallUI = () => {
-        const pwa = window.ArchivPWA;
-        const standalone = pwa ? pwa.isStandalone() : false;
-        openBtn.classList.toggle('hidden', standalone);
-        if (nativeBtn) {
-          nativeBtn.style.display = pwa && pwa.canPrompt() && !standalone ? 'inline-flex' : 'none';
-        }
-      };
-
-      const isIOSDevice = /iphone|ipad|ipod/i.test(navigator.userAgent);
-      selectTab(isIOSDevice ? 'ios' : 'android');
-      syncInstallUI();
-
-      openBtn.addEventListener('click', () => {
-        syncInstallUI();
-        modal.classList.add('active');
-      });
-      const closeInstall = () => modal.classList.remove('active');
-      closeBtn.addEventListener('click', closeInstall);
-      doneBtn.addEventListener('click', closeInstall);
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) closeInstall();
-      });
-      tabAndroid.addEventListener('click', () => selectTab('android'));
-      tabIOS.addEventListener('click', () => selectTab('ios'));
-
-      nativeBtn.addEventListener('click', async () => {
-        if (window.ArchivPWA && window.ArchivPWA.canPrompt()) {
-          const accepted = await window.ArchivPWA.promptInstall();
-          if (accepted) closeInstall();
-          syncInstallUI();
-        }
-      });
-
-      window.addEventListener('archiv_install_available', syncInstallUI);
-      window.addEventListener('archiv_app_installed', () => {
-        syncInstallUI();
-        closeInstall();
-      });
-    }
-
-    // Offline Downloads Manager Modal
-    function initDownloadsModal() {
-      const openBtn = document.getElementById('openDownloadsBtn');
-      const label = document.getElementById('downloadsBtnLabel');
-      const modal = document.getElementById('downloadsModal');
-      const closeBtn = document.getElementById('downloadsModalClose');
-      const doneBtn = document.getElementById('downloadsModalDoneBtn');
-      const clearBtn = document.getElementById('clearAllDownloadsBtn');
-      const listEl = document.getElementById('downloadsListContainer');
-      const infoEl = document.getElementById('downloadsStorageInfo');
-      if (!openBtn || !modal || !window.ArchivOffline) return;
-
-      const render = () => {
-        const all = window.ArchivOffline.getAll();
-        const totalSize = window.ArchivOffline.getTotalSize();
-        if (label) {
-          label.textContent = all.length > 0 ? `Downloads (${all.length})` : 'Downloads';
-        }
-        if (infoEl) {
-          infoEl.textContent = all.length > 0
-            ? `${all.length} Titel • ${window.ArchivOffline.formatBytes(totalSize)} offline gespeichert`
-            : 'Noch nichts offline gespeichert';
-        }
-        if (clearBtn) {
-          clearBtn.style.display = all.length > 0 ? 'inline-flex' : 'none';
-        }
-
-        if (all.length === 0) {
-          listEl.innerHTML = `<p>Tippe in einem Hörbuch auf <strong>„Band offline speichern“</strong> oder im Vollbild-Player oben auf das Download-Symbol, um Titel ohne Internet zu hören.</p>`;
-          return;
-        }
-
-        // Group by showId + album
-        const groups = {};
-        all.forEach((item) => {
-          const key = `${item.showId}__${item.album || item.title}`;
-          if (!groups[key]) {
-            groups[key] = {
-              showId: item.showId,
-              showName: item.showName || item.showId.toUpperCase(),
-              label: item.album || item.title,
-              cover: item.cover,
-              bandId: item.bandId,
-              firstUrl: item.url,
-              items: [],
-              size: 0
-            };
-          }
-          groups[key].items.push(item);
-          groups[key].size += Number(item.size) || 0;
-        });
-
-        listEl.innerHTML = '';
-        Object.values(groups).forEach((g) => {
-          const row = document.createElement('div');
-          row.style.cssText = 'display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid var(--border);margin-bottom:8px;';
-          const coverSrc = ArchivAudioPlayer.resolveCoverPath(g.cover, g.showId, 'root');
-          const resumeParams = new URLSearchParams();
-          if (g.firstUrl) resumeParams.set('url', g.firstUrl);
-          if (g.bandId) resumeParams.set('band', g.bandId);
-          const resumeHref = `${g.showId}/index.html?${resumeParams.toString()}`;
-          const countLabel = g.items.length === 1 ? '1 Datei' : `${g.items.length} Kapitel`;
-          row.innerHTML = `
-            <img src="${coverSrc}" alt="" style="width:42px;height:42px;border-radius:8px;object-fit:cover;flex-shrink:0;" onerror="this.src=FALLBACK_COVER_SVG;">
-            <a href="${resumeHref}" style="flex:1;min-width:0;text-decoration:none;color:inherit;">
-              <div style="font-size:0.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${g.label}</div>
-              <div style="font-size:0.78rem;color:var(--text-muted);">${g.showName} • ${countLabel} • ${window.ArchivOffline.formatBytes(g.size)}</div>
-            </a>
-            <button type="button" class="modal-close" title="Löschen" aria-label="Löschen" style="flex-shrink:0;">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                <line x1="18" y1="6" x2="6" y2="18"></line>
-                <line x1="6" y1="6" x2="18" y2="18"></line>
+          <div class="sp-lib-top-right">
+            <button id="sp-lib-search-btn" type="button" class="sp-icon-btn" aria-label="Suchen">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="20" y1="20" x2="16.5" y2="16.5"></line>
               </svg>
             </button>
-          `;
-          row.querySelector('button').addEventListener('click', async () => {
-            await window.ArchivOffline.removeGroup(g.items.map((x) => x.url));
-            render();
-          });
-          listEl.appendChild(row);
-        });
-      };
+            <button id="sp-lib-dl-btn" type="button" class="sp-icon-btn" title="Offline-Downloads" aria-label="Offline-Downloads">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="sp-chip-row">
+          <button type="button" class="sp-chip" data-lib-filter="hoerspiele">Hörspiele</button>
+          <button type="button" class="sp-chip" data-lib-filter="hoerbuecher">Hörbücher</button>
+          <button type="button" class="sp-chip" data-lib-filter="downloads">Downloads</button>
+        </div>
+      </header>
 
-      const close = () => modal.classList.remove('active');
-      openBtn.addEventListener('click', () => {
-        render();
-        modal.classList.add('active');
-      });
-      closeBtn.addEventListener('click', close);
-      doneBtn.addEventListener('click', close);
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) close();
-      });
-      clearBtn.addEventListener('click', async () => {
-        if (confirm('Alle offline gespeicherten Hörbücher und Folgen wirklich löschen?')) {
-          await window.ArchivOffline.clearAll();
-          render();
-        }
-      });
-      window.addEventListener('archiv_offline_updated', render);
-      render();
-    }
+      <div class="sp-lib-controls">
+        <button id="sp-lib-sort-btn" type="button" class="sp-sort-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="7 9 12 4 17 9"></polyline>
+            <polyline points="7 15 12 20 17 15"></polyline>
+          </svg>
+          <span id="sp-sort-label">Zuletzt</span>
+        </button>
+        <button id="sp-lib-view-btn" type="button" class="sp-icon-btn" aria-label="Ansicht wechseln">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="4" width="6.5" height="6.5" rx="1"></rect>
+            <rect x="13.5" y="4" width="6.5" height="6.5" rx="1"></rect>
+            <rect x="4" y="13.5" width="6.5" height="6.5" rx="1"></rect>
+            <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"></rect>
+          </svg>
+        </button>
+      </div>
 
-    // Init
-    updateGreeting();
-    fetchShowList();
-    renderHistorySection();
-    initInfoModal();
-    initInstallModal();
-    initDownloadsModal();
-  </script>
+      <div id="sp-lib-list" class="sp-lib-list"></div>
+    </section>
+
+    <!-- UNIFIED SERIES / ARTIST / ALBUM VIEW (persistent audio across all shows) -->
+    <section id="view-series" class="sp-view"></section>
+  </div>
+
+  <!-- FLOATING COLORED MINI PLAYER -->
+  <div id="sp-mini-player" class="sp-mini-player">
+    <div id="sp-mini-open-np" style="display:flex;align-items:center;gap:10px;flex:1;min-width:0;">
+      <img id="sp-mini-cover" class="sp-mini-cover" src="assets/icons/icon-192.png" alt="" />
+      <div class="sp-mini-meta">
+        <div id="sp-mini-title" class="sp-mini-title"></div>
+        <div id="sp-mini-sub" class="sp-mini-sub"></div>
+      </div>
+    </div>
+    <button id="sp-mini-dl-btn" type="button" class="sp-dl-btn" aria-label="Herunterladen"></button>
+    <button id="sp-mini-play-btn" type="button" class="sp-mini-play" aria-label="Play / Pause"></button>
+    <div class="sp-mini-progress"><div id="sp-mini-progress-fill" class="sp-mini-progress-fill"></div></div>
+  </div>
+
+  <!-- BOTTOM 3-TAB NAV -->
+  <nav class="sp-bottom-nav" aria-label="Navigation">
+    <div class="sp-bottom-nav-inner">
+      <button type="button" class="sp-tab active" data-tab="home">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 3 3 10v11h6v-6h6v6h6V10L12 3Z"></path>
+        </svg>
+        <span>Start</span>
+      </button>
+      <button type="button" class="sp-tab" data-tab="search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.5" y2="16.5"></line>
+        </svg>
+        <span>Suche</span>
+      </button>
+      <button type="button" class="sp-tab" data-tab="library">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="5" y2="19"></line>
+          <line x1="10" y1="5" x2="10" y2="19"></line>
+          <path d="M15 5l4 14"></path>
+        </svg>
+        <span>Bibliothek</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PROFILE SIDE DRAWER (Screenshot 4) -->
+  <div id="sp-drawer-backdrop" class="sp-drawer-backdrop"></div>
+  <aside id="sp-drawer" class="sp-drawer" aria-label="Profil & Einstellungen">
+    <div class="sp-drawer-profile">
+      <div class="sp-avatar-btn" style="width:46px;height:46px;font-size:0.88rem;">p1di</div>
+      <div>
+        <div style="font-size:1.2rem;font-weight:700;">p1di</div>
+        <div style="font-size:0.82rem;color:var(--sp-sub);">Hörspielarchiv</div>
+      </div>
+    </div>
+    <button id="sp-drawer-history" type="button" class="sp-drawer-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+      <span>Verlauf</span>
+    </button>
+    <button id="sp-drawer-downloads" type="button" class="sp-drawer-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12z"/><path d="M12 6.05a1 1 0 0 1 1 1v7.486l1.793-1.793a1 1 0 1 1 1.414 1.414L12 18.364l-4.207-4.207a1 1 0 1 1 1.414-1.414L11 14.536V7.05a1 1 0 0 1 1-1z"/></svg>
+      <span>Downloads</span>
+    </button>
+    <button id="sp-drawer-updates" type="button" class="sp-drawer-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      <span>Neuigkeiten</span>
+    </button>
+    <button id="sp-drawer-install" type="button" class="sp-drawer-item">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+      <span>Als App installieren</span>
+    </button>
+    <a href="https://github.com/p1di" target="_blank" rel="noopener noreferrer" class="sp-drawer-item" style="margin-top:auto;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+      <span>Source Code (github.com/p1di)</span>
+    </a>
+    <a href="https://rentry.co/hoerspiele" target="_blank" rel="noopener noreferrer" class="sp-drawer-item" style="color:var(--sp-sub);">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      <span>rentry.co/hoerspiele</span>
+    </a>
+  </aside>
+
+  <!-- FULLSCREEN NOW PLAYING (Screenshot 7) -->
+  <div id="sp-np-overlay" class="sp-np-overlay">
+    <div class="sp-np-inner">
+      <div class="sp-np-top">
+        <button id="sp-np-close" type="button" class="sp-icon-btn" aria-label="Schließen">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="sp-np-top-center">
+          <div class="sp-np-from">Wiedergabe aus</div>
+          <div id="sp-np-ctx" class="sp-np-ctx">Hörspielarchiv</div>
+        </div>
+        <button id="sp-np-open-show" type="button" class="sp-icon-btn" title="Zur Serie" aria-label="Zur Serie">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>
+        </button>
+      </div>
+
+      <div class="sp-np-art-wrap">
+        <img id="sp-np-art" class="sp-np-art" src="assets/icons/icon-192.png" alt="" />
+      </div>
+
+      <div>
+        <div class="sp-np-meta-row">
+          <div class="sp-np-titles">
+            <div id="sp-np-title" class="sp-np-title"></div>
+            <div id="sp-np-sub" class="sp-np-sub"></div>
+          </div>
+          <button id="sp-np-dl-btn" type="button" class="sp-dl-btn" aria-label="Herunterladen"></button>
+        </div>
+
+        <div id="sp-np-scrub-wrap" class="sp-np-scrub-wrap">
+          <div class="sp-np-scrub-track"><div id="sp-np-scrub-fill" class="sp-np-scrub-fill"></div></div>
+          <div class="sp-np-times num"><span id="sp-np-cur">0:00</span><span id="sp-np-total">0:00</span></div>
+        </div>
+
+        <div class="sp-np-controls">
+          <button id="sp-np-back15" type="button" class="sp-icon-btn" title="15s zurück" aria-label="15s zurück">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+          </button>
+          <button id="sp-np-prev" type="button" class="sp-icon-btn" aria-label="Zurück">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M19 20 9 12l10-8v16ZM5 19V5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <button id="sp-np-play-btn" type="button" class="sp-np-play-circle" aria-label="Play / Pause"></button>
+          <button id="sp-np-next" type="button" class="sp-icon-btn" aria-label="Weiter">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="m5 4 10 8-10 8V4ZM19 5v14" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <button id="sp-np-fwd15" type="button" class="sp-icon-btn" title="15s vor" aria-label="15s vor">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          </button>
+        </div>
+
+        <div class="sp-np-footer">
+          <div class="sp-np-device">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="14" r="3"/></svg>
+            <span id="sp-np-device-label">Archive.org Stream</span>
+          </div>
+          <button type="button" class="sp-icon-btn" onclick="document.getElementById('sp-np-open-show').click();" aria-label="Kapitel">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALS -->
+  <div id="sp-info-modal" class="sp-modal" role="dialog" aria-modal="true">
+    <div class="sp-modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h2 style="font-size:1.25rem;font-weight:700;">Hörspielarchiv Update</h2>
+        <button type="button" class="sp-icon-btn" data-close-modal="sp-info-modal">✕</button>
+      </div>
+      <p style="font-size:0.9rem;color:var(--sp-sub);line-height:1.45;">Neue Hörbücher:</p>
+      <ul class="sp-update-list">
+        <li><span class="sp-update-dot"></span><span><strong style="color:#fff;">Känguru-Chroniken</strong> (1–4, komplett)</span></li>
+        <li><span class="sp-update-dot"></span><span><strong style="color:#fff;">Gregs Tagebuch</strong> (1–21, komplett)</span></li>
+      </ul>
+      <a href="https://github.com/p1di/archiv" target="_blank" rel="noopener noreferrer" class="sp-update-gh">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+        <span>github.com/p1di/archiv</span>
+      </a>
+      <div style="display:flex;gap:10px;">
+        <button id="sp-info-dismiss" type="button" style="flex:1;height:42px;border-radius:9999px;border:1px solid #727272;font-weight:700;font-size:0.88rem;">Nicht mehr anzeigen</button>
+        <button id="sp-info-ok" type="button" style="flex:1;height:42px;border-radius:9999px;background:var(--sp-green);color:#000;font-weight:700;font-size:0.9rem;">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="sp-downloads-modal" class="sp-modal" role="dialog" aria-modal="true">
+    <div class="sp-modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;">
+        <div>
+          <h2 style="font-size:1.25rem;font-weight:700;">Downloads</h2>
+          <div id="sp-dl-modal-info" style="font-size:0.82rem;color:var(--sp-sub);margin-top:2px;"></div>
+        </div>
+        <button type="button" class="sp-icon-btn" data-close-modal="sp-downloads-modal">✕</button>
+      </div>
+      <div id="sp-dl-modal-body" style="max-height:52vh;overflow-y:auto;margin-bottom:16px;"></div>
+      <div style="display:flex;gap:10px;">
+        <button id="sp-dl-clear-all" type="button" style="height:40px;padding:0 18px;border-radius:9999px;border:1px solid #727272;font-weight:700;font-size:0.86rem;display:none;">Alle löschen</button>
+        <button type="button" data-close-modal="sp-downloads-modal" style="flex:1;height:40px;border-radius:9999px;background:var(--sp-green);color:#000;font-weight:700;font-size:0.9rem;">Fertig</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-part Episode Modal (Die dr3i) -->
+  <div id="sp-parts-modal" class="sp-modal" role="dialog" aria-modal="true">
+    <div class="sp-modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;">
+        <div>
+          <h2 id="sp-parts-title" style="font-size:1.15rem;font-weight:700;"></h2>
+          <div id="sp-parts-sub" style="font-size:0.82rem;color:var(--sp-sub);margin-top:2px;"></div>
+        </div>
+        <button type="button" class="sp-icon-btn" data-close-modal="sp-parts-modal">✕</button>
+      </div>
+      <div id="sp-parts-body" style="max-height:56vh;overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <div id="sp-install-modal" class="sp-modal" role="dialog" aria-modal="true">
+    <div class="sp-modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h2 style="font-size:1.25rem;font-weight:700;">Als App installieren</h2>
+        <button type="button" class="sp-icon-btn" data-close-modal="sp-install-modal">✕</button>
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:14px;">
+        <button id="sp-inst-tab-a" type="button" class="sp-chip active" style="flex:1;">Android (Chrome)</button>
+        <button id="sp-inst-tab-i" type="button" class="sp-chip" style="flex:1;">iPhone (Safari)</button>
+      </div>
+      <div id="sp-inst-android" style="font-size:0.9rem;line-height:1.6;color:var(--sp-sub);">
+        <p><strong style="color:#fff;">1.</strong> Oben rechts auf die <strong style="color:#fff;">drei Punkte (⋮)</strong> tippen.</p>
+        <p><strong style="color:#fff;">2.</strong> <strong style="color:#fff;">„App installieren“</strong> oder „Zum Startbildschirm hinzufügen“ wählen.</p>
+        <p><strong style="color:#fff;">3.</strong> Mit <strong style="color:#fff;">„Installieren“</strong> bestätigen — fertig!</p>
+      </div>
+      <div id="sp-inst-ios" class="hidden" style="font-size:0.9rem;line-height:1.6;color:var(--sp-sub);">
+        <p><strong style="color:#fff;">1.</strong> Diese Seite direkt in <strong style="color:#fff;">Safari</strong> öffnen.</p>
+        <p><strong style="color:#fff;">2.</strong> Unten auf das <strong style="color:#fff;">Teilen-Symbol</strong> (Quadrat mit Pfeil) tippen.</p>
+        <p><strong style="color:#fff;">3.</strong> <strong style="color:#fff;">„Zum Home-Bildschirm“</strong> wählen und <strong style="color:#fff;">„Hinzufügen“</strong> drücken.</p>
+      </div>
+      <div style="display:flex;gap:10px;margin-top:18px;">
+        <button id="sp-inst-native" type="button" class="hidden" style="flex:1;height:42px;border-radius:9999px;background:var(--sp-green);color:#000;font-weight:700;">Jetzt installieren</button>
+        <button type="button" data-close-modal="sp-install-modal" style="flex:1;height:42px;border-radius:9999px;border:1px solid #727272;font-weight:700;">Verstanden</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOADING OVERLAY -->
+  <div id="sp-loading" class="sp-loading-overlay" role="status" aria-live="polite">
+    <div class="sp-loading-card">
+      <div class="sp-spinner"></div>
+      <div id="sp-loading-title" style="font-weight:600;font-size:0.95rem;"></div>
+      <div id="sp-loading-msg" style="font-size:0.82rem;color:var(--sp-sub);"></div>
+      <button id="sp-loading-cancel" type="button" style="margin-top:4px;padding:7px 16px;border-radius:9999px;border:1px solid #555;font-size:0.82rem;font-weight:600;">Abbrechen</button>
+    </div>
+  </div>
+
+  <script src="assets/js/untitled-resolver.js"></script>
+  <script src="assets/js/offline.js"></script>
+  <script src="assets/js/spotify-home.js"></script>
 </body>
 </html>

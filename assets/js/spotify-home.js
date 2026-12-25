@@ -1,0 +1,1922 @@
+/* ==========================================================================
+   spotify-home.js — Unified Persistent-Audio SPA for p1di/archiv
+   One persistent <audio> element keeps playing seamlessly while navigating
+   between Home, Search, Your Library, and all 6 shows (Artist/Album Views).
+   ========================================================================== */
+
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (s) =>
+    String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+
+  const SHOW_TINTS = {
+    ddf: '#1b3146',
+    hp: '#2a223d',
+    alf: '#472a18',
+    greg: '#5c4610',
+    kanguru: '#4a242a',
+    tkkg: '#1e3a2f'
+  };
+
+  const SHOW_TYPES = {
+    ddf: 'Hörspiel',
+    hp: 'Hörbuch',
+    alf: 'Hörspiel',
+    greg: 'Hörbuch',
+    kanguru: 'Hörbuch',
+    tkkg: 'Hörspiel'
+  };
+
+  const SHOW_SUBTITLES = {
+    ddf: 'Justus Jonas, Peter Shaw & Bob Andrews • Archive.org',
+    hp: 'J.K. Rowling • gelesen von Rufus Beck',
+    alf: '49 Original-Hörspiele • Archive.org',
+    greg: 'Jeff Kinney • Nick Romeo Reimann',
+    kanguru: 'Marc-Uwe Kling • Komplett',
+    tkkg: 'Bald verfügbar'
+  };
+
+  const ICONS = {
+    back: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>`,
+    verified: `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#3D91F4"/><path d="M8 12.5l2.7 2.7L16.5 9" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    dlDefault: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12z"/><path d="M12 6.05a1 1 0 0 1 1 1v7.486l1.793-1.793a1 1 0 1 1 1.414 1.414L12 18.364l-4.207-4.207a1 1 0 1 1 1.414-1.414L11 14.536V7.05a1 1 0 0 1 1-1z"/></svg>`,
+    dlSaved: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12zm12-4.95a1 1 0 1 0-2 0v7.486l-1.793-1.793a1 1 0 1 0-1.414 1.414L12 18.364l4.207-4.207a1 1 0 0 0-1.414-1.414L13 14.536V7.05z"/></svg>`,
+    dlLoading: `<svg class="sp-dl-spin-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="rgba(30,215,96,0.28)" stroke-width="2"/><path class="sp-dl-arc" d="M12 2.5a9.5 9.5 0 0 1 9.5 9.5" fill="none" stroke="#1ed760" stroke-width="2.2" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1" fill="#1ed760"/></svg>`,
+    chev: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>`,
+    play: `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>`,
+    pause: `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>`,
+    playLg: `<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>`,
+    pauseLg: `<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>`
+  };
+
+  let shows = [];
+  let catalog = [];
+  const showData = {
+    greg: [],
+    hp: [],
+    ddf: [],
+    dr3i: [],
+    alf: [],
+    kanguru: []
+  };
+
+  let activeTab = 'home';
+  let homeFilter = 'all';
+  let libFilter = 'all';
+  let libSort = localStorage.getItem('archiv_lib_sort') || 'recents';
+  let libView = localStorage.getItem('archiv_lib_view') || 'list';
+  let searchQuery = '';
+
+  // Series / Artist view state
+  let activeShowId = null;
+  let activeBandId = null;
+  let ddfCat = 'serie';
+  let seriesSearch = '';
+  let bandDownloadAbort = null;
+
+  // Throttled viewport cover loader for DDF (max 5/s)
+  let coverObserver = null;
+  let coverQueue = [];
+  let coverFetchTimes = [];
+  let coverTimer = null;
+
+  // Shared persistent audio engine (NEVER destroyed on view navigation)
+  let activeAudio = new Audio();
+  activeAudio.preload = 'auto';
+  let preloadAudio = new Audio();
+  preloadAudio.preload = 'auto';
+  let preloadedUrl = null;
+  let preloadedIndex = -1;
+  let activeBlobUrl = null;
+  let preloadBlobUrl = null;
+  let currentTrack = null;
+  let currentPlaylist = [];
+  let currentIndex = -1;
+  let isPlaying = false;
+  let shouldBePlaying = false;
+  let retryCount = 0;
+  let retryTimer = null;
+  let loadingTimer = null;
+  let preResolvedNext = false;
+  let lastHistorySave = 0;
+  let isScrubbing = false;
+
+  const FALLBACK_COVER_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2318181c'/%3E%3C/svg%3E";
+
+  function showLoading(track, msg = 'Lädt…') {
+    clearTimeout(loadingTimer);
+    loadingTimer = setTimeout(() => {
+      const ov = $('#sp-loading');
+      if (!ov) return;
+      $('#sp-loading-title').textContent = (track && track.title) || 'Audio';
+      $('#sp-loading-msg').textContent = msg;
+      ov.classList.add('visible');
+    }, 180);
+  }
+
+  function hideLoading() {
+    clearTimeout(loadingTimer);
+    $('#sp-loading')?.classList.remove('visible');
+  }
+
+  function formatTime(sec) {
+    if (!sec || isNaN(sec)) return '0:00';
+    const total = Math.floor(sec);
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    if (m >= 60) {
+      const h = Math.floor(m / 60);
+      const rm = m % 60;
+      return `${h}:${rm.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+    }
+    return `${m}:${s.toString().padStart(2, '0')}`;
+  }
+
+  function getListeningHistory() {
+    try {
+      const raw = localStorage.getItem('archiv_listening_history');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) return parsed;
+      }
+    } catch (_) {}
+    return [];
+  }
+
+  function resolveCoverPath(cover, showId, context = 'root') {
+    if (!cover) return FALLBACK_COVER_SVG;
+    if (/^(https?:|data:)/i.test(cover)) return cover;
+    let clean = String(cover).replace(/^(\.\/|\/)/, '');
+    if (showId && clean.startsWith(showId + '/')) {
+      clean = clean.substring(showId.length + 1);
+    }
+    if (!showId) return clean;
+    if (context === 'root') return `${showId}/${clean}`;
+    if (context === showId) return clean;
+    return `../${showId}/${clean}`;
+  }
+
+  function getShowFallbackCover(showId) {
+    const sh = shows.find((s) => s.id === showId);
+    if (sh && sh.cover) return sh.cover;
+    if (showId === 'ddf') return 'ddf/cover.png';
+    return showId ? `${showId}/cover.jpg` : 'assets/icons/icon-192.png';
+  }
+
+  function imgFallbackAttr(fallback) {
+    return `onerror="this.onerror=null;this.src='${esc(fallback || 'assets/icons/icon-192.png')}';"`;
+  }
+
+  function clearRetryTimer() {
+    if (retryTimer) {
+      clearTimeout(retryTimer);
+      retryTimer = null;
+    }
+  }
+
+  function saveHistory(force = false) {
+    if (!currentTrack || !currentTrack.url || !activeAudio.duration || activeAudio.currentTime < 2) return;
+    const now = Date.now();
+    if (!force && now - lastHistorySave < 4000) return;
+    lastHistorySave = now;
+    try {
+      const cur = Math.floor(activeAudio.currentTime);
+      const dur = Math.floor(activeAudio.duration);
+      const pct = Math.min(100, Math.max(1, Math.round((cur / dur) * 100)));
+      const item = {
+        id: currentTrack.url,
+        showId: currentTrack.showId || 'ddf',
+        showName: currentTrack.showName || 'Hörspielarchiv',
+        title: currentTrack.title || 'Unbekannt',
+        subtitle: currentTrack.album || currentTrack.artist || '',
+        cover: currentTrack.cover || 'assets/icons/icon-192.png',
+        url: currentTrack.url,
+        currentTime: cur,
+        duration: dur,
+        progressPct: pct,
+        timestamp: now,
+        bandId: currentTrack.bandId || null
+      };
+      let history = [];
+      try {
+        const raw = localStorage.getItem('archiv_listening_history');
+        if (raw) history = JSON.parse(raw) || [];
+      } catch (_) {}
+      history = history.filter((h) => h.url !== item.url && !(h.showId === item.showId && h.title === item.title));
+      history.unshift(item);
+      if (history.length > 30) history = history.slice(0, 30);
+      localStorage.setItem('archiv_listening_history', JSON.stringify(history));
+    } catch (_) {}
+  }
+
+  function normalizeCover(raw, showId, fallback) {
+    if (!raw) return fallback;
+    if (/^(https?:|data:)/i.test(raw)) return raw;
+    const clean = raw.replace(/^(\.\/|\/)/, '');
+    if (clean.startsWith(showId + '/')) return clean;
+    return `${showId}/${clean}`;
+  }
+
+  // Data loading (100% real repo JSON + live untitled.stream API)
+  async function loadAllData() {
+    try {
+      const r = await fetch('shows.json?t=' + Date.now());
+      if (r.ok) shows = await r.json();
+    } catch (_) {}
+
+    const entries = [];
+
+    // Gregs Tagebuch (21 Bände)
+    try {
+      const r = await fetch('greg/data/books.json');
+      if (r.ok) {
+        const books = await r.json();
+        showData.greg = books.map((b) => ({
+          ...b,
+          fullCover: normalizeCover(b.cover, 'greg', 'greg/cover.jpg'),
+          chapters: (b.chapters || []).map((c) => ({
+            ...c,
+            artist: b.narrator || 'Nick Romeo Reimann',
+            album: b.title,
+            cover: normalizeCover(b.cover, 'greg', 'greg/cover.jpg'),
+            showId: 'greg',
+            showName: 'Gregs Tagebuch',
+            bandId: b.id
+          }))
+        }));
+        showData.greg.forEach((b) => {
+          entries.push({
+            kind: 'book',
+            showId: 'greg',
+            showName: 'Gregs Tagebuch',
+            title: b.title,
+            sub: `Hörbuch • ${b.chapterCount} Kapitel`,
+            cover: b.fullCover,
+            bandId: b.id,
+            href: `#show/greg/${b.id}`,
+            firstTrack: b.chapters[0] || null,
+            playlist: b.chapters
+          });
+        });
+      }
+    } catch (_) {}
+
+    // Harry Potter (7 Bände)
+    try {
+      const r = await fetch('hp/data/books.json');
+      if (r.ok) {
+        const books = await r.json();
+        showData.hp = books.map((b) => ({
+          ...b,
+          fullCover: normalizeCover(b.cover, 'hp', 'hp/cover.jpg'),
+          chapters: (b.chapters || []).map((c) => ({
+            ...c,
+            artist: b.narrator || 'Rufus Beck',
+            album: b.title,
+            cover: normalizeCover(b.cover, 'hp', 'hp/cover.jpg'),
+            showId: 'hp',
+            showName: 'Harry Potter',
+            bandId: b.id
+          }))
+        }));
+        showData.hp.forEach((b) => {
+          entries.push({
+            kind: 'book',
+            showId: 'hp',
+            showName: 'Harry Potter',
+            title: b.title,
+            sub: `Hörbuch • Rufus Beck • ${b.chapterCount} Kapitel`,
+            cover: b.fullCover,
+            bandId: b.id,
+            href: `#show/hp/${b.id}`,
+            firstTrack: b.chapters[0] || null,
+            playlist: b.chapters
+          });
+        });
+      }
+    } catch (_) {}
+
+    // Dynamic untitled.stream shows (Känguru Chroniken 1-4)
+    const untitledShows = shows.filter((s) => s.source === 'untitled' && s.untitledId);
+    for (const sh of untitledShows) {
+      const fallbackCover = sh.cover || `${sh.path}/cover.jpg`;
+      let cover = fallbackCover;
+      let artistName = sh.id === 'kanguru' ? 'Marc-Uwe Kling' : (sh.title || '');
+      let loadedTracks = [];
+      const apiBase = typeof sh.apiBase === 'string' ? sh.apiBase.trim() : '';
+
+      if (window.UntitledResolver) {
+        try {
+          const proj = await window.UntitledResolver.fetchProject(sh.untitledId, { apiBase });
+          if (proj && Array.isArray(proj.tracks) && proj.tracks.length) {
+            if (proj.artwork_url) cover = proj.artwork_url;
+            if (proj.artist && proj.artist !== 'kanguru1') artistName = proj.artist;
+            loadedTracks = proj.tracks.map((tr, i) => ({
+              index: tr.index || i + 1,
+              num: tr.index || i + 1,
+              id: tr.id || `${sh.id}-${i + 1}`,
+              title: tr.title,
+              artist: artistName,
+              album: sh.title || proj.title,
+              duration: Number(tr.duration) || 0,
+              durationStr: window.UntitledResolver.formatDuration(tr.duration),
+              cover,
+              fallbackCover,
+              source: 'untitled',
+              projectId: sh.untitledId,
+              apiBase,
+              raw_audio_url: tr.raw_audio_url,
+              object_path: tr.object_path,
+              url: '',
+              showId: sh.id,
+              showName: sh.title
+            }));
+          }
+        } catch (_) {}
+      }
+
+      if (!loadedTracks.length && sh.path) {
+        try {
+          const r = await fetch(`${sh.path}/data/tracks.json`);
+          if (r.ok) {
+            const list = await r.json();
+            loadedTracks = list.map((tr, i) => ({
+              ...tr,
+              index: tr.index || i + 1,
+              num: tr.num || i + 1,
+              durationStr: tr.durationStr || (window.UntitledResolver ? window.UntitledResolver.formatDuration(tr.duration) : ''),
+              cover: normalizeCover(tr.cover, sh.id, fallbackCover),
+              fallbackCover,
+              apiBase,
+              source: 'untitled',
+              showId: sh.id,
+              showName: sh.title
+            }));
+          }
+        } catch (_) {}
+      }
+
+      showData[sh.id] = loadedTracks;
+      loadedTracks.forEach((tr, idx) => {
+        entries.push({
+          kind: 'book',
+          showId: sh.id,
+          showName: sh.title,
+          title: tr.title,
+          sub: `Hörbuch • ${artistName}${tr.durationStr ? ' • ' + tr.durationStr : ''}`,
+          cover: tr.cover || fallbackCover,
+          fallbackCover,
+          href: `#show/${sh.id}`,
+          firstTrack: tr,
+          playlist: loadedTracks,
+          startIndex: idx
+        });
+      });
+    }
+
+    // ALF (49 Folgen)
+    try {
+      const r = await fetch('alf/data/tracks.json');
+      if (r.ok) {
+        const list = await r.json();
+        showData.alf = list.map((ep, i) => ({
+          num: ep.num || i + 1,
+          title: ep.title,
+          url: ep.url,
+          duration: ep.duration,
+          durationStr: ep.duration ? formatTime(ep.duration) : '',
+          size: ep.size,
+          artist: 'ALF',
+          album: 'ALF Hörspiele',
+          cover: normalizeCover(ep.cover, 'alf', 'alf/cover.jpg'),
+          showId: 'alf',
+          showName: 'ALF'
+        }));
+        showData.alf.forEach((tr, idx) => {
+          entries.push({
+            kind: 'episode',
+            showId: 'alf',
+            showName: 'ALF',
+            title: tr.title,
+            sub: 'Hörspiel • ALF',
+            cover: tr.cover,
+            href: `#show/alf`,
+            firstTrack: tr,
+            playlist: showData.alf,
+            startIndex: idx
+          });
+        });
+      }
+    } catch (_) {}
+
+    // Die drei ??? (118 Folgen) + Die dr3i (9 Folgen)
+    try {
+      const r = await fetch('ddf/data/episodes.json');
+      if (r.ok) {
+        const list = await r.json();
+        showData.ddf = list.map((ep) => ({
+          id: `serie_${ep.num}`,
+          num: ep.num,
+          numStr: ep.numStr,
+          title: `${ep.numStr}: ${ep.title}`,
+          rawTitle: ep.title,
+          url: ep.url,
+          duration: ep.duration,
+          durationStr: ep.duration ? `${Math.round(ep.duration / 60)} Min.` : '',
+          size: ep.size,
+          artist: ep.author || 'Die drei ???',
+          album: `Folge ${ep.numStr}`,
+          cover: normalizeCover(ep.cover, 'ddf', `https://dreimetadaten.de/data/Serie/${ep.numStr}/cover.png`),
+          showId: 'ddf',
+          showName: 'Die drei ???'
+        }));
+        showData.ddf.forEach((tr, idx) => {
+          entries.push({
+            kind: 'episode',
+            showId: 'ddf',
+            showName: 'Die drei ???',
+            title: tr.title,
+            sub: 'Hörspiel • Die drei ???',
+            cover: tr.cover,
+            href: `#show/ddf`,
+            firstTrack: tr,
+            playlist: showData.ddf,
+            startIndex: idx
+          });
+        });
+      }
+    } catch (_) {}
+
+    try {
+      const r = await fetch('ddf/data/dr3i_episodes.json');
+      if (r.ok) {
+        const list = await r.json();
+        showData.dr3i = list.map((ep) => ({
+          id: ep.id,
+          num: ep.num,
+          numStr: ep.numStr,
+          title: `${ep.numStr}: ${ep.title}`,
+          rawTitle: ep.title,
+          cover: normalizeCover(ep.cover, 'ddf', 'ddf/covers/D_1.jpg'),
+          artist: ep.author || 'DiE DR3i',
+          tracks: (ep.tracks || []).map((t, idx) => ({
+            num: t.num || idx + 1,
+            title: `${ep.numStr} • ${t.title}`,
+            shortTitle: t.title,
+            url: t.url,
+            artist: ep.author || 'DiE DR3i',
+            album: `${ep.numStr}: ${ep.title}`,
+            cover: normalizeCover(ep.cover, 'ddf', 'ddf/covers/D_1.jpg'),
+            showId: 'ddf',
+            showName: 'Die dr3i'
+          }))
+        }));
+        showData.dr3i.forEach((ep) => {
+          if (ep.tracks && ep.tracks.length) {
+            entries.push({
+              kind: 'episode',
+              showId: 'ddf',
+              showName: 'Die dr3i',
+              title: ep.title,
+              sub: `Hörspiel • Die dr3i • ${ep.tracks.length} Teile`,
+              cover: ep.cover,
+              href: '#show/ddf',
+              firstTrack: ep.tracks[0],
+              playlist: ep.tracks,
+              startIndex: 0
+            });
+          }
+        });
+      }
+    } catch (_) {}
+
+    catalog = entries;
+    renderHome();
+    renderLibrary();
+    renderSearchBrowse();
+    handleRoute();
+  }
+
+  // Audio playback helpers
+  function setImgWithFallback(imgEl, src, fallback) {
+    if (!imgEl) return;
+    imgEl.onerror = () => {
+      imgEl.onerror = null;
+      imgEl.src = fallback || 'assets/icons/icon-192.png';
+    };
+    imgEl.src = src || fallback || 'assets/icons/icon-192.png';
+  }
+
+  function syncPlayerUI() {
+    if (!currentTrack) return;
+    const tint = SHOW_TINTS[currentTrack.showId] || '#264151';
+    const fbCover = currentTrack.fallbackCover || getShowFallbackCover(currentTrack.showId);
+    const mini = $('#sp-mini-player');
+    mini.style.setProperty('--mini-tint', tint);
+    mini.classList.add('active');
+    setImgWithFallback($('#sp-mini-cover'), currentTrack.cover, fbCover);
+    $('#sp-mini-title').textContent = currentTrack.title;
+    $('#sp-mini-sub').textContent = currentTrack.album || currentTrack.showName || 'Hörspielarchiv';
+    $('#sp-mini-play-btn').innerHTML = isPlaying ? ICONS.pause : ICONS.play;
+
+    const np = $('#sp-np-overlay');
+    np.style.setProperty('--np-tint', tint);
+    $('#sp-np-ctx').textContent = currentTrack.album || currentTrack.showName || 'Hörspielarchiv';
+    setImgWithFallback($('#sp-np-art'), currentTrack.cover, fbCover);
+    $('#sp-np-title').textContent = currentTrack.title;
+    $('#sp-np-sub').textContent = `${currentTrack.showName || ''}${currentTrack.artist ? ' • ' + currentTrack.artist : ''}`;
+    $('#sp-np-play-btn').innerHTML = isPlaying ? ICONS.pauseLg : ICONS.playLg;
+
+    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack));
+    const dlSaved = !isUntitled && window.ArchivOffline && window.ArchivOffline.isDownloaded(currentTrack.url);
+    [$('#sp-mini-dl-btn'), $('#sp-np-dl-btn')].forEach((b) => {
+      if (!b) return;
+      b.style.visibility = isUntitled ? 'hidden' : 'visible';
+      b.classList.toggle('saved', Boolean(dlSaved));
+      b.innerHTML = dlSaved ? ICONS.dlSaved : ICONS.dlDefault;
+    });
+    $('#sp-np-device-label').textContent = dlSaved
+      ? 'Offline bereit'
+      : isUntitled
+        ? 'Streaming'
+        : 'Archive.org Stream';
+
+    highlightActiveRows();
+  }
+
+  function highlightActiveRows() {
+    const curTitle = currentTrack?.title || '';
+    const curUrl = currentTrack?.url || '';
+    document.querySelectorAll('#view-series .sp-chapter-row').forEach((row) => {
+      const match = (curUrl && row.dataset.url && row.dataset.url === curUrl) || (curTitle && row.dataset.title === curTitle);
+      row.classList.toggle('playing', Boolean(match));
+    });
+    const fab = $('#sp-series-fab');
+    if (fab) {
+      const sameShow = currentTrack && currentTrack.showId === activeShowId && (activeBandId === null || currentTrack.bandId === activeBandId);
+      fab.innerHTML = sameShow && isPlaying ? ICONS.pauseLg : ICONS.playLg;
+    }
+  }
+
+  function syncRowDownloadButtons() {
+    if (!window.ArchivOffline) return;
+    document.querySelectorAll('#view-series .sp-row-dl-btn').forEach((btn) => {
+      if (btn.classList.contains('loading')) return;
+      const url = btn.dataset.dlUrl;
+      const saved = Boolean(url && window.ArchivOffline.isDownloaded(url));
+      btn.classList.toggle('saved', saved);
+      btn.title = saved ? 'Offline gespeichert (entfernen)' : 'Herunterladen';
+      btn.setAttribute('aria-label', saved ? 'Offline gespeichert' : 'Herunterladen');
+      btn.innerHTML = saved ? ICONS.dlSaved : ICONS.dlDefault;
+    });
+  }
+
+  function updateMediaSession() {
+    if (!('mediaSession' in navigator) || !currentTrack) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: currentTrack.title,
+        artist: currentTrack.artist || currentTrack.showName || 'Hörspielarchiv',
+        album: currentTrack.album || currentTrack.showName || 'Hörspielarchiv',
+        artwork: [{ src: new URL(currentTrack.cover || 'assets/icons/icon-192.png', location.href).href, sizes: '512x512' }]
+      });
+      navigator.mediaSession.playbackState = isPlaying ? 'playing' : 'paused';
+      navigator.mediaSession.setActionHandler('play', () => togglePlay());
+      navigator.mediaSession.setActionHandler('pause', () => { shouldBePlaying = false; activeAudio.pause(); });
+      navigator.mediaSession.setActionHandler('previoustrack', () => {
+        if (currentIndex > 0) playFromList(currentPlaylist, currentIndex - 1);
+        else seekSafe(0);
+      });
+      navigator.mediaSession.setActionHandler('nexttrack', () => {
+        if (currentIndex < currentPlaylist.length - 1) playFromList(currentPlaylist, currentIndex + 1);
+      });
+    } catch (_) {}
+  }
+
+  function preloadNextTrack() {
+    const nextIdx = currentIndex + 1;
+    if (!currentPlaylist || nextIdx >= currentPlaylist.length) {
+      preloadedUrl = null;
+      preloadedIndex = -1;
+      return;
+    }
+    const next = currentPlaylist[nextIdx];
+    if (!next) return;
+    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(next));
+    if (isUntitled && !next.url) {
+      // Lazily resolved ~15s before track end inside timeupdate
+      preloadedUrl = null;
+      preloadedIndex = -1;
+      return;
+    }
+    const targetUrl = next.url;
+    if (!targetUrl || (preloadedIndex === nextIdx && preloadedUrl === targetUrl)) return;
+    preloadedUrl = targetUrl;
+    preloadedIndex = nextIdx;
+
+    const applyPreload = (src, isBlob) => {
+      if (preloadedIndex !== nextIdx || preloadedUrl !== targetUrl) {
+        if (isBlob && src) try { URL.revokeObjectURL(src); } catch (_) {}
+        return;
+      }
+      if (preloadBlobUrl && preloadBlobUrl !== src) {
+        try { URL.revokeObjectURL(preloadBlobUrl); } catch (_) {}
+        preloadBlobUrl = null;
+      }
+      if (isBlob) preloadBlobUrl = src;
+      try {
+        preloadAudio.src = src;
+        preloadAudio.load();
+      } catch (_) {}
+    };
+
+    if (!isUntitled && window.ArchivOffline && window.ArchivOffline.isDownloaded(targetUrl)) {
+      window.ArchivOffline.getPlaybackUrl(targetUrl).then((res) => applyPreload(res.src, res.isBlob));
+    } else {
+      applyPreload(targetUrl, false);
+    }
+  }
+
+  async function refreshExpiredTrackIfNeeded(targetTime = null, force = false) {
+    if (!currentTrack || !window.UntitledResolver || !window.UntitledResolver.isUntitledTrack(currentTrack)) {
+      return true;
+    }
+    const needsRefresh = force || window.UntitledResolver.isExpired(currentTrack) || !currentTrack.url;
+    if (!needsRefresh) return true;
+
+    const resumeAt = targetTime !== null ? targetTime : (activeAudio.currentTime || 0);
+    showLoading(currentTrack, 'Stream wird aktualisiert…');
+    try {
+      const freshUrl = await window.UntitledResolver.resolveTrack(currentTrack, {
+        forceRefresh: true,
+        apiBase: currentTrack.apiBase || ''
+      });
+      currentTrack.url = freshUrl;
+      activeAudio.src = freshUrl;
+      const onReady = () => {
+        activeAudio.removeEventListener('loadedmetadata', onReady);
+        if (resumeAt > 0 && activeAudio.duration && resumeAt < activeAudio.duration) {
+          try { activeAudio.currentTime = resumeAt; } catch (_) {}
+        }
+      };
+      activeAudio.addEventListener('loadedmetadata', onReady);
+      shouldBePlaying = true;
+      await activeAudio.play();
+      hideLoading();
+      updateMediaSession();
+      return false;
+    } catch (err) {
+      console.warn('Token-Refresh fehlgeschlagen:', err);
+      hideLoading();
+      return false;
+    }
+  }
+
+  async function seekSafe(targetSec) {
+    if (!currentTrack) return;
+    if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack) && (window.UntitledResolver.isExpired(currentTrack) || !currentTrack.url)) {
+      await refreshExpiredTrackIfNeeded(targetSec, true);
+      return;
+    }
+    activeAudio.currentTime = Math.max(0, Math.min(activeAudio.duration || Infinity, targetSec));
+  }
+
+  async function playFromList(list, index = 0, seekTo = 0) {
+    if (!list || !list.length || !list[index]) return;
+    saveHistory(true);
+    clearRetryTimer();
+    retryCount = 0;
+    shouldBePlaying = true;
+    currentPlaylist = list;
+    currentIndex = index;
+    currentTrack = list[index];
+    preResolvedNext = false;
+    syncPlayerUI();
+
+    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack));
+    const offline = !isUntitled && window.ArchivOffline && window.ArchivOffline.isDownloaded(currentTrack.url);
+    showLoading(currentTrack, offline ? 'Offline wird geladen…' : 'Kapitel wird geladen…');
+
+    let src = currentTrack.url;
+    if (activeBlobUrl) {
+      try { URL.revokeObjectURL(activeBlobUrl); } catch (_) {}
+      activeBlobUrl = null;
+    }
+
+    if (isUntitled) {
+      try {
+        src = await window.UntitledResolver.resolveTrack(currentTrack, { apiBase: currentTrack.apiBase || '' });
+        currentTrack.url = src;
+      } catch (err) {
+        console.warn('Stream-Auflösung fehlgeschlagen:', err);
+        shouldBePlaying = false;
+        hideLoading();
+        return;
+      }
+    } else if (offline) {
+      const res = await window.ArchivOffline.getPlaybackUrl(currentTrack.url);
+      src = res.src;
+      if (res.isBlob) activeBlobUrl = src;
+    }
+
+    if (!src) {
+      shouldBePlaying = false;
+      hideLoading();
+      return;
+    }
+
+    activeAudio.src = src;
+    if (seekTo > 0) {
+      const onMeta = () => {
+        activeAudio.removeEventListener('loadedmetadata', onMeta);
+        if (activeAudio.duration && seekTo < activeAudio.duration) {
+          try { activeAudio.currentTime = seekTo; } catch (_) {}
+        }
+      };
+      activeAudio.addEventListener('loadedmetadata', onMeta);
+    }
+
+    activeAudio.play().catch((err) => {
+      console.warn('Playback blocked:', err);
+      hideLoading();
+    });
+
+    updateMediaSession();
+    preloadNextTrack();
+  }
+
+  function advanceGaplessOrPlay() {
+    saveHistory(true);
+    const nextIdx = currentIndex + 1;
+    if (nextIdx >= currentPlaylist.length) {
+      shouldBePlaying = false;
+      isPlaying = false;
+      syncPlayerUI();
+      return;
+    }
+
+    const nextTrack = currentPlaylist[nextIdx];
+    const nextReady = nextTrack && preloadedIndex === nextIdx && preloadAudio.readyState >= 2 && preloadAudio.src;
+    if (nextReady) {
+      // Swap buffered preloadAudio into activeAudio for reliable Android/iOS background transitions
+      clearRetryTimer();
+      retryCount = 0;
+      shouldBePlaying = true;
+
+      const oldAudio = activeAudio;
+      const oldBlob = activeBlobUrl;
+      activeAudio = preloadAudio;
+      activeBlobUrl = preloadBlobUrl;
+      preloadAudio = oldAudio;
+      preloadBlobUrl = null;
+      preloadedUrl = null;
+      preloadedIndex = -1;
+
+      try {
+        preloadAudio.pause();
+        preloadAudio.removeAttribute('src');
+        preloadAudio.load();
+      } catch (_) {}
+      if (oldBlob) {
+        try { URL.revokeObjectURL(oldBlob); } catch (_) {}
+      }
+
+      currentIndex = nextIdx;
+      currentTrack = nextTrack;
+      preResolvedNext = false;
+      try { activeAudio.currentTime = 0; } catch (_) {}
+
+      syncPlayerUI();
+      updateMediaSession();
+      activeAudio.play().catch(() => {
+        playFromList(currentPlaylist, nextIdx);
+      });
+      preloadNextTrack();
+      return;
+    }
+
+    playFromList(currentPlaylist, nextIdx);
+  }
+
+  function schedulePlaybackRetry() {
+    if (!shouldBePlaying || !currentTrack) {
+      hideLoading();
+      return;
+    }
+    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack));
+    if (retryCount >= 2) {
+      hideLoading();
+      return;
+    }
+    const attempt = retryCount++;
+    const delayMs = attempt === 0 ? 800 : 2000;
+    const resumeAt = activeAudio.currentTime || 0;
+    clearRetryTimer();
+    retryTimer = setTimeout(() => {
+      if (!shouldBePlaying || !currentTrack) return;
+      if (isUntitled) {
+        refreshExpiredTrackIfNeeded(resumeAt, true);
+        return;
+      }
+      if (!currentTrack.url) { hideLoading(); return; }
+      const onReady = () => {
+        activeAudio.removeEventListener('loadedmetadata', onReady);
+        if (resumeAt > 0 && activeAudio.duration && resumeAt < activeAudio.duration) {
+          try { activeAudio.currentTime = resumeAt; } catch (_) {}
+        }
+      };
+      activeAudio.addEventListener('loadedmetadata', onReady);
+      activeAudio.src = activeBlobUrl || currentTrack.url;
+      activeAudio.play().catch(() => hideLoading());
+    }, delayMs);
+  }
+
+  function attachAudioEvents(audioEl) {
+    audioEl.addEventListener('play', () => {
+      if (audioEl !== activeAudio) return;
+      isPlaying = true;
+      shouldBePlaying = true;
+      syncPlayerUI();
+      updateMediaSession();
+    });
+    audioEl.addEventListener('playing', () => {
+      if (audioEl !== activeAudio) return;
+      isPlaying = true;
+      retryCount = 0;
+      clearRetryTimer();
+      hideLoading();
+      syncPlayerUI();
+      updateMediaSession();
+    });
+    audioEl.addEventListener('pause', () => {
+      if (audioEl !== activeAudio) return;
+      isPlaying = false;
+      hideLoading();
+      syncPlayerUI();
+      updateMediaSession();
+      saveHistory(true);
+    });
+    audioEl.addEventListener('waiting', () => {
+      if (audioEl !== activeAudio) return;
+      if (isPlaying) showLoading(currentTrack, 'Puffert…');
+    });
+    audioEl.addEventListener('error', () => {
+      if (audioEl !== activeAudio) return;
+      schedulePlaybackRetry();
+    });
+    audioEl.addEventListener('ended', () => {
+      if (audioEl !== activeAudio) return;
+      advanceGaplessOrPlay();
+    });
+    audioEl.addEventListener('timeupdate', () => {
+      if (audioEl !== activeAudio || !activeAudio.duration) return;
+      if (!isScrubbing) {
+        const pct = (activeAudio.currentTime / activeAudio.duration) * 100;
+        $('#sp-mini-progress-fill').style.width = `${pct}%`;
+        $('#sp-np-scrub-fill').style.width = `${pct}%`;
+        $('#sp-np-cur').textContent = formatTime(activeAudio.currentTime);
+        $('#sp-np-total').textContent = formatTime(activeAudio.duration);
+      }
+      saveHistory(false);
+
+      if (!preResolvedNext && activeAudio.duration - activeAudio.currentTime <= 15) {
+        const next = currentPlaylist[currentIndex + 1];
+        if (next && window.UntitledResolver && window.UntitledResolver.isUntitledTrack(next)) {
+          preResolvedNext = true;
+          window.UntitledResolver.resolveTrack(next, { apiBase: next.apiBase || '' }).then((signed) => {
+            next.url = signed;
+            preloadNextTrack();
+          }).catch(() => {});
+        }
+      }
+    });
+  }
+
+  attachAudioEvents(activeAudio);
+  attachAudioEvents(preloadAudio);
+  window.addEventListener('pagehide', () => saveHistory(true));
+
+  async function toggleSingleTrackDownload(track, btn) {
+    if (!track || !track.url || !window.ArchivOffline) return;
+    if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(track)) return;
+    if (window.ArchivOffline.isDownloaded(track.url)) {
+      await window.ArchivOffline.removeTrack(track.url);
+      syncPlayerUI();
+      syncRowDownloadButtons();
+      renderLibrary();
+      return;
+    }
+    btn.classList.add('loading');
+    btn.innerHTML = ICONS.dlLoading;
+    try {
+      await window.ArchivOffline.downloadTrack(track);
+    } catch (_) {
+      alert('Download fehlgeschlagen.');
+    } finally {
+      btn.classList.remove('loading');
+      syncPlayerUI();
+      syncRowDownloadButtons();
+      renderLibrary();
+    }
+  }
+
+  async function toggleCurrentDownload(btn) {
+    if (!currentTrack) return;
+    await toggleSingleTrackDownload(currentTrack, btn);
+  }
+
+  // Throttled viewport cover loader (max 5/s) for Die drei ???
+  function resetCoverLoader() {
+    if (coverObserver) { coverObserver.disconnect(); coverObserver = null; }
+    if (coverTimer) { clearTimeout(coverTimer); coverTimer = null; }
+    coverQueue = [];
+  }
+
+  function markCoverLoaded(img) {
+    img.classList.add('loaded');
+    img.closest('.sp-ep-cover-wrap')?.classList.add('loaded');
+  }
+
+  function processCoverQueue() {
+    if (coverTimer) { clearTimeout(coverTimer); coverTimer = null; }
+    const now = Date.now();
+    coverFetchTimes = coverFetchTimes.filter((t) => now - t < 1000);
+    while (coverQueue.length > 0 && coverFetchTimes.length < 5) {
+      const img = coverQueue.shift();
+      if (!img || !img.isConnected || img.dataset.loading === '1') continue;
+      img.dataset.loading = '1';
+      coverFetchTimes.push(Date.now());
+      img.onload = () => markCoverLoaded(img);
+      img.onerror = () => {
+        if (img.dataset.fb === '1') { markCoverLoaded(img); return; }
+        img.dataset.fb = '1';
+        img.src = 'ddf/cover.png';
+      };
+      img.src = img.dataset.src;
+    }
+    if (coverQueue.length > 0) {
+      const wait = Math.max(200, 1000 - (Date.now() - (coverFetchTimes[0] || now)) + 10);
+      coverTimer = setTimeout(processCoverQueue, wait);
+    }
+  }
+
+  function observeDdfCovers(container) {
+    resetCoverLoader();
+    const imgs = container.querySelectorAll('img[data-src]');
+    if (!imgs.length) return;
+    if (!('IntersectionObserver' in window)) {
+      imgs.forEach((img) => coverQueue.push(img));
+      processCoverQueue();
+      return;
+    }
+    coverObserver = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        const img = en.target;
+        if (en.isIntersecting) {
+          if (img.dataset.loading !== '1' && !coverQueue.includes(img)) coverQueue.push(img);
+        } else {
+          const i = coverQueue.indexOf(img);
+          if (i !== -1) coverQueue.splice(i, 1);
+        }
+      });
+      processCoverQueue();
+    }, { rootMargin: '140px 0px' });
+    imgs.forEach((img) => coverObserver.observe(img));
+  }
+
+  // Resume helper for "Weiterhören" history items
+  function resumeHistoryItem(item) {
+    if (!item) return;
+    const targetTime = Number(item.currentTime) || 0;
+    const showId = item.showId;
+
+    if ((showId === 'greg' || showId === 'hp') && Array.isArray(showData[showId])) {
+      const book = item.bandId
+        ? showData[showId].find((b) => b.id === Number(item.bandId))
+        : showData[showId].find((b) => (b.chapters || []).some((c) => c.url === item.url || c.title === item.title));
+      if (book && Array.isArray(book.chapters)) {
+        const idx = book.chapters.findIndex((c) => (item.url && c.url === item.url) || c.title === item.title);
+        if (idx !== -1) {
+          playFromList(book.chapters, idx, targetTime);
+          return;
+        }
+      }
+    }
+
+    if (showId === 'ddf' && Array.isArray(showData.dr3i)) {
+      for (const ep of showData.dr3i) {
+        const idx = (ep.tracks || []).findIndex((t) => (item.url && t.url === item.url) || t.title === item.title);
+        if (idx !== -1) {
+          playFromList(ep.tracks, idx, targetTime);
+          return;
+        }
+      }
+    }
+
+    const list = showData[showId];
+    if (Array.isArray(list) && list.length) {
+      const idx = list.findIndex((t) => (item.url && t.url === item.url) || t.title === item.title);
+      if (idx !== -1) {
+        playFromList(list, idx, targetTime);
+        return;
+      }
+    }
+
+    // Fallback: play stored snapshot directly
+    playFromList([item], 0, targetTime);
+  }
+
+  // Render HOME
+  function renderHome() {
+    const allDl = window.ArchivOffline ? window.ArchivOffline.getAll() : [];
+    const dlShowIds = new Set(allDl.map((d) => d.showId));
+
+    const filteredShows = shows.filter((s) => {
+      if (homeFilter === 'hoerspiele') return SHOW_TYPES[s.id] === 'Hörspiel';
+      if (homeFilter === 'hoerbuecher') return SHOW_TYPES[s.id] === 'Hörbuch';
+      if (homeFilter === 'downloads') return dlShowIds.has(s.id);
+      return true;
+    });
+
+    const quickItems = shows.map((s) => ({ title: s.title, cover: s.cover, href: `#show/${s.id}`, showId: s.id }));
+    if (homeFilter === 'all' || homeFilter === 'hoerbuecher' || homeFilter === 'downloads') {
+      const greg21 = catalog.find((c) => c.showId === 'greg' && c.bandId === 21);
+      const hp1 = catalog.find((c) => c.showId === 'hp' && c.bandId === 1);
+      [greg21, hp1].forEach((x) => {
+        if (x) quickItems.push({ title: x.title.replace(/^\d+\s*-\s*/, ''), cover: x.cover, href: x.href, showId: x.showId });
+      });
+    }
+    const visibleQuick = quickItems
+      .filter((q) => {
+        if (homeFilter === 'all') return true;
+        if (homeFilter === 'hoerspiele') return SHOW_TYPES[q.showId] === 'Hörspiel';
+        if (homeFilter === 'hoerbuecher') return SHOW_TYPES[q.showId] === 'Hörbuch';
+        if (homeFilter === 'downloads') return dlShowIds.has(q.showId);
+        return true;
+      })
+      .slice(0, 8);
+
+    $('#sp-quick-grid').innerHTML = visibleQuick.length
+      ? visibleQuick
+          .map(
+            (q) => `<a href="${q.href}" class="sp-quick-tile">
+              <img src="${esc(q.cover)}" alt="${esc(q.title)}" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(q.showId))} />
+              <span class="sp-quick-tile-title">${esc(q.title)}</span>
+            </a>`
+          )
+          .join('')
+      : '';
+
+    $('#sp-shows-carousel').innerHTML = filteredShows.length
+      ? filteredShows
+          .map(
+            (s) => `<a href="#show/${s.id}" class="sp-show-card">
+              <img class="sp-show-card-cover" src="${esc(s.cover)}" alt="${esc(s.title)}" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(s.id))} />
+              <div class="sp-show-card-title">${esc(s.title)}</div>
+              <div class="sp-show-card-sub">${esc(s.badge || 'p1di')}</div>
+            </a>`
+          )
+          .join('')
+      : `<div style="color:var(--sp-sub);font-size:0.9rem;padding:8px 0;">Keine Treffer für diesen Filter.</div>`;
+
+    const history = getListeningHistory();
+    const histSec = $('#sp-history-section');
+    if (history.length > 0) {
+      histSec.classList.remove('hidden');
+      const slice = history.slice(0, 12);
+      const histEl = $('#sp-history-carousel');
+      histEl.innerHTML = slice
+        .map((item, i) => {
+          const cover = resolveCoverPath(item.cover, item.showId, 'root');
+          return `<button type="button" class="sp-show-card" data-hist-idx="${i}">
+            <img class="sp-show-card-cover" src="${esc(cover)}" alt="" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(item.showId))} />
+            <div class="sp-show-card-title">${esc(item.title)}</div>
+            <div class="sp-show-card-sub num">${esc(item.showName)} • ${formatTime(item.currentTime)}</div>
+          </button>`;
+        })
+        .join('');
+      histEl.querySelectorAll('[data-hist-idx]').forEach((el) => {
+        el.onclick = () => resumeHistoryItem(slice[Number(el.dataset.histIdx)]);
+      });
+    } else {
+      histSec.classList.add('hidden');
+    }
+  }
+
+  // Render SEARCH
+  function renderSearchBrowse() {
+    const tiles = [
+      { title: 'Die drei ???', color: '#1E3264', img: 'ddf/cover.png', href: '#show/ddf' },
+      { title: 'Harry Potter', color: '#5038A0', img: 'hp/cover.jpg', href: '#show/hp' },
+      { title: 'Gregs Tagebuch', color: '#D49A00', img: 'greg/cover.jpg', href: '#show/greg' },
+      { title: 'Känguru Chroniken', color: '#7D2232', img: 'kanguru/cover.jpg', href: '#show/kanguru' },
+      { title: 'ALF', color: '#B44B1E', img: 'alf/cover.jpg', href: '#show/alf' },
+      { title: 'Hörspiele', color: '#006450', img: 'ddf/cover.png', filter: 'hoerspiele' },
+      { title: 'Hörbücher', color: '#E1118C', img: 'greg/covers/21.jpg', filter: 'hoerbuecher' },
+      { title: 'TKKG (Bald)', color: '#606060', img: 'tkkg/cover.jpg', href: '#show/tkkg' }
+    ];
+    $('#sp-browse-grid').innerHTML = tiles
+      .map(
+        (t, i) => `<button type="button" class="sp-browse-tile" data-tile="${i}" style="background:${t.color};">
+          <div class="sp-browse-tile-title">${esc(t.title)}</div>
+          <img class="sp-browse-tile-img" src="${t.img}" alt="" loading="lazy" />
+        </button>`
+      )
+      .join('');
+
+    $('#sp-browse-grid').querySelectorAll('[data-tile]').forEach((el) => {
+      el.onclick = () => {
+        const t = tiles[Number(el.dataset.tile)];
+        if (t.href) location.hash = t.href;
+        else if (t.filter) {
+          homeFilter = t.filter;
+          syncHomeChips();
+          location.hash = '#home';
+        }
+      };
+    });
+  }
+
+  function renderSearchResults() {
+    const q = searchQuery.trim().toLowerCase();
+    $('#sp-search-clear').classList.toggle('visible', q.length > 0);
+    if (!q) {
+      $('#sp-browse-section').classList.remove('hidden');
+      $('#sp-results-list').classList.add('hidden');
+      return;
+    }
+    $('#sp-browse-section').classList.add('hidden');
+    const listEl = $('#sp-results-list');
+    listEl.classList.remove('hidden');
+
+    const matches = catalog.filter(
+      (c) => c.title.toLowerCase().includes(q) || c.showName.toLowerCase().includes(q) || c.sub.toLowerCase().includes(q)
+    ).slice(0, 40);
+
+    if (!matches.length) {
+      listEl.innerHTML = `<div style="padding:28px 16px;text-align:center;color:var(--sp-sub);">Keine Treffer für „${esc(searchQuery)}“.</div>`;
+      return;
+    }
+
+    listEl.innerHTML = matches
+      .map((m, i) => {
+        const playing = currentTrack && m.firstTrack && currentTrack.title === m.firstTrack.title;
+        return `<div class="sp-track-row ${playing ? 'playing' : ''}" data-res="${i}">
+          <img src="${esc(m.cover)}" alt="" loading="lazy" ${imgFallbackAttr(m.fallbackCover || getShowFallbackCover(m.showId))} />
+          <div class="sp-track-row-meta">
+            <div class="sp-track-row-title">${esc(m.title)}</div>
+            <div class="sp-track-row-sub">${esc(m.sub)}</div>
+          </div>
+          <a href="${m.href}" class="sp-icon-btn" title="Öffnen" onclick="event.stopPropagation();">${ICONS.chev}</a>
+        </div>`;
+      })
+      .join('');
+
+    listEl.querySelectorAll('[data-res]').forEach((row) => {
+      row.onclick = () => {
+        const m = matches[Number(row.dataset.res)];
+        if (m && m.playlist && m.playlist.length) playFromList(m.playlist, m.startIndex || 0);
+        else if (m && m.href) location.hash = m.href;
+      };
+    });
+  }
+
+  // Render YOUR LIBRARY (nothing pinned!)
+  function renderLibrary() {
+    const dlAll = window.ArchivOffline ? window.ArchivOffline.getAll() : [];
+    const dlShowIds = new Set(dlAll.map((d) => d.showId));
+
+    let items = shows.map((s) => ({
+      id: s.id,
+      title: s.title,
+      sub: `${SHOW_TYPES[s.id] || 'Serie'} • ${s.badge || 'p1di'}`,
+      cover: s.cover,
+      href: `#show/${s.id}`,
+      type: SHOW_TYPES[s.id] === 'Hörbuch' ? 'hoerbuecher' : 'hoerspiele',
+      pinned: false,
+      downloaded: dlShowIds.has(s.id)
+    }));
+
+    if (libFilter === 'hoerspiele') items = items.filter((i) => i.type === 'hoerspiele');
+    if (libFilter === 'hoerbuecher') items = items.filter((i) => i.type === 'hoerbuecher');
+    if (libFilter === 'downloads') items = items.filter((i) => i.downloaded);
+    if (libSort === 'alpha') items.sort((a, b) => a.title.localeCompare(b.title));
+
+    const container = $('#sp-lib-list');
+    container.classList.toggle('grid', libView === 'grid');
+    $('#sp-sort-label').textContent = libSort === 'alpha' ? 'Alphabetisch' : 'Zuletzt';
+
+    container.innerHTML = items.length
+      ? items
+          .map(
+            (i) => `<a href="${i.href}" class="sp-lib-item">
+              <img src="${esc(i.cover)}" alt="${esc(i.title)}" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(i.id))} />
+              <div class="sp-lib-item-meta">
+                <div class="sp-lib-item-title">${esc(i.title)}</div>
+                <div class="sp-lib-item-sub">
+                  ${i.downloaded ? `<span class="sp-dl-badge">${ICONS.dlSaved}</span>` : ''}
+                  <span>${esc(i.sub)}</span>
+                </div>
+              </div>
+            </a>`
+          )
+          .join('')
+      : `<div style="padding:28px 16px;text-align:center;color:var(--sp-sub);">Keine Einträge in dieser Ansicht.</div>`;
+  }
+
+  // Unified ARTIST VIEW & ALBUM VIEW for ALL 6 shows
+  function renderRowDlBtn(track) {
+    if (!track || !track.url) return '';
+    if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(track)) return '';
+    const saved = Boolean(window.ArchivOffline && window.ArchivOffline.isDownloaded(track.url));
+    return `<button type="button" class="sp-dl-btn sp-row-dl-btn ${saved ? 'saved' : ''}" data-dl-url="${esc(track.url)}" aria-label="${saved ? 'Offline gespeichert' : 'Herunterladen'}" title="${saved ? 'Offline gespeichert (entfernen)' : 'Herunterladen'}">${saved ? ICONS.dlSaved : ICONS.dlDefault}</button>`;
+  }
+
+  function buildBandTracksHTML(tracks, filtered) {
+    if (!filtered.length) {
+      return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Keine Kapitel für „${esc(seriesSearch)}“ gefunden.</div>`;
+    }
+    return filtered.map((t, i) => {
+      const playing = currentTrack && currentTrack.url === t.url;
+      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${tracks.indexOf(t)}" data-url="${esc(t.url)}" data-title="${esc(t.title)}">
+        <div class="sp-chapter-num num">${t.num || i + 1}</div>
+        <div style="min-width:0;">
+          <div class="sp-chapter-title">${esc(t.title)}</div>
+          <div class="sp-chapter-sub">${esc(t.artist)}</div>
+        </div>
+        <div class="sp-chapter-dur num">${esc(t.durationStr || '')}</div>
+        ${renderRowDlBtn(t)}
+      </div>`;
+    }).join('');
+  }
+
+  function buildAlfTracksHTML(tracks, filtered) {
+    if (!filtered.length) {
+      return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Keine Folgen für „${esc(seriesSearch)}“ gefunden.</div>`;
+    }
+    return filtered.map((t) => {
+      const playing = currentTrack && currentTrack.url === t.url;
+      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${tracks.indexOf(t)}" data-url="${esc(t.url)}" data-title="${esc(t.title)}" style="grid-template-columns:46px 1fr auto auto;">
+        <img src="${esc(t.cover)}" alt="" style="width:46px;height:46px;border-radius:4px;object-fit:cover;background:#242424;" loading="lazy" />
+        <div style="min-width:0;">
+          <div class="sp-chapter-title">${esc(t.title)}</div>
+          <div class="sp-chapter-sub">ALF</div>
+        </div>
+        <div class="sp-chapter-dur num">${esc(t.durationStr || '')}</div>
+        ${renderRowDlBtn(t)}
+      </div>`;
+    }).join('');
+  }
+
+  function buildDdfTracksHTML(list, filtered) {
+    if (!filtered.length) {
+      return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Keine Folgen für „${esc(seriesSearch)}“ gefunden.</div>`;
+    }
+    const isDr3i = ddfCat === 'dr3i';
+    return filtered.map((ep) => {
+      const playing = currentTrack && ep.url && currentTrack.url === ep.url;
+      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-ddf-idx="${list.indexOf(ep)}" data-url="${esc(ep.url || '')}" data-title="${esc(ep.title)}" style="grid-template-columns:${isDr3i ? '46px 1fr auto' : '46px 1fr auto auto'};">
+        <div class="sp-ep-cover-wrap"><img data-src="${esc(ep.cover)}" alt="" decoding="async" /></div>
+        <div style="min-width:0;">
+          <div class="sp-chapter-title">${esc(ep.title)}</div>
+          <div class="sp-chapter-sub">${isDr3i ? `${ep.tracks?.length || 0} Teile` : esc(ep.durationStr || ep.artist)}</div>
+        </div>
+        <div class="sp-chapter-dur num">${isDr3i ? ICONS.chev : esc(ep.durationStr || '')}</div>
+        ${isDr3i ? '' : renderRowDlBtn(ep)}
+      </div>`;
+    }).join('');
+  }
+
+  function bindRowDownloadHandlers(container, list) {
+    container.querySelectorAll('.sp-row-dl-btn').forEach((btn) => {
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        const url = btn.dataset.dlUrl;
+        const track = (list || []).find((t) => t && t.url === url);
+        if (track) toggleSingleTrackDownload(track, btn);
+      };
+    });
+  }
+
+  function bindSeriesTrackEvents(container, showId, list) {
+    if (!container) return;
+    if (showId === 'ddf') {
+      container.querySelectorAll('[data-ddf-idx]').forEach((row) => {
+        row.onclick = () => {
+          const ep = list[Number(row.dataset.ddfIdx)];
+          if (!ep) return;
+          if (ddfCat === 'dr3i' && ep.tracks?.length) openPartsModal(ep);
+          else playFromList(list, Number(row.dataset.ddfIdx));
+        };
+      });
+      if (ddfCat !== 'dr3i') bindRowDownloadHandlers(container, list);
+      observeDdfCovers(container);
+    } else {
+      container.querySelectorAll('[data-play-idx]').forEach((row) => {
+        row.onclick = () => playFromList(list, Number(row.dataset.playIdx));
+      });
+      bindRowDownloadHandlers(container, list);
+    }
+  }
+
+  function renderHeroHTML(show, statsLine, heroCover) {
+    const followKey = `archiv_follow_${show.id}`;
+    const isFollowing = localStorage.getItem(followKey) === '1';
+    const sameShowPlaying = currentTrack && currentTrack.showId === show.id && isPlaying;
+    return `
+      <header class="sp-artist-hero">
+        <div class="sp-artist-hero-bg" style="background-image:url('${esc(heroCover)}')"></div>
+        <div class="sp-hero-top">
+          <button type="button" class="sp-circle-back" id="sp-series-back" aria-label="Zurück">${ICONS.back}</button>
+          <span style="font-size:0.78rem;color:rgba(255,255,255,0.88);font-weight:600;">${esc(show.badge || '')}</span>
+        </div>
+        <div class="sp-artist-hero-body">
+          <img class="sp-artist-hero-cover" src="${esc(heroCover)}" alt="${esc(show.title)}" ${imgFallbackAttr(show.cover)} />
+          <div style="min-width:0;">
+            <div class="sp-verified">${ICONS.verified}<span>${esc(SHOW_TYPES[show.id] || 'Serie')}</span></div>
+            <h1 class="sp-artist-title">${esc(show.title)}</h1>
+          </div>
+        </div>
+      </header>
+      <div class="sp-artist-strip">
+        <div class="sp-artist-stats num">${esc(statsLine)}</div>
+        <div class="sp-action-row">
+          <div class="sp-action-left">
+            <button type="button" id="sp-series-follow" class="sp-follow-pill ${isFollowing ? 'active' : ''}">${isFollowing ? 'Gefolgt' : 'Folgen'}</button>
+          </div>
+          <div class="sp-action-right">
+            ${show.status !== 'coming_soon' ? `<button type="button" id="sp-series-fab" class="sp-play-fab" aria-label="Abspielen">${sameShowPlaying ? ICONS.pauseLg : ICONS.playLg}</button>` : ''}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderSeriesView(showId, bandId = null) {
+    resetCoverLoader();
+    activeShowId = showId;
+    activeBandId = bandId;
+    const root = $('#view-series');
+    const show = shows.find((s) => s.id === showId) || { id: showId, title: showId.toUpperCase(), cover: `${showId}/cover.jpg`, badge: '' };
+    const tint = SHOW_TINTS[showId] || '#1b2833';
+
+    // Multi-book ALBUM VIEW (Gregs Tagebuch / Harry Potter)
+    if ((showId === 'greg' || showId === 'hp') && bandId !== null) {
+      const books = showData[showId] || [];
+      const book = books.find((b) => b.id === Number(bandId)) || books[0];
+      if (!book) {
+        root.innerHTML = `<div style="padding:48px 20px;text-align:center;color:var(--sp-sub);">Lade Daten…</div>`;
+        return;
+      }
+      const tracks = book.chapters || [];
+      const q = seriesSearch.trim().toLowerCase();
+      const filtered = q ? tracks.filter((t) => t.title.toLowerCase().includes(q)) : tracks;
+      const urls = tracks.map((t) => t.url);
+      const dlCount = window.ArchivOffline ? window.ArchivOffline.getDownloadedCount(urls) : 0;
+      const allDl = tracks.length > 0 && dlCount === tracks.length;
+      const isPlayingBook = currentTrack && currentTrack.showId === showId && currentTrack.bandId === book.id && isPlaying;
+
+      root.innerHTML = `
+        <div style="--hero-tint:${tint}">
+          <header class="sp-album-header">
+            <div class="sp-hero-top">
+              <button type="button" class="sp-circle-back" id="sp-album-back" aria-label="Zurück">${ICONS.back}</button>
+              <span style="font-size:0.78rem;color:rgba(255,255,255,0.8);font-weight:600;">Band ${book.id}</span>
+            </div>
+            <div class="sp-album-cover-wrap">
+              <img class="sp-album-cover-big" src="${esc(book.fullCover)}" alt="${esc(book.shortTitle || book.title)}" />
+            </div>
+            <h1 class="sp-album-title">${esc(book.shortTitle || book.title)}</h1>
+            <a href="#show/${showId}" class="sp-album-artist-link">
+              <img src="${esc(show.cover)}" alt="" />
+              <span>${esc(show.title)}</span>
+            </a>
+            <div class="sp-album-meta num">Hörbuch • ${tracks.length} Kapitel</div>
+            <div class="sp-action-row">
+              <div class="sp-action-left">
+                <button type="button" id="sp-band-dl-btn" class="sp-dl-btn ${allDl ? 'saved' : ''}" aria-label="${allDl ? 'Offline gespeichert' : 'Band herunterladen'}" title="${allDl ? 'Offline gespeichert (entfernen)' : 'Band herunterladen'}">
+                  ${allDl ? ICONS.dlSaved : ICONS.dlDefault}
+                </button>
+              </div>
+              <div class="sp-action-right">
+                <button type="button" id="sp-series-fab" class="sp-play-fab" aria-label="Abspielen">${isPlayingBook ? ICONS.pauseLg : ICONS.playLg}</button>
+              </div>
+            </div>
+          </header>
+          <div class="sp-series-search-wrap">
+            <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Kapitel suchen…" value="${esc(seriesSearch)}" />
+          </div>
+          <div id="sp-series-tracks" style="padding:0 8px;">${buildBandTracksHTML(tracks, filtered)}</div>
+        </div>
+      `;
+
+      $('#sp-album-back').onclick = () => { seriesSearch = ''; location.hash = `#show/${showId}`; };
+      $('#sp-series-fab').onclick = () => {
+        if (currentTrack && currentTrack.showId === showId && currentTrack.bandId === book.id) togglePlay();
+        else if (tracks.length) playFromList(tracks, 0);
+      };
+      $('#sp-band-dl-btn').onclick = async (e) => {
+        if (!window.ArchivOffline || !tracks.length) return;
+        const btn = e.currentTarget;
+        if (bandDownloadAbort) { bandDownloadAbort.abort(); bandDownloadAbort = null; renderSeriesView(showId, bandId); return; }
+        if (allDl) {
+          if (confirm('Offline-Kapitel dieses Bands entfernen?')) {
+            await window.ArchivOffline.removeGroup(urls);
+            renderSeriesView(showId, bandId);
+            renderLibrary();
+          }
+          return;
+        }
+        bandDownloadAbort = new AbortController();
+        btn.classList.add('loading');
+        btn.innerHTML = `${ICONS.dlLoading}<span class="sp-dl-progress-txt">0/${tracks.length}</span>`;
+        try {
+          await window.ArchivOffline.downloadGroup(tracks, {
+            signal: bandDownloadAbort.signal,
+            onProgress: ({ done, total }) => {
+              const txt = btn.querySelector('.sp-dl-progress-txt');
+              if (txt) txt.textContent = `${done}/${total}`;
+            }
+          });
+        } catch (_) {} finally {
+          bandDownloadAbort = null;
+          renderSeriesView(showId, bandId);
+          renderLibrary();
+        }
+      };
+
+      const tracksEl = $('#sp-series-tracks');
+      bindSeriesTrackEvents(tracksEl, showId, tracks);
+      $('#sp-series-search').oninput = (e) => {
+        seriesSearch = e.target.value;
+        const nq = seriesSearch.trim().toLowerCase();
+        const nf = nq ? tracks.filter((t) => t.title.toLowerCase().includes(nq)) : tracks;
+        tracksEl.innerHTML = buildBandTracksHTML(tracks, nf);
+        bindSeriesTrackEvents(tracksEl, showId, tracks);
+      };
+      return;
+    }
+
+    // ARTIST VIEW (identical unified layout for ALL 6 shows)
+    let bodyHTML = '';
+    let statsLine = SHOW_SUBTITLES[showId] || show.badge || '';
+    let defaultPlayAction = () => {};
+    let trackListForBinding = [];
+
+    if (showId === 'greg' || showId === 'hp') {
+      const books = showData[showId] || [];
+      const totalCh = books.reduce((s, b) => s + (b.chapters?.length || b.chapterCount || 0), 0);
+      statsLine = `${books.length} Bände • ${totalCh} Kapitel`;
+      defaultPlayAction = () => {
+        if (books[0] && books[0].chapters.length) playFromList(books[0].chapters, 0);
+      };
+      bodyHTML = `
+        <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Bände</h2></section>
+        <div class="sp-album-list">
+          ${books.map((b) => {
+            const urls = b.chapters.map((c) => c.url);
+            const dlCount = window.ArchivOffline ? window.ArchivOffline.getDownloadedCount(urls) : 0;
+            const allDl = b.chapters.length > 0 && dlCount === b.chapters.length;
+            return `<a href="#show/${showId}/${b.id}" class="sp-album-row">
+              <img src="${esc(b.fullCover)}" alt="${esc(b.shortTitle)}" loading="lazy" />
+              <div class="sp-album-row-meta">
+                <div class="sp-album-row-title">${esc(b.shortTitle || b.title)}</div>
+                <div class="sp-album-row-sub num">
+                  ${allDl ? `<span class="sp-dl-badge">${ICONS.dlSaved}</span>` : ''}
+                  <span>Band ${b.id} • ${b.chapters.length} Kapitel</span>
+                </div>
+              </div>
+              <span style="color:var(--sp-sub);">${ICONS.chev}</span>
+            </a>`;
+          }).join('')}
+        </div>
+      `;
+    } else if (showId === 'kanguru') {
+      const tracks = showData.kanguru || [];
+      trackListForBinding = tracks;
+      const totalSec = tracks.reduce((s, t) => s + (t.duration || 0), 0);
+      statsLine = `${tracks.length} Hörbücher • ${Math.floor(totalSec / 3600)} Std. ${Math.round((totalSec % 3600) / 60)} Min.`;
+      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, 0); };
+      bodyHTML = `
+        <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Teile</h2></section>
+        <div id="sp-series-tracks" style="padding:0 8px;">
+          ${tracks.map((t, i) => {
+            const playing = currentTrack && currentTrack.title === t.title && currentTrack.showId === 'kanguru';
+            return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${i}" data-title="${esc(t.title)}" style="grid-template-columns:28px 1fr auto;">
+              <div class="sp-chapter-num num">${i + 1}</div>
+              <div style="min-width:0;">
+                <div class="sp-chapter-title">${esc(t.title)}</div>
+                <div class="sp-chapter-sub">${esc(t.artist || 'Marc-Uwe Kling')} • Hörbuch</div>
+              </div>
+              <div class="sp-chapter-dur num">${esc(t.durationStr || '')}</div>
+            </div>`;
+          }).join('')}
+        </div>
+      `;
+    } else if (showId === 'alf') {
+      const tracks = showData.alf || [];
+      trackListForBinding = tracks;
+      const q = seriesSearch.trim().toLowerCase();
+      const filtered = q ? tracks.filter((t) => t.title.toLowerCase().includes(q)) : tracks;
+      statsLine = `${tracks.length} Folgen • Archive.org`;
+      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, 0); };
+      bodyHTML = `
+        <div class="sp-series-search-wrap">
+          <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Folge suchen…" value="${esc(seriesSearch)}" />
+        </div>
+        <div id="sp-series-tracks" style="padding:0 8px;">${buildAlfTracksHTML(tracks, filtered)}</div>
+      `;
+    } else if (showId === 'ddf') {
+      const list = ddfCat === 'dr3i' ? (showData.dr3i || []) : (showData.ddf || []);
+      trackListForBinding = list;
+      const q = seriesSearch.trim().toLowerCase();
+      const filtered = q ? list.filter((ep) => ep.title.toLowerCase().includes(q)) : list;
+      statsLine = ddfCat === 'dr3i' ? `Die dr3i • ${list.length} Folgen` : `${list.length} Folgen • Archive.org`;
+      defaultPlayAction = () => {
+        if (!list.length) return;
+        if (ddfCat === 'dr3i' && list[0].tracks?.length) playFromList(list[0].tracks, 0);
+        else playFromList(list, 0);
+      };
+      bodyHTML = `
+        <div style="padding:4px 16px 6px;" class="sp-chip-row">
+          <button type="button" class="sp-chip ${ddfCat === 'serie' ? 'active' : ''}" data-ddf-cat="serie">Hauptserie</button>
+          <button type="button" class="sp-chip ${ddfCat === 'dr3i' ? 'active' : ''}" data-ddf-cat="dr3i">Die dr3i (${(showData.dr3i || []).length})</button>
+        </div>
+        <div class="sp-series-search-wrap">
+          <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Folge oder Nummer suchen…" value="${esc(seriesSearch)}" />
+        </div>
+        <div id="sp-series-tracks" style="padding:0 8px;">${buildDdfTracksHTML(list, filtered)}</div>
+      `;
+    } else if (showId === 'tkkg') {
+      statsLine = 'In Vorbereitung • Bald verfügbar';
+      bodyHTML = `
+        <div class="sp-coming-soon-card">
+          <h2 style="font-size:1.1rem;font-weight:700;margin-bottom:6px;">Bald verfügbar</h2>
+          <p style="font-size:0.9rem;color:var(--sp-sub);line-height:1.5;">TKKG wird demnächst hier mit derselben Artist-Ansicht, Suche und Offline-Downloads hinzugefügt.</p>
+        </div>
+      `;
+    }
+
+    root.innerHTML = `<div style="--hero-tint:${tint}">${renderHeroHTML(show, statsLine, show.cover)}${bodyHTML}</div>`;
+
+    $('#sp-series-back')?.addEventListener('click', () => { seriesSearch = ''; location.hash = '#home'; });
+    $('#sp-series-follow')?.addEventListener('click', () => {
+      const k = `archiv_follow_${show.id}`;
+      localStorage.setItem(k, localStorage.getItem(k) === '1' ? '0' : '1');
+      renderSeriesView(showId, bandId);
+    });
+    $('#sp-series-fab')?.addEventListener('click', () => {
+      if (currentTrack && currentTrack.showId === showId) togglePlay();
+      else defaultPlayAction();
+    });
+
+    const tracksEl = $('#sp-series-tracks');
+    const sInput = $('#sp-series-search');
+    if (sInput && tracksEl) {
+      sInput.oninput = (e) => {
+        seriesSearch = e.target.value;
+        const nq = seriesSearch.trim().toLowerCase();
+        if (showId === 'alf') {
+          const nf = nq ? trackListForBinding.filter((t) => t.title.toLowerCase().includes(nq)) : trackListForBinding;
+          tracksEl.innerHTML = buildAlfTracksHTML(trackListForBinding, nf);
+          bindSeriesTrackEvents(tracksEl, 'alf', trackListForBinding);
+        } else if (showId === 'ddf') {
+          const nf = nq ? trackListForBinding.filter((ep) => ep.title.toLowerCase().includes(nq)) : trackListForBinding;
+          tracksEl.innerHTML = buildDdfTracksHTML(trackListForBinding, nf);
+          bindSeriesTrackEvents(tracksEl, 'ddf', trackListForBinding);
+        }
+      };
+    }
+
+    if (showId === 'kanguru' || showId === 'alf') {
+      bindSeriesTrackEvents(tracksEl, showId, trackListForBinding);
+    } else if (showId === 'ddf') {
+      root.querySelectorAll('[data-ddf-cat]').forEach((btn) => {
+        btn.onclick = () => { ddfCat = btn.dataset.ddfCat; seriesSearch = ''; renderSeriesView('ddf'); };
+      });
+      bindSeriesTrackEvents(tracksEl, 'ddf', trackListForBinding);
+    }
+  }
+
+  function openPartsModal(ep) {
+    $('#sp-parts-title').textContent = ep.title;
+    $('#sp-parts-sub').textContent = `${ep.tracks.length} Teile • DiE DR3i`;
+    const body = $('#sp-parts-body');
+    body.innerHTML = ep.tracks
+      .map(
+        (t, i) => `<div class="sp-chapter-row" data-part="${i}" style="grid-template-columns:28px 1fr;">
+          <div class="sp-chapter-num num">${i + 1}</div>
+          <div class="sp-chapter-title">${esc(t.shortTitle || t.title)}</div>
+        </div>`
+      )
+      .join('');
+    body.querySelectorAll('[data-part]').forEach((row) => {
+      row.onclick = () => {
+        closeModal('sp-parts-modal');
+        playFromList(ep.tracks, Number(row.dataset.part));
+      };
+    });
+    openModal('sp-parts-modal');
+  }
+
+  // SPA Hash Router (NEVER reloads page -> audio keeps playing!)
+  function showView(viewId, tabHighlight = null) {
+    document.querySelectorAll('.sp-view').forEach((v) => v.classList.toggle('active', v.id === viewId));
+    document.querySelectorAll('.sp-tab').forEach((t) => t.classList.toggle('active', tabHighlight && t.dataset.tab === tabHighlight));
+    window.scrollTo({ top: 0 });
+  }
+
+  function handleRoute() {
+    const hash = (location.hash || '#home').replace(/^#/, '');
+    if (hash.startsWith('show/')) {
+      const parts = hash.split('/');
+      const showId = parts[1];
+      const bandId = parts[2] ? Number(parts[2]) : null;
+      if (showId !== activeShowId || bandId !== activeBandId) {
+        seriesSearch = '';
+      }
+      showView('view-series', null);
+      renderSeriesView(showId, bandId);
+      return;
+    }
+    resetCoverLoader();
+    seriesSearch = '';
+    activeShowId = null;
+    activeBandId = null;
+    if (hash === 'search') {
+      activeTab = 'search';
+      showView('view-search', 'search');
+    } else if (hash === 'library') {
+      activeTab = 'library';
+      showView('view-library', 'library');
+      renderLibrary();
+    } else {
+      activeTab = 'home';
+      showView('view-home', 'home');
+      renderHome();
+    }
+  }
+
+  window.addEventListener('hashchange', handleRoute);
+
+  function switchTab(tab) {
+    location.hash = `#${tab}`;
+  }
+
+  function syncHomeChips() {
+    document.querySelectorAll('[data-home-filter]').forEach((c) => c.classList.toggle('active', c.dataset.homeFilter === homeFilter));
+  }
+
+  function openDrawer() {
+    $('#sp-drawer-backdrop').classList.add('open');
+    $('#sp-drawer').classList.add('open');
+  }
+
+  function closeDrawer() {
+    $('#sp-drawer-backdrop').classList.remove('open');
+    $('#sp-drawer').classList.remove('open');
+  }
+
+  function openModal(id) { document.getElementById(id)?.classList.add('open'); }
+  function closeModal(id) { document.getElementById(id)?.classList.remove('open'); }
+
+  function openDownloadsModal() {
+    const body = $('#sp-dl-modal-body');
+    const info = $('#sp-dl-modal-info');
+    const clearBtn = $('#sp-dl-clear-all');
+    const all = window.ArchivOffline ? window.ArchivOffline.getAll() : [];
+    const totalBytes = window.ArchivOffline ? window.ArchivOffline.getTotalSize() : 0;
+    info.textContent = all.length ? `${all.length} Titel • ${window.ArchivOffline.formatBytes(totalBytes)} offline gespeichert` : 'Noch nichts heruntergeladen';
+    clearBtn.style.display = all.length ? 'inline-flex' : 'none';
+
+    if (!all.length) {
+      body.innerHTML = `<p style="color:var(--sp-sub);font-size:0.9rem;line-height:1.5;">Tippe in einem Hörbuch oder im Player auf das runde Download-Symbol, um Kapitel offline zu speichern.</p>`;
+    } else {
+      body.innerHTML = all.slice(0, 60).map((item, i) => `<div class="sp-track-row" data-dl-idx="${i}">
+        <img src="${esc(resolveCoverPath(item.cover, item.showId, 'root'))}" alt="" ${imgFallbackAttr(getShowFallbackCover(item.showId))} />
+        <div class="sp-track-row-meta">
+          <div class="sp-track-row-title">${esc(item.title)}</div>
+          <div class="sp-track-row-sub">${esc(item.showName || '')} • ${window.ArchivOffline.formatBytes(item.size)}</div>
+        </div>
+        <button type="button" class="sp-icon-btn" data-dl-del="${i}" title="Löschen">✕</button>
+      </div>`).join('');
+      body.querySelectorAll('[data-dl-idx]').forEach((row) => {
+        row.onclick = () => {
+          const item = all[Number(row.dataset.dlIdx)];
+          closeModal('sp-downloads-modal');
+          playFromList([item], 0);
+        };
+      });
+      body.querySelectorAll('[data-dl-del]').forEach((b) => {
+        b.onclick = async (e) => {
+          e.stopPropagation();
+          await window.ArchivOffline.removeTrack(all[Number(b.dataset.dlDel)].url);
+          openDownloadsModal();
+          renderLibrary();
+        };
+      });
+    }
+    openModal('sp-downloads-modal');
+  }
+
+  // Bind UI controls
+  document.querySelectorAll('.sp-tab').forEach((t) => { t.onclick = () => switchTab(t.dataset.tab); });
+  document.querySelectorAll('[data-home-filter]').forEach((c) => {
+    c.onclick = () => { homeFilter = c.dataset.homeFilter; syncHomeChips(); renderHome(); };
+  });
+  document.querySelectorAll('[data-lib-filter]').forEach((c) => {
+    c.onclick = () => {
+      libFilter = libFilter === c.dataset.libFilter ? 'all' : c.dataset.libFilter;
+      document.querySelectorAll('[data-lib-filter]').forEach((x) => x.classList.toggle('active', x.dataset.libFilter === libFilter));
+      renderLibrary();
+    };
+  });
+  $('#sp-lib-sort-btn').onclick = () => {
+    libSort = libSort === 'recents' ? 'alpha' : 'recents';
+    localStorage.setItem('archiv_lib_sort', libSort);
+    renderLibrary();
+  };
+  $('#sp-lib-view-btn').onclick = () => {
+    libView = libView === 'list' ? 'grid' : 'list';
+    localStorage.setItem('archiv_lib_view', libView);
+    renderLibrary();
+  };
+  $('#sp-lib-search-btn').onclick = () => {
+    switchTab('search');
+    setTimeout(() => $('#sp-search-input')?.focus(), 80);
+  };
+  $('#sp-lib-dl-btn').onclick = openDownloadsModal;
+
+  $('#sp-search-input').addEventListener('input', (e) => {
+    searchQuery = e.target.value;
+    renderSearchResults();
+  });
+  $('#sp-search-clear').onclick = () => {
+    searchQuery = '';
+    $('#sp-search-input').value = '';
+    renderSearchResults();
+    $('#sp-search-input').focus();
+  };
+
+  document.querySelectorAll('[data-open-drawer]').forEach((b) => (b.onclick = openDrawer));
+  $('#sp-drawer-backdrop').onclick = closeDrawer;
+  $('#sp-drawer-downloads').onclick = () => { closeDrawer(); openDownloadsModal(); };
+  $('#sp-drawer-install').onclick = () => { closeDrawer(); openModal('sp-install-modal'); };
+  $('#sp-drawer-updates').onclick = () => { closeDrawer(); openModal('sp-info-modal'); };
+  $('#sp-drawer-history').onclick = () => { closeDrawer(); switchTab('home'); };
+  $('#sp-search-install-btn').onclick = () => openModal('sp-install-modal');
+
+  document.querySelectorAll('[data-close-modal]').forEach((b) => { b.onclick = () => closeModal(b.dataset.closeModal); });
+  document.querySelectorAll('.sp-modal').forEach((m) => { m.onclick = (e) => { if (e.target === m) m.classList.remove('open'); }; });
+  $('#sp-dl-clear-all').onclick = async () => {
+    if (confirm('Alle Downloads löschen?')) {
+      await window.ArchivOffline.clearAll();
+      openDownloadsModal();
+      renderLibrary();
+    }
+  };
+
+  // New update modal key
+  const INFO_KEY = 'archiv_info_update_v2_dismissed';
+  try {
+    if (localStorage.getItem(INFO_KEY) !== '1') openModal('sp-info-modal');
+  } catch (_) {}
+  $('#sp-info-ok').onclick = () => closeModal('sp-info-modal');
+  $('#sp-info-dismiss').onclick = () => {
+    try { localStorage.setItem(INFO_KEY, '1'); } catch (_) {}
+    closeModal('sp-info-modal');
+  };
+
+  const tabA = $('#sp-inst-tab-a');
+  const tabI = $('#sp-inst-tab-i');
+  const setInst = (ios) => {
+    tabA.classList.toggle('active', !ios);
+    tabI.classList.toggle('active', ios);
+    $('#sp-inst-android').classList.toggle('hidden', ios);
+    $('#sp-inst-ios').classList.toggle('hidden', !ios);
+  };
+  setInst(/iphone|ipad|ipod/i.test(navigator.userAgent));
+  tabA.onclick = () => setInst(false);
+  tabI.onclick = () => setInst(true);
+  const syncNativeBtn = () => {
+    const b = $('#sp-inst-native');
+    if (b) b.classList.toggle('hidden', !(window.ArchivPWA && window.ArchivPWA.canPrompt() && !window.ArchivPWA.isStandalone()));
+  };
+  window.addEventListener('archiv_install_available', syncNativeBtn);
+  $('#sp-inst-native').onclick = async () => {
+    if (window.ArchivPWA && (await window.ArchivPWA.promptInstall())) closeModal('sp-install-modal');
+  };
+
+  // Mini player & Fullscreen Now Playing controls
+  $('#sp-mini-open-np').onclick = () => $('#sp-np-overlay').classList.add('open');
+  $('#sp-np-close').onclick = () => $('#sp-np-overlay').classList.remove('open');
+  const togglePlay = async () => {
+    if (!currentTrack) return;
+    if (activeAudio.paused) {
+      if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack) && (window.UntitledResolver.isExpired(currentTrack) || !currentTrack.url)) {
+        await refreshExpiredTrackIfNeeded(activeAudio.currentTime || 0, true);
+        return;
+      }
+      shouldBePlaying = true;
+      activeAudio.play().catch(() => {});
+    } else {
+      shouldBePlaying = false;
+      activeAudio.pause();
+    }
+  };
+  $('#sp-mini-play-btn').onclick = (e) => { e.stopPropagation(); togglePlay(); };
+  $('#sp-np-play-btn').onclick = togglePlay;
+  $('#sp-np-prev').onclick = () => { if (currentIndex > 0) playFromList(currentPlaylist, currentIndex - 1); else seekSafe(0); };
+  $('#sp-np-next').onclick = () => { if (currentIndex < currentPlaylist.length - 1) playFromList(currentPlaylist, currentIndex + 1); };
+  $('#sp-np-back15').onclick = () => seekSafe(Math.max(0, activeAudio.currentTime - 15));
+  $('#sp-np-fwd15').onclick = () => seekSafe(Math.min(activeAudio.duration || 0, activeAudio.currentTime + 15));
+  $('#sp-mini-dl-btn').onclick = (e) => { e.stopPropagation(); toggleCurrentDownload(e.currentTarget); };
+  $('#sp-np-dl-btn').onclick = (e) => toggleCurrentDownload(e.currentTarget);
+
+  // Pointer scrubbing (touch & mouse drag)
+  const scrubWrap = $('#sp-np-scrub-wrap');
+  const getScrubPct = (clientX) => {
+    const r = scrubWrap.getBoundingClientRect();
+    return Math.max(0, Math.min(1, (clientX - r.left) / Math.max(1, r.width)));
+  };
+  const previewScrub = (pct) => {
+    $('#sp-np-scrub-fill').style.width = `${pct * 100}%`;
+    if (activeAudio.duration) $('#sp-np-cur').textContent = formatTime(pct * activeAudio.duration);
+  };
+  scrubWrap.addEventListener('pointerdown', (e) => {
+    if (!activeAudio.duration) return;
+    isScrubbing = true;
+    try { scrubWrap.setPointerCapture(e.pointerId); } catch (_) {}
+    previewScrub(getScrubPct(e.clientX));
+  });
+  scrubWrap.addEventListener('pointermove', (e) => {
+    if (!isScrubbing) return;
+    previewScrub(getScrubPct(e.clientX));
+  });
+  const finishScrub = (e) => {
+    if (!isScrubbing) return;
+    isScrubbing = false;
+    try { scrubWrap.releasePointerCapture(e.pointerId); } catch (_) {}
+    if (activeAudio.duration) seekSafe(getScrubPct(e.clientX) * activeAudio.duration);
+  };
+  scrubWrap.addEventListener('pointerup', finishScrub);
+  scrubWrap.addEventListener('pointercancel', finishScrub);
+
+  $('#sp-np-open-show').onclick = () => {
+    $('#sp-np-overlay').classList.remove('open');
+    if (currentTrack && currentTrack.showId) {
+      location.hash = currentTrack.bandId ? `#show/${currentTrack.showId}/${currentTrack.bandId}` : `#show/${currentTrack.showId}`;
+    }
+  };
+  $('#sp-loading-cancel').onclick = () => {
+    shouldBePlaying = false;
+    clearRetryTimer();
+    activeAudio.pause();
+    hideLoading();
+  };
+
+  // Global keyboard shortcuts (laptop / desktop)
+  window.addEventListener('keydown', (e) => {
+    const tag = (e.target && e.target.tagName) || '';
+    const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || Boolean(e.target && e.target.isContentEditable);
+
+    if (e.key === 'Escape') {
+      const openModals = document.querySelectorAll('.sp-modal.open');
+      if (openModals.length) {
+        openModals.forEach((m) => m.classList.remove('open'));
+        return;
+      }
+      if ($('#sp-drawer')?.classList.contains('open')) {
+        closeDrawer();
+        return;
+      }
+      if ($('#sp-np-overlay')?.classList.contains('open')) {
+        $('#sp-np-overlay').classList.remove('open');
+        return;
+      }
+    }
+
+    if (isTyping) return;
+
+    if (e.key === ' ' && currentTrack) {
+      e.preventDefault();
+      togglePlay();
+    } else if ($('#sp-np-overlay')?.classList.contains('open') && currentTrack) {
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        seekSafe(Math.max(0, activeAudio.currentTime - 15));
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        seekSafe(Math.min(activeAudio.duration || 0, activeAudio.currentTime + 15));
+      }
+    }
+  });
+
+  window.addEventListener('archiv_offline_updated', () => {
+    renderLibrary();
+    syncPlayerUI();
+    syncRowDownloadButtons();
+  });
+
+  loadAllData();
+})();
