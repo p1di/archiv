@@ -46,5 +46,13 @@
     "status": "active",
     "badge": "4 Hörbücher",
     "cover": "kanguru/cover.jpg"
+  },
+  {
+    "id": "alster",
+    "path": "alster",
+    "title": "Die Alster-Detektive",
+    "status": "active",
+    "badge": "13 Folgen",
+    "cover": "alster/cover.png"
   }
 ]

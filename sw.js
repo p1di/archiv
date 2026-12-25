@@ -1,5 +1,5 @@
 /* sw.js — Service Worker für das Hörspielarchiv */
-const CACHE_VERSION = 'archiv-shell-v18';
+const CACHE_VERSION = 'archiv-shell-v19';
 const OFFLINE_AUDIO_CACHE = 'archiv-offline-audio-v1';
 
 const APP_SHELL_ASSETS = [
@@ -84,11 +84,28 @@ const APP_SHELL_ASSETS = [
   './tkkg/covers/9.jpg',
   './tkkg/covers/10.jpg',
   './tkkg/covers/11.jpg',
-  './tkkg/covers/12.jpg'
+  './tkkg/covers/12.jpg',
+  './alster/index.html',
+  './alster/cover.png',
+  './alster/metadata.md',
+  './alster/data/tracks.json',
+  './alster/covers/1.webp',
+  './alster/covers/2.webp',
+  './alster/covers/3.webp',
+  './alster/covers/4.webp',
+  './alster/covers/5.webp',
+  './alster/covers/6.webp',
+  './alster/covers/7.webp',
+  './alster/covers/8.webp',
+  './alster/covers/9.webp',
+  './alster/covers/10.webp',
+  './alster/covers/11.webp',
+  './alster/covers/12.webp',
+  './alster/covers/13.webp'
 ];
 
 const AUDIO_EXT_RE = /\.(mp3|m4a|m4b|aac|ogg|opus|flac|wav|mp4|webm)(\?.*)?$/i;
-const STREAM_HOST_RE = /(^|\.)archive\.org$|(^|\.)castbox\.fm$/i;
+const STREAM_HOST_RE = /(^|\.)archive\.org$|(^|\.)castbox\.fm$|(^|\.)alster-detektive\.de$/i;
 
 function shouldBypassCache(request, url) {
   if (request.method !== 'GET') return true;

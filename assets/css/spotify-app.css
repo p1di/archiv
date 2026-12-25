@@ -1282,6 +1282,24 @@ a {
 .sp-toast.visible {
   opacity: 1;
   transform: translate(-50%, 0);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.sp-export-progress-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.sp-export-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 9999px;
+  background: var(--sp-green);
+  transition: width 0.22s var(--sp-ease);
 }
 
 /* Action Sheet */
@@ -1341,6 +1359,13 @@ a {
 
 .sp-action-item:active {
   transform: scale(0.985);
+}
+
+.sp-action-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: block;
 }
 
 .sp-action-desc-box {
@@ -1419,16 +1444,6 @@ a {
 
 .sp-circle-back:active {
   transform: scale(0.92);
-}
-
-.sp-verified {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: #fff;
-  margin-bottom: 6px;
 }
 
 .sp-artist-title {
@@ -1778,40 +1793,6 @@ a {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-}
-
-.sp-verified-below {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  margin-top: 8px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #fff;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
-}
-
-.sp-shuffle-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--sp-sub);
-  transition: color 0.15s ease, transform 0.12s ease;
-}
-
-.sp-shuffle-btn:hover {
-  color: #fff;
-}
-
-.sp-shuffle-btn.active {
-  color: var(--sp-green);
-}
-
-.sp-shuffle-btn:active {
-  transform: scale(0.9);
 }
 
 /* Underline Tab Bar (ONLY rendered on Die drei ???: Die drei ??? | DiE DR3i) */

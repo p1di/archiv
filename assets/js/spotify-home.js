@@ -15,7 +15,8 @@
     alf: '#472a18',
     greg: '#5c4610',
     kanguru: '#4a242a',
-    tkkg: '#1e3a2f'
+    tkkg: '#1e3a2f',
+    alster: '#163b4d'
   };
 
   const SHOW_TYPES = {
@@ -24,7 +25,8 @@
     alf: 'Hörspiel',
     greg: 'Hörbuch',
     kanguru: 'Hörbuch',
-    tkkg: 'Hörspiel'
+    tkkg: 'Hörspiel',
+    alster: 'Hörspiel'
   };
 
   const SHOW_SUBTITLES = {
@@ -33,19 +35,18 @@
     alf: '49 Original-Hörspiele • Archive.org',
     greg: 'Jeff Kinney • Nick Romeo Reimann',
     kanguru: 'Marc-Uwe Kling • Komplett',
-    tkkg: 'Tim, Karl, Klößchen & Gaby • Archive.org'
+    tkkg: 'Tim, Karl, Klößchen & Gaby • Archive.org',
+    alster: 'Hamburgische Bürgerschaft • 13 Fälle'
   };
 
   const ICONS = {
     back: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>`,
-    verified: `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l2.5 1.8 3.1-.1 1 2.9 2.6 1.7-.9 3 1 2.9-2.5 1.8-1 2.9-3.1-.1L12 22.2l-2.5-1.8-3.1.1-1-2.9-2.6-1.7.9-3-1-2.9 2.5-1.8 1-2.9 3.1.1L12 1.8z" fill="#B8F5CE"/><path d="M8.4 12.2l2.4 2.4 4.8-5" fill="none" stroke="#102016" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-    shuffle: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>`,
     more: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>`,
     exportFile: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
     info: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>`,
-    dlDefault: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12z"/><path d="M12 6.05a1 1 0 0 1 1 1v7.486l1.793-1.793a1 1 0 1 1 1.414 1.414L12 18.364l-4.207-4.207a1 1 0 1 1 1.414-1.414L11 14.536V7.05a1 1 0 0 1 1-1z"/></svg>`,
-    dlSaved: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12zm12-4.95a1 1 0 1 0-2 0v7.486l-1.793-1.793a1 1 0 1 0-1.414 1.414L12 18.364l4.207-4.207a1 1 0 0 0-1.414-1.414L13 14.536V7.05z"/></svg>`,
-    dlLoading: `<svg class="sp-dl-spin-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="rgba(30,215,96,0.28)" stroke-width="2"/><path class="sp-dl-arc" d="M12 2.5a9.5 9.5 0 0 1 9.5 9.5" fill="none" stroke="#1ed760" stroke-width="2.2" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1" fill="#1ed760"/></svg>`,
+    dlDefault: `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12z"/><path d="M12 6.05a1 1 0 0 1 1 1v7.486l1.793-1.793a1 1 0 1 1 1.414 1.414L12 18.364l-4.207-4.207a1 1 0 1 1 1.414-1.414L11 14.536V7.05a1 1 0 0 1 1-1z"/></svg>`,
+    dlSaved: `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12zm12-4.95a1 1 0 1 0-2 0v7.486l-1.793-1.793a1 1 0 1 0-1.414 1.414L12 18.364l4.207-4.207a1 1 0 0 0-1.414-1.414L13 14.536V7.05z"/></svg>`,
+    dlLoading: `<svg class="sp-dl-spin-svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="rgba(30,215,96,0.28)" stroke-width="2"/><path class="sp-dl-arc" d="M12 2.5a9.5 9.5 0 0 1 9.5 9.5" fill="none" stroke="#1ed760" stroke-width="2.2" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1" fill="#1ed760"/></svg>`,
     chev: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>`,
     play: `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>`,
     pause: `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>`,
@@ -64,7 +65,8 @@
     ddf: [],
     dr3i: [],
     alf: [],
-    kanguru: []
+    kanguru: [],
+    alster: []
   };
 
   let activeTab = 'home';
@@ -101,7 +103,7 @@
   let currentIndex = -1;
   let isPlaying = false;
   let isBuffering = false;
-  let shuffleEnabled = false;
+  let activeExport = null;
   let shouldBePlaying = false;
   let retryCount = 0;
   let retryTimer = null;
@@ -415,6 +417,9 @@
           duration: ep.duration,
           durationStr: ep.duration ? formatTime(ep.duration) : '',
           size: ep.size,
+          description: ep.description || '',
+          year: ep.year || null,
+          originalTitle: ep.originalTitle || '',
           artist: 'ALF',
           album: 'ALF Hörspiele',
           cover: normalizeCover(ep.cover, 'alf', 'alf/cover.jpg'),
@@ -432,6 +437,43 @@
             href: `#show/alf`,
             firstTrack: tr,
             playlist: showData.alf,
+            startIndex: idx
+          });
+        });
+      }
+    } catch (_) {}
+
+    // Die Alster-Detektive (13 Fälle • alster-detektive.de)
+    try {
+      const r = await fetch('alster/data/tracks.json');
+      if (r.ok) {
+        const list = await r.json();
+        showData.alster = list.map((ep, i) => ({
+          num: ep.num || i + 1,
+          numStr: ep.numStr || String(i + 1).padStart(2, '0'),
+          title: ep.title,
+          url: ep.url,
+          size: ep.size,
+          duration: ep.duration || 0,
+          durationStr: ep.duration ? formatTime(ep.duration) : (ep.size ? `${Math.round(ep.size / 1048576)} MB` : ''),
+          description: ep.description || '',
+          artist: ep.artist || 'Die Alster-Detektive',
+          album: 'Die Alster-Detektive',
+          cover: normalizeCover(ep.cover, 'alster', 'alster/cover.png'),
+          showId: 'alster',
+          showName: 'Die Alster-Detektive'
+        }));
+        showData.alster.forEach((tr, idx) => {
+          entries.push({
+            kind: 'episode',
+            showId: 'alster',
+            showName: 'Die Alster-Detektive',
+            title: tr.title,
+            sub: 'Hörspiel • Die Alster-Detektive',
+            cover: tr.cover,
+            href: '#show/alster',
+            firstTrack: tr,
+            playlist: showData.alster,
             startIndex: idx
           });
         });
@@ -718,12 +760,6 @@
 
   function advanceGaplessOrPlay() {
     saveHistory(true);
-    if (shuffleEnabled && currentPlaylist.length > 1) {
-      let randIdx = Math.floor(Math.random() * currentPlaylist.length);
-      if (randIdx === currentIndex) randIdx = (randIdx + 1) % currentPlaylist.length;
-      playFromList(currentPlaylist, randIdx);
-      return;
-    }
     const nextIdx = currentIndex + 1;
     if (nextIdx >= currentPlaylist.length) {
       shouldBePlaying = false;
@@ -1234,6 +1270,7 @@
       { title: 'Gregs Tagebuch', color: '#D49A00', img: 'greg/cover.jpg', href: '#show/greg' },
       { title: 'Känguru Chroniken', color: '#7D2232', img: 'kanguru/cover.jpg', href: '#show/kanguru' },
       { title: 'ALF', color: '#B44B1E', img: 'alf/cover.jpg', href: '#show/alf' },
+      { title: 'Die Alster-Detektive', color: '#163B4D', img: 'alster/cover.png', href: '#show/alster' },
       { title: 'Hörspiele', color: '#006450', img: 'ddf/cover.png', filter: 'hoerspiele' },
       { title: 'Hörbücher', color: '#E1118C', img: 'greg/covers/21.jpg', filter: 'hoerbuecher' },
       { title: 'TKKG', color: '#1E5E45', img: 'tkkg/cover.jpg', href: '#show/tkkg' }
@@ -1371,29 +1408,78 @@
       : `<div style="padding:28px 16px;text-align:center;color:var(--sp-sub);">Keine Einträge in dieser Ansicht.</div>`;
   }
 
-  // Reusable Action Sheet (Export ZIP/MP3, Description, Offline Save/Remove)
+  // Reusable Action Sheet & Cancellable Export (ZIP / MP3)
+  function syncExportModalUI() {
+    if (!activeExport) return;
+    const { title, mode, done, total, currentTitle } = activeExport;
+    const pct = total > 0 ? Math.min(100, Math.round((done / total) * 100)) : 0;
+    $('#sp-export-title').textContent = mode === 'zip' ? `ZIP-Export: ${title}` : `Audio-Export: ${title}`;
+    $('#sp-export-sub').textContent = total > 1 ? `${done} von ${total} Dateien (${pct}%)` : 'Wird heruntergeladen…';
+    $('#sp-export-fill').style.width = `${total > 1 ? pct : 35}%`;
+    $('#sp-export-status').textContent = currentTitle ? `Aktuell: ${currentTitle}` : 'Bitte geöffnet lassen, bis der Export abgeschlossen ist.';
+  }
+
   async function runExport(mode, target) {
     if (!window.ArchivExporter) {
       showToast('Exporter nicht geladen.');
       return;
     }
+    if (activeExport) {
+      syncExportModalUI();
+      openModal('sp-export-modal');
+      return;
+    }
+
+    const abort = new AbortController();
+    const title = Array.isArray(target)
+      ? 'Hörbuch'
+      : (target.shortTitle || target.title || 'Audio');
+    const total = mode === 'zip'
+      ? (Array.isArray(target) ? target.length : (target.chapters?.length || 1))
+      : 1;
+
+    activeExport = { abort, title, mode, done: 0, total, currentTitle: 'Wird gestartet…' };
+    syncExportModalUI();
+    showToast(mode === 'zip' ? `ZIP wird erstellt (0/${total}) • Details` : 'Export läuft… • Details', 0);
+
     try {
+      let name = '';
       if (mode === 'zip') {
-        showToast('ZIP wird vorbereitet…', 0);
-        const name = await window.ArchivExporter.exportBookAsZip(target, {
-          onProgress: ({ done, total }) => {
-            showToast(`ZIP wird erstellt (${done}/${total})…`, 0);
+        name = await window.ArchivExporter.exportBookAsZip(target, {
+          signal: abort.signal,
+          onProgress: ({ done, total: t, currentTitle }) => {
+            if (!activeExport) return;
+            activeExport.done = done;
+            activeExport.total = t;
+            activeExport.currentTitle = currentTitle || '';
+            syncExportModalUI();
+            showToast(`ZIP: ${done}/${t} • Details`, 0);
           }
         });
-        showToast(`Gespeichert: ${name}`);
       } else {
-        showToast('Audio wird exportiert…', 0);
-        const name = await window.ArchivExporter.exportTrackAsMp3(target);
-        showToast(`Gespeichert: ${name}`);
+        name = await window.ArchivExporter.exportTrackAsMp3(target, {
+          signal: abort.signal,
+          onProgress: ({ done, total: t, currentTitle }) => {
+            if (!activeExport) return;
+            activeExport.done = done;
+            activeExport.total = t;
+            activeExport.currentTitle = currentTitle || '';
+            syncExportModalUI();
+          }
+        });
       }
+      activeExport = null;
+      closeModal('sp-export-modal');
+      showToast(`Gespeichert: ${name}`);
     } catch (err) {
-      console.warn('Export fehlgeschlagen:', err);
-      showToast('Export fehlgeschlagen (Netzwerk/CORS).');
+      activeExport = null;
+      closeModal('sp-export-modal');
+      if (err && err.name === 'AbortError') {
+        showToast('Export abgebrochen');
+      } else {
+        console.warn('Export fehlgeschlagen:', err);
+        showToast('Export fehlgeschlagen (Netzwerk/CORS).');
+      }
     }
   }
 
@@ -1481,24 +1567,28 @@
     }).join('');
   }
 
-  function buildAlfTracksHTML(tracks, filtered) {
+  function buildEpisodeTracksHTML(tracks, filtered, subLabel) {
     if (!filtered.length) {
       return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Keine Folgen für „${esc(seriesSearch)}“ gefunden.</div>`;
     }
-    return filtered.map((t, i) => {
+    return filtered.map((t) => {
       const idx = tracks.indexOf(t);
       const playing = currentTrack && currentTrack.url === t.url;
       return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${idx}" data-url="${esc(t.url)}" data-title="${esc(t.title)}" style="grid-template-columns:24px 48px 1fr auto auto;">
         <div class="sp-chapter-num num">${idx + 1}</div>
-        <img src="${esc(t.cover)}" alt="" style="width:48px;height:48px;border-radius:4px;object-fit:cover;background:#242424;" loading="lazy" />
+        <img src="${esc(t.cover)}" alt="" style="width:48px;height:48px;border-radius:4px;object-fit:cover;background:#242424;" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(t.showId))} />
         <div style="min-width:0;">
           <div class="sp-chapter-title">${esc(t.title)}</div>
-          <div class="sp-chapter-sub num">ALF${t.durationStr ? ' • ' + esc(t.durationStr) : ''}</div>
+          <div class="sp-chapter-sub num">${esc(t.year ? `${t.year}` : subLabel)}${t.durationStr ? ' • ' + esc(t.durationStr) : ''}</div>
         </div>
         ${renderRowDlBtn(t)}
         ${renderRowMoreBtn(idx)}
       </div>`;
     }).join('');
+  }
+
+  function buildAlfTracksHTML(tracks, filtered) {
+    return buildEpisodeTracksHTML(tracks, filtered, 'ALF');
   }
 
   function buildDdfTracksHTML(list, filtered) {
@@ -1583,7 +1673,6 @@
     const followKey = `archiv_follow_${show.id}`;
     const isFollowing = localStorage.getItem(followKey) === '1';
     const sameShowPlaying = currentTrack && currentTrack.showId === show.id && isPlaying;
-    const typeLabel = `${SHOW_TYPES[show.id] || 'Serie'} • Archive.org`;
     const tabsHTML = showDdfTabs ? `
       <div class="sp-artist-tabs" role="tablist">
         <button type="button" class="sp-artist-tab ${ddfCat === 'serie' ? 'active' : ''}" data-ddf-cat="serie" role="tab">Die drei ???</button>
@@ -1599,7 +1688,6 @@
         </div>
         <div class="sp-artist-hero-bottom">
           <h1 class="sp-artist-hero-name">${esc(show.title)}</h1>
-          <div class="sp-verified-below">${ICONS.verified}<span>${esc(typeLabel)}</span></div>
         </div>
       </header>
       <div class="sp-artist-strip">
@@ -1609,7 +1697,6 @@
             <button type="button" id="sp-series-follow" class="sp-follow-pill ${isFollowing ? 'active' : ''}">${isFollowing ? 'Gefolgt' : 'Folgen'}</button>
           </div>
           <div class="sp-action-right">
-            <button type="button" id="sp-series-shuffle" class="sp-shuffle-btn ${shuffleEnabled ? 'active' : ''}" aria-label="Zufallswiedergabe" title="Zufallswiedergabe">${ICONS.shuffle}</button>
             ${show.status !== 'coming_soon' ? `<button type="button" id="sp-series-fab" class="sp-play-fab" aria-label="Abspielen">${sameShowPlaying ? (isBuffering ? ICONS.btnSpinnerDark : ICONS.pauseLg) : ICONS.playLg}</button>` : ''}
           </div>
         </div>
@@ -1787,7 +1874,7 @@
       trackListForBinding = tracks;
       const totalSec = tracks.reduce((s, t) => s + (t.duration || 0), 0);
       statsLine = `${tracks.length} Hörbücher • ${Math.floor(totalSec / 3600)} Std. ${Math.round((totalSec % 3600) / 60)} Min.`;
-      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, shuffleEnabled ? Math.floor(Math.random() * tracks.length) : 0); };
+      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, 0); };
       bodyHTML = `
         <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Popular</h2></section>
         <div id="sp-series-tracks" style="padding:0 8px;">
@@ -1812,12 +1899,25 @@
       const q = seriesSearch.trim().toLowerCase();
       const filtered = q ? tracks.filter((t) => t.title.toLowerCase().includes(q)) : tracks;
       statsLine = `${tracks.length} Folgen • Archive.org`;
-      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, shuffleEnabled ? Math.floor(Math.random() * tracks.length) : 0); };
+      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, 0); };
       bodyHTML = `
         <div class="sp-series-search-wrap">
           <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Folge suchen…" value="${esc(seriesSearch)}" />
         </div>
         <div id="sp-series-tracks" style="padding:0 8px;">${buildAlfTracksHTML(tracks, filtered)}</div>
+      `;
+    } else if (showId === 'alster') {
+      const tracks = showData.alster || [];
+      trackListForBinding = tracks;
+      const q = seriesSearch.trim().toLowerCase();
+      const filtered = q ? tracks.filter((t) => t.title.toLowerCase().includes(q)) : tracks;
+      statsLine = `${tracks.length} Fälle • alster-detektive.de`;
+      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, 0); };
+      bodyHTML = `
+        <div class="sp-series-search-wrap">
+          <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Fall suchen…" value="${esc(seriesSearch)}" />
+        </div>
+        <div id="sp-series-tracks" style="padding:0 8px;">${buildEpisodeTracksHTML(tracks, filtered, 'Die Alster-Detektive')}</div>
       `;
     } else if (showId === 'ddf') {
       const list = ddfCat === 'dr3i' ? (showData.dr3i || []) : (showData.ddf || []);
@@ -1827,9 +1927,8 @@
       statsLine = ddfCat === 'dr3i' ? `DiE DR3i • ${list.length} Folgen` : `${list.length} Folgen • Archive.org`;
       defaultPlayAction = () => {
         if (!list.length) return;
-        const pick = shuffleEnabled ? Math.floor(Math.random() * list.length) : 0;
-        if (ddfCat === 'dr3i' && list[pick].tracks?.length) playFromList(list[pick].tracks, 0);
-        else playFromList(list, pick);
+        if (ddfCat === 'dr3i' && list[0].tracks?.length) playFromList(list[0].tracks, 0);
+        else playFromList(list, 0);
       };
       bodyHTML = `
         <div class="sp-series-search-wrap">
@@ -1842,9 +1941,8 @@
       const totalCh = books.reduce((s, b) => s + (b.chapters?.length || b.chapterCount || 0), 0);
       statsLine = `${books.length} Folgen & Specials • ${totalCh} Kapitel`;
       defaultPlayAction = () => {
-        const playable = books.filter((b) => b.chapters && b.chapters.length);
-        const pick = playable[shuffleEnabled ? Math.floor(Math.random() * playable.length) : 0];
-        if (pick) playFromList(pick.chapters, 0);
+        const firstPlayable = books.find((b) => b.chapters && b.chapters.length);
+        if (firstPlayable) playFromList(firstPlayable.chapters, 0);
       };
       bodyHTML = `
         <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Folgen &amp; Adventskalender</h2></section>
@@ -1888,11 +1986,6 @@
         metaLine: show.badge || ''
       });
     });
-    $('#sp-series-shuffle')?.addEventListener('click', (e) => {
-      shuffleEnabled = !shuffleEnabled;
-      e.currentTarget.classList.toggle('active', shuffleEnabled);
-      showToast(shuffleEnabled ? 'Zufallswiedergabe an' : 'Zufallswiedergabe aus', 1500);
-    });
     $('#sp-series-follow')?.addEventListener('click', () => {
       const k = `archiv_follow_${show.id}`;
       localStorage.setItem(k, localStorage.getItem(k) === '1' ? '0' : '1');
@@ -1913,6 +2006,10 @@
           const nf = nq ? trackListForBinding.filter((t) => t.title.toLowerCase().includes(nq)) : trackListForBinding;
           tracksEl.innerHTML = buildAlfTracksHTML(trackListForBinding, nf);
           bindSeriesTrackEvents(tracksEl, 'alf', trackListForBinding);
+        } else if (showId === 'alster') {
+          const nf = nq ? trackListForBinding.filter((t) => t.title.toLowerCase().includes(nq)) : trackListForBinding;
+          tracksEl.innerHTML = buildEpisodeTracksHTML(trackListForBinding, nf, 'Die Alster-Detektive');
+          bindSeriesTrackEvents(tracksEl, 'alster', trackListForBinding);
         } else if (showId === 'ddf') {
           const nf = nq ? trackListForBinding.filter((ep) => ep.title.toLowerCase().includes(nq)) : trackListForBinding;
           tracksEl.innerHTML = buildDdfTracksHTML(trackListForBinding, nf);
@@ -1921,7 +2018,7 @@
       };
     }
 
-    if (showId === 'kanguru' || showId === 'alf') {
+    if (showId === 'kanguru' || showId === 'alf' || showId === 'alster') {
       bindSeriesTrackEvents(tracksEl, showId, trackListForBinding);
     } else if (showId === 'ddf') {
       root.querySelectorAll('[data-ddf-cat]').forEach((btn) => {
@@ -2110,7 +2207,7 @@
   };
 
   // New update modal key
-  const INFO_KEY = 'archiv_info_update_v3_dismissed';
+  const INFO_KEY = 'archiv_info_update_v4_dismissed';
   try {
     if (localStorage.getItem(INFO_KEY) !== '1') openModal('sp-info-modal');
   } catch (_) {}
@@ -2119,6 +2216,21 @@
     try { localStorage.setItem(INFO_KEY, '1'); } catch (_) {}
     closeModal('sp-info-modal');
   };
+
+  // Tappable toast opens live export details modal; cancel button aborts ZIP/MP3 export
+  $('#sp-toast')?.addEventListener('click', () => {
+    if (activeExport) {
+      syncExportModalUI();
+      openModal('sp-export-modal');
+    }
+  });
+  $('#sp-export-cancel')?.addEventListener('click', () => {
+    if (activeExport) {
+      activeExport.abort.abort();
+    } else {
+      closeModal('sp-export-modal');
+    }
+  });
 
   const tabA = $('#sp-inst-tab-a');
   const tabI = $('#sp-inst-tab-i');
