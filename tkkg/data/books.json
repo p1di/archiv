@@ -2103,8 +2103,8 @@
     "category": "folge",
     "narrator": "TKKG",
     "cover": "cover.jpg",
-    "chapterCount": 30,
-    "duration": 2658.22,
+    "chapterCount": 46,
+    "duration": 4080.4,
     "chapters": [
       {
         "num": 1,
@@ -2345,6 +2345,134 @@
         "duration": 91.9,
         "durationStr": "1:31",
         "size": 3892847
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 29_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/31%20-%20Kapitel%2029_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3818659
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 30_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/32%20-%20Kapitel%2030_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 93.05,
+        "durationStr": "1:33",
+        "size": 3938822
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 31_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/33%20-%20Kapitel%2031_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 93.2,
+        "durationStr": "1:33",
+        "size": 3945092
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 32_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/34%20-%20Kapitel%2032_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.15,
+        "durationStr": "1:30",
+        "size": 3822838
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 33_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/35%20-%20Kapitel%2033_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3850006
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 34_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/36%20-%20Kapitel%2034_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 95.43,
+        "durationStr": "1:35",
+        "size": 4033908
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 35_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/37%20-%20Kapitel%2035_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3818659
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 36_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/38%20-%20Kapitel%2036_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 92.76,
+        "durationStr": "1:32",
+        "size": 3927328
+      },
+      {
+        "num": 39,
+        "title": "Kapitel 37_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/39%20-%20Kapitel%2037_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.07,
+        "durationStr": "1:30",
+        "size": 3819704
+      },
+      {
+        "num": 40,
+        "title": "Kapitel 38_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/40%20-%20Kapitel%2038_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.8,
+        "durationStr": "1:30",
+        "size": 3848961
+      },
+      {
+        "num": 41,
+        "title": "Kapitel 39_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/41%20-%20Kapitel%2039_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 92.34,
+        "durationStr": "1:32",
+        "size": 3910610
+      },
+      {
+        "num": 42,
+        "title": "Kapitel 40_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/42%20-%20Kapitel%2040_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 95.09,
+        "durationStr": "1:35",
+        "size": 4020324
+      },
+      {
+        "num": 43,
+        "title": "Kapitel 41_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/43%20-%20Kapitel%2041_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.53,
+        "durationStr": "1:31",
+        "size": 3878218
+      },
+      {
+        "num": 44,
+        "title": "Kapitel 42_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/44%20-%20Kapitel%2042_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 122.49,
+        "durationStr": "2:02",
+        "size": 5116422
+      },
+      {
+        "num": 45,
+        "title": "TKKG Schlußsong",
+        "url": "https://archive.org/download/tkkg-242/45%20-%20TKKG%20Schlu%C3%9Fsong.mp3",
+        "duration": 39.29,
+        "durationStr": "0:39",
+        "size": 1789552
+      },
+      {
+        "num": 46,
+        "title": "Outro_ Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/46%20-%20Outro_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 65.07,
+        "durationStr": "1:05",
+        "size": 2819731
       }
     ]
   },
@@ -2721,12 +2849,12 @@
     "category": "adventskalender",
     "narrator": "TKKG",
     "cover": "cover.jpg",
-    "chapterCount": 42,
-    "duration": 3993.4,
+    "chapterCount": 90,
+    "duration": 8943.44,
     "chapters": [
       {
         "num": 1,
-        "title": "Inhaltsangabe; Die Jagd nach dem Luxusadventskalender - TKKG",
+        "title": "Inhaltsangabe; Die Jagd nach dem Luxusadventskalender",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Inhaltsangabe%3B%20Die%20Jagd%20nach%20dem%20Luxusadventskalender%20-%20TKKG.flac",
         "duration": 55.23,
         "durationStr": "0:55",
@@ -2734,7 +2862,7 @@
       },
       {
         "num": 2,
-        "title": "TKKG Titelsong - TKKG",
+        "title": "TKKG Titelsong",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/TKKG%20Titelsong%20-%20TKKG.flac",
         "duration": 36.18,
         "durationStr": "0:36",
@@ -2742,7 +2870,7 @@
       },
       {
         "num": 3,
-        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 01) - TKKG",
+        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2001%20-%20Diamantbesetzte%20Halskette%20mit%20echten%20Perlen%20%28Teil%2001%29%20-%20TKKG.flac",
         "duration": 90.56,
         "durationStr": "1:30",
@@ -2750,7 +2878,7 @@
       },
       {
         "num": 4,
-        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 02) - TKKG",
+        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2001%20-%20Diamantbesetzte%20Halskette%20mit%20echten%20Perlen%20%28Teil%2002%29%20-%20TKKG.flac",
         "duration": 93.3,
         "durationStr": "1:33",
@@ -2758,7 +2886,7 @@
       },
       {
         "num": 5,
-        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 03) - TKKG",
+        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2001%20-%20Diamantbesetzte%20Halskette%20mit%20echten%20Perlen%20%28Teil%2003%29%20-%20TKKG.flac",
         "duration": 162.96,
         "durationStr": "2:42",
@@ -2766,7 +2894,7 @@
       },
       {
         "num": 6,
-        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 01) - TKKG",
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2001%29%20-%20TKKG.m4a",
         "duration": 91.39,
         "durationStr": "1:31",
@@ -2774,7 +2902,7 @@
       },
       {
         "num": 7,
-        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 02) - TKKG",
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2002%29%20-%20TKKG.flac",
         "duration": 90.32,
         "durationStr": "1:30",
@@ -2782,7 +2910,7 @@
       },
       {
         "num": 8,
-        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 03) - TKKG",
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2003%29%20-%20TKKG.m4a",
         "duration": 96.54,
         "durationStr": "1:36",
@@ -2790,7 +2918,7 @@
       },
       {
         "num": 9,
-        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 04) - TKKG",
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 04)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2004%29%20-%20TKKG.m4a",
         "duration": 119.62,
         "durationStr": "1:59",
@@ -2798,7 +2926,7 @@
       },
       {
         "num": 10,
-        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 01) - TKKG",
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2001%29%20-%20TKKG.m4a",
         "duration": 91.81,
         "durationStr": "1:31",
@@ -2806,7 +2934,7 @@
       },
       {
         "num": 11,
-        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 02) - TKKG",
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2002%29%20-%20TKKG.m4a",
         "duration": 92.64,
         "durationStr": "1:32",
@@ -2814,7 +2942,7 @@
       },
       {
         "num": 12,
-        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 03) - TKKG",
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2003%29%20-%20TKKG.m4a",
         "duration": 90.99,
         "durationStr": "1:30",
@@ -2822,7 +2950,7 @@
       },
       {
         "num": 13,
-        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 04) - TKKG",
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 04)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2004%29%20-%20TKKG.m4a",
         "duration": 122.51,
         "durationStr": "2:02",
@@ -2830,7 +2958,7 @@
       },
       {
         "num": 14,
-        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 01) - TKKG",
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2001%29%20-%20TKKG.m4a",
         "duration": 91.46,
         "durationStr": "1:31",
@@ -2838,7 +2966,7 @@
       },
       {
         "num": 15,
-        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 02) - TKKG",
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2002%29%20-%20TKKG.flac",
         "duration": 92.15,
         "durationStr": "1:32",
@@ -2846,7 +2974,7 @@
       },
       {
         "num": 16,
-        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 03) - TKKG",
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2003%29%20-%20TKKG.m4a",
         "duration": 96.43,
         "durationStr": "1:36",
@@ -2854,7 +2982,7 @@
       },
       {
         "num": 17,
-        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 04) - TKKG",
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 04)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2004%29%20-%20TKKG.m4a",
         "duration": 94.49,
         "durationStr": "1:34",
@@ -2862,7 +2990,7 @@
       },
       {
         "num": 18,
-        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 01) - TKKG",
+        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2005%20-%20Luxusg%C3%BCrtel%20aus%20Krokodilleder%20und%20Wei%C3%9Fgold%20%28Teil%2001%29%20-%20TKKG.m4a",
         "duration": 91.14,
         "durationStr": "1:31",
@@ -2870,7 +2998,7 @@
       },
       {
         "num": 19,
-        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 02) - TKKG",
+        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2005%20-%20Luxusg%C3%BCrtel%20aus%20Krokodilleder%20und%20Wei%C3%9Fgold%20%28Teil%2002%29%20-%20TKKG.m4a",
         "duration": 90.83,
         "durationStr": "1:30",
@@ -2878,7 +3006,7 @@
       },
       {
         "num": 20,
-        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 03) - TKKG",
+        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2005%20-%20Luxusg%C3%BCrtel%20aus%20Krokodilleder%20und%20Wei%C3%9Fgold%20%28Teil%2003%29%20-%20TKKG.m4a",
         "duration": 138.62,
         "durationStr": "2:18",
@@ -2886,7 +3014,7 @@
       },
       {
         "num": 21,
-        "title": "Tag 06 - Flug ins Weltall (Teil 01) - TKKG",
+        "title": "Tag 06 - Flug ins Weltall (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2006%20-%20Flug%20ins%20Weltall%20%28Teil%2001%29%20-%20TKKG.m4a",
         "duration": 97.5,
         "durationStr": "1:37",
@@ -2894,7 +3022,7 @@
       },
       {
         "num": 22,
-        "title": "Tag 06 - Flug ins Weltall (Teil 02) - TKKG",
+        "title": "Tag 06 - Flug ins Weltall (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2006%20-%20Flug%20ins%20Weltall%20%28Teil%2002%29%20-%20TKKG.m4a",
         "duration": 95.5,
         "durationStr": "1:35",
@@ -2902,7 +3030,7 @@
       },
       {
         "num": 23,
-        "title": "Tag 06 - Flug ins Weltall (Teil 03) - TKKG",
+        "title": "Tag 06 - Flug ins Weltall (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2006%20-%20Flug%20ins%20Weltall%20%28Teil%2003%29%20-%20TKKG.flac",
         "duration": 106.61,
         "durationStr": "1:46",
@@ -2910,7 +3038,7 @@
       },
       {
         "num": 24,
-        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 01) - TKKG",
+        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2007%20-%20Luxus-Sonnenbrille%20mit%20Edelsteinen%20besetzt%20%28Teil%2001%29%20-%20TKKG.flac",
         "duration": 92.31,
         "durationStr": "1:32",
@@ -2918,7 +3046,7 @@
       },
       {
         "num": 25,
-        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 02) - TKKG",
+        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2007%20-%20Luxus-Sonnenbrille%20mit%20Edelsteinen%20besetzt%20%28Teil%2002%29%20-%20TKKG.m4a",
         "duration": 90.59,
         "durationStr": "1:30",
@@ -2926,7 +3054,7 @@
       },
       {
         "num": 26,
-        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 03) - TKKG",
+        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2007%20-%20Luxus-Sonnenbrille%20mit%20Edelsteinen%20besetzt%20%28Teil%2003%29%20-%20TKKG.m4a",
         "duration": 135.48,
         "durationStr": "2:15",
@@ -2934,7 +3062,7 @@
       },
       {
         "num": 27,
-        "title": "Tag 08 - Goldenes Besteck (Teil 01) - TKKG",
+        "title": "Tag 08 - Goldenes Besteck (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2008%20-%20Goldenes%20Besteck%20%28Teil%2001%29%20-%20TKKG.m4a",
         "duration": 92.33,
         "durationStr": "1:32",
@@ -2942,7 +3070,7 @@
       },
       {
         "num": 28,
-        "title": "Tag 08 - Goldenes Besteck (Teil 02) - TKKG",
+        "title": "Tag 08 - Goldenes Besteck (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2008%20-%20Goldenes%20Besteck%20%28Teil%2002%29%20-%20TKKG.flac",
         "duration": 98.15,
         "durationStr": "1:38",
@@ -2950,7 +3078,7 @@
       },
       {
         "num": 29,
-        "title": "Tag 08 - Goldenes Besteck (Teil 03) - TKKG",
+        "title": "Tag 08 - Goldenes Besteck (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2008%20-%20Goldenes%20Besteck%20%28Teil%2003%29%20-%20TKKG.flac",
         "duration": 106.53,
         "durationStr": "1:46",
@@ -2958,7 +3086,7 @@
       },
       {
         "num": 30,
-        "title": "Tag 09 - Luxus-Stofftier (Teil 01) - TKKG",
+        "title": "Tag 09 - Luxus-Stofftier (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2001%29%20-%20TKKG.flac",
         "duration": 90.71,
         "durationStr": "1:30",
@@ -2966,7 +3094,7 @@
       },
       {
         "num": 31,
-        "title": "Tag 09 - Luxus-Stofftier (Teil 02) - TKKG",
+        "title": "Tag 09 - Luxus-Stofftier (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2002%29%20-%20TKKG.flac",
         "duration": 90.66,
         "durationStr": "1:30",
@@ -2974,7 +3102,7 @@
       },
       {
         "num": 32,
-        "title": "Tag 09 - Luxus-Stofftier (Teil 03) - TKKG",
+        "title": "Tag 09 - Luxus-Stofftier (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2003%29%20-%20TKKG.flac",
         "duration": 92.25,
         "durationStr": "1:32",
@@ -2982,7 +3110,7 @@
       },
       {
         "num": 33,
-        "title": "Tag 09 - Luxus-Stofftier (Teil 04) - TKKG",
+        "title": "Tag 09 - Luxus-Stofftier (Teil 04)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2004%29%20-%20TKKG.flac",
         "duration": 90.8,
         "durationStr": "1:30",
@@ -2990,7 +3118,7 @@
       },
       {
         "num": 34,
-        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 01) - TKKG",
+        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2010%20-%20Cocktailkleid%20mit%20Edelsteinen%20%28Teil%2001%29%20-%20TKKG.flac",
         "duration": 90.11,
         "durationStr": "1:30",
@@ -2998,7 +3126,7 @@
       },
       {
         "num": 35,
-        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 02) - TKKG",
+        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2010%20-%20Cocktailkleid%20mit%20Edelsteinen%20%28Teil%2002%29%20-%20TKKG.flac",
         "duration": 90.75,
         "durationStr": "1:30",
@@ -3006,7 +3134,7 @@
       },
       {
         "num": 36,
-        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 03) - TKKG",
+        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2010%20-%20Cocktailkleid%20mit%20Edelsteinen%20%28Teil%2003%29%20-%20TKKG.flac",
         "duration": 94.3,
         "durationStr": "1:34",
@@ -3014,7 +3142,7 @@
       },
       {
         "num": 37,
-        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 01) - TKKG",
+        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2011%20-%20Wohnzimmereinrichtung%20aus%20Bernstein%20und%20Gold%20%28Teil%2001%29%20-%20TKKG.flac",
         "duration": 90.83,
         "durationStr": "1:30",
@@ -3022,7 +3150,7 @@
       },
       {
         "num": 38,
-        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 02) - TKKG",
+        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 02)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2011%20-%20Wohnzimmereinrichtung%20aus%20Bernstein%20und%20Gold%20%28Teil%2002%29%20-%20TKKG.flac",
         "duration": 90.29,
         "durationStr": "1:30",
@@ -3030,7 +3158,7 @@
       },
       {
         "num": 39,
-        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 03) - TKKG",
+        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 03)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2011%20-%20Wohnzimmereinrichtung%20aus%20Bernstein%20und%20Gold%20%28Teil%2003%29%20-%20TKKG.flac",
         "duration": 104.9,
         "durationStr": "1:44",
@@ -3038,7 +3166,7 @@
       },
       {
         "num": 40,
-        "title": "Tag 12 - Briefmarke Blaue Mauritius (Teil 01) - TKKG",
+        "title": "Tag 12 - Briefmarke Blaue Mauritius (Teil 01)",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2012%20-%20Briefmarke%20Blaue%20Mauritius%20%28Teil%2001%29%20-%20TKKG.flac",
         "duration": 92.39,
         "durationStr": "1:32",
@@ -3046,19 +3174,403 @@
       },
       {
         "num": 41,
-        "title": "Outro Die Jagd nach dem Luxusadventskalender - TKKG",
-        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Outro%20Die%20Jagd%20nach%20dem%20Luxusadventskalender%20-%20TKKG.m4a",
-        "duration": 92.23,
-        "durationStr": "1:32",
-        "size": 4062226
+        "title": "Tag 12 - Briefmarke Blaue Mauritius (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2012%20-%20Briefmarke%20Blaue%20Mauritius%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 91.44,
+        "durationStr": "1:31",
+        "size": 8577786
       },
       {
         "num": 42,
-        "title": "TKKG Schlußsong - TKKG",
+        "title": "Tag 12 - Briefmarke Blaue Mauritius (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2012%20-%20Briefmarke%20Blaue%20Mauritius%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 91.11,
+        "durationStr": "1:31",
+        "size": 8827359
+      },
+      {
+        "num": 43,
+        "title": "Tag 12 - Briefmarke Blaue Mauritius (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2012%20-%20Briefmarke%20Blaue%20Mauritius%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 112.2,
+        "durationStr": "1:52",
+        "size": 10365557
+      },
+      {
+        "num": 44,
+        "title": "Tag 13 - Füllfederhalter aus Gold (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2013%20-%20F%C3%BCllfederhalter%20aus%20Gold%20%28Teil%2001%29%20-%20TKKG.m4a",
+        "duration": 93.8,
+        "durationStr": "1:33",
+        "size": 3449369
+      },
+      {
+        "num": 45,
+        "title": "Tag 13 - Füllfederhalter aus Gold (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2013%20-%20F%C3%BCllfederhalter%20aus%20Gold%20%28Teil%2002%29%20-%20TKKG.m4a",
+        "duration": 90.29,
+        "durationStr": "1:30",
+        "size": 3333187
+      },
+      {
+        "num": 46,
+        "title": "Tag 13 - Füllfederhalter aus Gold (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2013%20-%20F%C3%BCllfederhalter%20aus%20Gold%20%28Teil%2003%29%20-%20TKKG.m4a",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3346809
+      },
+      {
+        "num": 47,
+        "title": "Tag 13 - Füllfederhalter aus Gold (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2013%20-%20F%C3%BCllfederhalter%20aus%20Gold%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 90.36,
+        "durationStr": "1:30",
+        "size": 8973810
+      },
+      {
+        "num": 48,
+        "title": "Tag 14 - Zahnfüllung mit Diamanten für den Extrabiss (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2014%20-%20Zahnf%C3%BCllung%20mit%20Diamanten%20f%C3%BCr%20den%20Extrabiss%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 92.86,
+        "durationStr": "1:32",
+        "size": 9513789
+      },
+      {
+        "num": 49,
+        "title": "Tag 14 - Zahnfüllung mit Diamanten für den Extrabiss (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2014%20-%20Zahnf%C3%BCllung%20mit%20Diamanten%20f%C3%BCr%20den%20Extrabiss%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 93.55,
+        "durationStr": "1:33",
+        "size": 8951858
+      },
+      {
+        "num": 50,
+        "title": "Tag 14 - Zahnfüllung mit Diamanten für den Extrabiss (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2014%20-%20Zahnf%C3%BCllung%20mit%20Diamanten%20f%C3%BCr%20den%20Extrabiss%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 91.3,
+        "durationStr": "1:31",
+        "size": 8848591
+      },
+      {
+        "num": 51,
+        "title": "Tag 14 - Zahnfüllung mit Diamanten für den Extrabiss (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2014%20-%20Zahnf%C3%BCllung%20mit%20Diamanten%20f%C3%BCr%20den%20Extrabiss%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 114.66,
+        "durationStr": "1:54",
+        "size": 11297389
+      },
+      {
+        "num": 52,
+        "title": "Tag 15 - Echter Mondstaub (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2015%20-%20Echter%20Mondstaub%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 92.69,
+        "durationStr": "1:32",
+        "size": 8654167
+      },
+      {
+        "num": 53,
+        "title": "Tag 15 - Echter Mondstaub (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2015%20-%20Echter%20Mondstaub%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.15,
+        "durationStr": "1:30",
+        "size": 8854863
+      },
+      {
+        "num": 54,
+        "title": "Tag 15 - Echter Mondstaub (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2015%20-%20Echter%20Mondstaub%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 91.0,
+        "durationStr": "1:31",
+        "size": 8127908
+      },
+      {
+        "num": 55,
+        "title": "Tag 15 - Echter Mondstaub (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2015%20-%20Echter%20Mondstaub%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 92.75,
+        "durationStr": "1:32",
+        "size": 7774836
+      },
+      {
+        "num": 56,
+        "title": "Tag 15 - Echter Mondstaub (Teil 05)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2015%20-%20Echter%20Mondstaub%20%28Teil%2005%29%20-%20TKKG.flac",
+        "duration": 105.88,
+        "durationStr": "1:45",
+        "size": 10043263
+      },
+      {
+        "num": 57,
+        "title": "Tag 16 - Goldenes Smartphone (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2016%20-%20Goldenes%20Smartphone%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 8712576
+      },
+      {
+        "num": 58,
+        "title": "Tag 16 - Goldenes Smartphone (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2016%20-%20Goldenes%20Smartphone%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 91.55,
+        "durationStr": "1:31",
+        "size": 8880558
+      },
+      {
+        "num": 59,
+        "title": "Tag 16 - Goldenes Smartphone (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2016%20-%20Goldenes%20Smartphone%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 98.75,
+        "durationStr": "1:38",
+        "size": 9329942
+      },
+      {
+        "num": 60,
+        "title": "Tag 16 - Goldenes Smartphone (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2016%20-%20Goldenes%20Smartphone%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 152.32,
+        "durationStr": "2:32",
+        "size": 14442880
+      },
+      {
+        "num": 61,
+        "title": "Tag 17 - Maßgefertigte Stöckelschuhe mit Edelsteinen (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2017%20-%20Ma%C3%9Fgefertigte%20St%C3%B6ckelschuhe%20mit%20Edelsteinen%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 94.58,
+        "durationStr": "1:34",
+        "size": 8975863
+      },
+      {
+        "num": 62,
+        "title": "Tag 17 - Maßgefertigte Stöckelschuhe mit Edelsteinen (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2017%20-%20Ma%C3%9Fgefertigte%20St%C3%B6ckelschuhe%20mit%20Edelsteinen%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 99.18,
+        "durationStr": "1:39",
+        "size": 9291612
+      },
+      {
+        "num": 63,
+        "title": "Tag 17 - Maßgefertigte Stöckelschuhe mit Edelsteinen (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2017%20-%20Ma%C3%9Fgefertigte%20St%C3%B6ckelschuhe%20mit%20Edelsteinen%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 144.91,
+        "durationStr": "2:24",
+        "size": 13577501
+      },
+      {
+        "num": 64,
+        "title": "Tag 18 - Fabergé-Ei (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2018%20-%20Faberg%C3%A9-Ei%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 93.56,
+        "durationStr": "1:33",
+        "size": 9115007
+      },
+      {
+        "num": 65,
+        "title": "Tag 18 - Fabergé-Ei (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2018%20-%20Faberg%C3%A9-Ei%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 95.71,
+        "durationStr": "1:35",
+        "size": 9145154
+      },
+      {
+        "num": 66,
+        "title": "Tag 18 - Fabergé-Ei (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2018%20-%20Faberg%C3%A9-Ei%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 157.77,
+        "durationStr": "2:37",
+        "size": 14607906
+      },
+      {
+        "num": 67,
+        "title": "Tag 19 - Seltene Smaragd-Sammlung (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2019%20-%20Seltene%20Smaragd-Sammlung%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.52,
+        "durationStr": "1:30",
+        "size": 8835760
+      },
+      {
+        "num": 68,
+        "title": "Tag 19 - Seltene Smaragd-Sammlung (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2019%20-%20Seltene%20Smaragd-Sammlung%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.89,
+        "durationStr": "1:30",
+        "size": 8939849
+      },
+      {
+        "num": 69,
+        "title": "Tag 19 - Seltene Smaragd-Sammlung (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2019%20-%20Seltene%20Smaragd-Sammlung%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 91.91,
+        "durationStr": "1:31",
+        "size": 8547457
+      },
+      {
+        "num": 70,
+        "title": "Tag 19 - Seltene Smaragd-Sammlung (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2019%20-%20Seltene%20Smaragd-Sammlung%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 138.14,
+        "durationStr": "2:18",
+        "size": 13392637
+      },
+      {
+        "num": 71,
+        "title": "Tag 20 - Streng limitierte Designerhandtasche mit Diamanten (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2020%20-%20Streng%20limitierte%20Designerhandtasche%20mit%20Diamanten%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 92.84,
+        "durationStr": "1:32",
+        "size": 8965319
+      },
+      {
+        "num": 72,
+        "title": "Tag 20 - Streng limitierte Designerhandtasche mit Diamanten (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2020%20-%20Streng%20limitierte%20Designerhandtasche%20mit%20Diamanten%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.28,
+        "durationStr": "1:30",
+        "size": 8316527
+      },
+      {
+        "num": 73,
+        "title": "Tag 20 - Streng limitierte Designerhandtasche mit Diamanten (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2020%20-%20Streng%20limitierte%20Designerhandtasche%20mit%20Diamanten%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 97.72,
+        "durationStr": "1:37",
+        "size": 9071455
+      },
+      {
+        "num": 74,
+        "title": "Tag 21 - Edelsteincollier (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2021%20-%20Edelsteincollier%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.53,
+        "durationStr": "1:30",
+        "size": 8881320
+      },
+      {
+        "num": 75,
+        "title": "Tag 21 - Edelsteincollier (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2021%20-%20Edelsteincollier%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.03,
+        "durationStr": "1:30",
+        "size": 8902810
+      },
+      {
+        "num": 76,
+        "title": "Tag 21 - Edelsteincollier (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2021%20-%20Edelsteincollier%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 91.36,
+        "durationStr": "1:31",
+        "size": 8739275
+      },
+      {
+        "num": 77,
+        "title": "Tag 21 - Edelsteincollier (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2021%20-%20Edelsteincollier%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 97.91,
+        "durationStr": "1:37",
+        "size": 9499367
+      },
+      {
+        "num": 78,
+        "title": "Tag 21 - Edelsteincollier (Teil 05)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2021%20-%20Edelsteincollier%20%28Teil%2005%29%20-%20TKKG.flac",
+        "duration": 108.9,
+        "durationStr": "1:48",
+        "size": 10072773
+      },
+      {
+        "num": 79,
+        "title": "Tag 22 - Diamant-Diadem (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2022%20-%20Diamant-Diadem%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 93.6,
+        "durationStr": "1:33",
+        "size": 9740581
+      },
+      {
+        "num": 80,
+        "title": "Tag 22 - Diamant-Diadem (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2022%20-%20Diamant-Diadem%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 92.41,
+        "durationStr": "1:32",
+        "size": 9113610
+      },
+      {
+        "num": 81,
+        "title": "Tag 22 - Diamant-Diadem (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2022%20-%20Diamant-Diadem%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 102.06,
+        "durationStr": "1:42",
+        "size": 9923143
+      },
+      {
+        "num": 82,
+        "title": "Tag 22 - Diamant-Diadem (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2022%20-%20Diamant-Diadem%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 154.16,
+        "durationStr": "2:34",
+        "size": 14762371
+      },
+      {
+        "num": 83,
+        "title": "Tag 23 - Schlüssel für einen Supersportwagen (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2023%20-%20Schl%C3%BCssel%20f%C3%BCr%20einen%20Supersportwagen%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.19,
+        "durationStr": "1:30",
+        "size": 9302399
+      },
+      {
+        "num": 84,
+        "title": "Tag 23 - Schlüssel für einen Supersportwagen (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2023%20-%20Schl%C3%BCssel%20f%C3%BCr%20einen%20Supersportwagen%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 169.45,
+        "durationStr": "2:49",
+        "size": 17190544
+      },
+      {
+        "num": 85,
+        "title": "Tag 24 - Besuch der Oscar-Awards mit Promis (Teil 01)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2024%20-%20Besuch%20der%20Oscar-Awards%20mit%20Promis%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.23,
+        "durationStr": "1:30",
+        "size": 9024507
+      },
+      {
+        "num": 86,
+        "title": "Tag 24 - Besuch der Oscar-Awards mit Promis (Teil 02)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2024%20-%20Besuch%20der%20Oscar-Awards%20mit%20Promis%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 96.71,
+        "durationStr": "1:36",
+        "size": 9656101
+      },
+      {
+        "num": 87,
+        "title": "Tag 24 - Besuch der Oscar-Awards mit Promis (Teil 03)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2024%20-%20Besuch%20der%20Oscar-Awards%20mit%20Promis%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 90.81,
+        "durationStr": "1:30",
+        "size": 9197863
+      },
+      {
+        "num": 88,
+        "title": "Tag 24 - Besuch der Oscar-Awards mit Promis (Teil 04)",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2024%20-%20Besuch%20der%20Oscar-Awards%20mit%20Promis%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 156.15,
+        "durationStr": "2:36",
+        "size": 15970055
+      },
+      {
+        "num": 89,
+        "title": "TKKG Schlußsong",
         "url": "https://archive.org/download/tkkg-adventskalender-luxus/TKKG%20Schlu%C3%9Fsong%20-%20TKKG.flac",
         "duration": 39.01,
         "durationStr": "0:39",
         "size": 4219753
+      },
+      {
+        "num": 90,
+        "title": "Outro: Die Jagd nach dem Luxusadventskalender",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Outro%20Die%20Jagd%20nach%20dem%20Luxusadventskalender%20-%20TKKG.m4a",
+        "duration": 92.23,
+        "durationStr": "1:32",
+        "size": 4062226
       }
     ]
   },
@@ -3070,8 +3582,17 @@
     "category": "adventskalender",
     "narrator": "TKKG",
     "cover": "cover.jpg",
-    "chapterCount": 0,
-    "duration": 0.0,
-    "chapters": []
+    "chapterCount": 1,
+    "duration": 12082.53,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Die Weihnachtsgeiseln",
+        "url": "https://archive.org/download/tkkg-adventskalender-weihnachtsgeiseln/Die%20Weihnachtsgeiseln%20%28Adventskalender%29.m4a",
+        "duration": 12082.53,
+        "durationStr": "3:21:22",
+        "size": 195568388
+      }
+    ]
   }
 ]
