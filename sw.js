@@ -1,5 +1,5 @@
 /* sw.js — Service Worker für das Hörspielarchiv */
-const CACHE_VERSION = 'archiv-shell-v14';
+const CACHE_VERSION = 'archiv-shell-v15';
 const OFFLINE_AUDIO_CACHE = 'archiv-offline-audio-v1';
 
 const APP_SHELL_ASSETS = [
@@ -9,7 +9,6 @@ const APP_SHELL_ASSETS = [
   './shows.json',
   './assets/css/spotify-app.css',
   './assets/js/spotify-home.js',
-  './assets/js/untitled-resolver.js',
   './assets/js/offline.js',
   './assets/js/pwa.js',
   './assets/icons/icon-192.png',
@@ -71,17 +70,10 @@ const APP_SHELL_ASSETS = [
 ];
 
 const AUDIO_EXT_RE = /\.(mp3|m4a|m4b|aac|ogg|opus|flac|wav|mp4|webm)(\?.*)?$/i;
-const STREAM_HOST_RE = /(^|\.)archive\.org$|(^|\.)castbox\.fm$|(^|\.)untitled\.stream$/i;
-
-function isApiOrUntitled(url) {
-  if (url.pathname.startsWith('/api/')) return true;
-  if (/(^|\.)untitled\.stream$/i.test(url.hostname)) return true;
-  return false;
-}
+const STREAM_HOST_RE = /(^|\.)archive\.org$|(^|\.)castbox\.fm$/i;
 
 function shouldBypassCache(request, url) {
   if (request.method !== 'GET') return true;
-  if (isApiOrUntitled(url)) return true;
   if (request.headers.has('range')) return true;
   if (request.destination === 'audio' || request.destination === 'video') return true;
   if (AUDIO_EXT_RE.test(url.pathname)) return true;
@@ -160,11 +152,6 @@ self.addEventListener('fetch', (event) => {
   try {
     url = new URL(request.url);
   } catch (_) {
-    return;
-  }
-
-  // Never cache /api/* responses or untitled.stream / sb.untitled.stream range requests
-  if (isApiOrUntitled(url)) {
     return;
   }
 

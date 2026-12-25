@@ -5,13 +5,11 @@
     "title": "Die Känguru-Chroniken",
     "artist": "Marc-Uwe Kling",
     "album": "Känguru Chroniken",
-    "duration": 17571.31,
-    "durationStr": "04:52:51",
+    "duration": 17571.34,
+    "durationStr": "4:52:51",
+    "size": 565139588,
     "cover": "cover.jpg",
-    "source": "untitled",
-    "projectId": "S2r4xNWIrVPYLOkmqXqFY",
-    "raw_audio_url": "https://sb.untitled.stream/storage/v1/object/private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/cJHktqMIpsAwZUIod8lmn.mp3",
-    "object_path": "private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/cJHktqMIpsAwZUIod8lmn.mp3"
+    "url": "https://archive.org/download/kaenguru-1/Die%20Kaenguru%20Chroniken%20-%20Live%20und%20Ungekuerzt.mp3"
   },
   {
     "index": 2,
@@ -19,13 +17,11 @@
     "title": "Das Känguru-Manifest",
     "artist": "Marc-Uwe Kling",
     "album": "Känguru Chroniken",
-    "duration": 18920.8,
-    "durationStr": "05:15:21",
+    "duration": 18920.83,
+    "durationStr": "5:15:20",
+    "size": 607981212,
     "cover": "cover.jpg",
-    "source": "untitled",
-    "projectId": "S2r4xNWIrVPYLOkmqXqFY",
-    "raw_audio_url": "https://sb.untitled.stream/storage/v1/object/private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/kqf8ZvNh14K1BPvquRVKQ.mp3",
-    "object_path": "private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/kqf8ZvNh14K1BPvquRVKQ.mp3"
+    "url": "https://archive.org/download/kaenguru-2/Das%20Kaenguru%20Manifest%20-%20Live%20und%20Ungekuerzt.mp3"
   },
   {
     "index": 3,
@@ -33,13 +29,11 @@
     "title": "Die Känguru-Offenbarung",
     "artist": "Marc-Uwe Kling",
     "album": "Känguru Chroniken",
-    "duration": 27581.49,
-    "durationStr": "07:39:41",
+    "duration": 27581.52,
+    "durationStr": "7:39:41",
+    "size": 885141206,
     "cover": "cover.jpg",
-    "source": "untitled",
-    "projectId": "S2r4xNWIrVPYLOkmqXqFY",
-    "raw_audio_url": "https://sb.untitled.stream/storage/v1/object/private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/BZkNipSRf4nQkbfGq5YwJ.mp3",
-    "object_path": "private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/BZkNipSRf4nQkbfGq5YwJ.mp3"
+    "url": "https://archive.org/download/kaenguru-3/Die%20Kaenguru%20Offenbarung%20-%20Live%20und%20Ungekuerzt.mp3"
   },
   {
     "index": 4,
@@ -47,12 +41,10 @@
     "title": "Die Känguru-Apokryphen",
     "artist": "Marc-Uwe Kling",
     "album": "Känguru Chroniken",
-    "duration": 15693.16,
-    "durationStr": "04:21:33",
+    "duration": 15693.19,
+    "durationStr": "4:21:33",
+    "size": 504880773,
     "cover": "cover.jpg",
-    "source": "untitled",
-    "projectId": "S2r4xNWIrVPYLOkmqXqFY",
-    "raw_audio_url": "https://sb.untitled.stream/storage/v1/object/private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/rgu578EcUDvAAmN2iMqQr.mp3",
-    "object_path": "private-transcoded-audio/80322fae-4d26-43e7-a4ee-e6979620e6ba/rgu578EcUDvAAmN2iMqQr.mp3"
+    "url": "https://archive.org/download/kaenguru-4/Die%20Kaenguru%20Apokryphen%20-%20Live%20und%20Ungekuerzt.mp3"
   }
 ]

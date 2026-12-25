@@ -97,7 +97,6 @@
   let retryCount = 0;
   let retryTimer = null;
   let loadingTimer = null;
-  let preResolvedNext = false;
   let lastHistorySave = 0;
   let isScrubbing = false;
 
@@ -217,7 +216,7 @@
     return `${showId}/${clean}`;
   }
 
-  // Data loading (100% real repo JSON + live untitled.stream API)
+  // Data loading (100% real repo JSON & Archive.org)
   async function loadAllData() {
     try {
       const r = await fetch('shows.json?t=' + Date.now());
@@ -296,83 +295,41 @@
       }
     } catch (_) {}
 
-    // Dynamic untitled.stream shows (Känguru Chroniken 1-4)
-    const untitledShows = shows.filter((s) => s.source === 'untitled' && s.untitledId);
-    for (const sh of untitledShows) {
-      const fallbackCover = sh.cover || `${sh.path}/cover.jpg`;
-      let cover = fallbackCover;
-      let artistName = sh.id === 'kanguru' ? 'Marc-Uwe Kling' : (sh.title || '');
-      let loadedTracks = [];
-      const apiBase = typeof sh.apiBase === 'string' ? sh.apiBase.trim() : '';
-
-      if (window.UntitledResolver) {
-        try {
-          const proj = await window.UntitledResolver.fetchProject(sh.untitledId, { apiBase });
-          if (proj && Array.isArray(proj.tracks) && proj.tracks.length) {
-            if (proj.artwork_url) cover = proj.artwork_url;
-            if (proj.artist && proj.artist !== 'kanguru1') artistName = proj.artist;
-            loadedTracks = proj.tracks.map((tr, i) => ({
-              index: tr.index || i + 1,
-              num: tr.index || i + 1,
-              id: tr.id || `${sh.id}-${i + 1}`,
-              title: tr.title,
-              artist: artistName,
-              album: sh.title || proj.title,
-              duration: Number(tr.duration) || 0,
-              durationStr: window.UntitledResolver.formatDuration(tr.duration),
-              cover,
-              fallbackCover,
-              source: 'untitled',
-              projectId: sh.untitledId,
-              apiBase,
-              raw_audio_url: tr.raw_audio_url,
-              object_path: tr.object_path,
-              url: '',
-              showId: sh.id,
-              showName: sh.title
-            }));
-          }
-        } catch (_) {}
-      }
-
-      if (!loadedTracks.length && sh.path) {
-        try {
-          const r = await fetch(`${sh.path}/data/tracks.json`);
-          if (r.ok) {
-            const list = await r.json();
-            loadedTracks = list.map((tr, i) => ({
-              ...tr,
-              index: tr.index || i + 1,
-              num: tr.num || i + 1,
-              durationStr: tr.durationStr || (window.UntitledResolver ? window.UntitledResolver.formatDuration(tr.duration) : ''),
-              cover: normalizeCover(tr.cover, sh.id, fallbackCover),
-              fallbackCover,
-              apiBase,
-              source: 'untitled',
-              showId: sh.id,
-              showName: sh.title
-            }));
-          }
-        } catch (_) {}
-      }
-
-      showData[sh.id] = loadedTracks;
-      loadedTracks.forEach((tr, idx) => {
-        entries.push({
-          kind: 'book',
-          showId: sh.id,
-          showName: sh.title,
+    // Känguru Chroniken (4 Hörbücher • Archive.org)
+    try {
+      const r = await fetch('kanguru/data/tracks.json');
+      if (r.ok) {
+        const list = await r.json();
+        showData.kanguru = list.map((tr, i) => ({
+          index: tr.index || i + 1,
+          num: tr.num || i + 1,
           title: tr.title,
-          sub: `Hörbuch • ${artistName}${tr.durationStr ? ' • ' + tr.durationStr : ''}`,
-          cover: tr.cover || fallbackCover,
-          fallbackCover,
-          href: `#show/${sh.id}`,
-          firstTrack: tr,
-          playlist: loadedTracks,
-          startIndex: idx
+          artist: tr.artist || 'Marc-Uwe Kling',
+          album: tr.album || 'Känguru Chroniken',
+          url: tr.url,
+          duration: Number(tr.duration) || 0,
+          durationStr: tr.duration ? formatTime(tr.duration) : (tr.durationStr || ''),
+          size: tr.size,
+          cover: normalizeCover(tr.cover, 'kanguru', 'kanguru/cover.jpg'),
+          showId: 'kanguru',
+          showName: 'Känguru Chroniken'
+        }));
+        showData.kanguru.forEach((tr, idx) => {
+          entries.push({
+            kind: 'book',
+            showId: 'kanguru',
+            showName: 'Känguru Chroniken',
+            title: tr.title,
+            sub: `Hörbuch • ${tr.artist}${tr.durationStr ? ' • ' + tr.durationStr : ''}`,
+            cover: tr.cover,
+            href: '#show/kanguru',
+            firstTrack: tr,
+            playlist: showData.kanguru,
+            startIndex: idx
+          });
         });
-      });
-    }
+      }
+    } catch (_) {}
 
     // ALF (49 Folgen)
     try {
@@ -527,19 +484,19 @@
     $('#sp-np-sub').textContent = `${currentTrack.showName || ''}${currentTrack.artist ? ' • ' + currentTrack.artist : ''}`;
     $('#sp-np-play-btn').innerHTML = isPlaying ? ICONS.pauseLg : ICONS.playLg;
 
-    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack));
-    const dlSaved = !isUntitled && window.ArchivOffline && window.ArchivOffline.isDownloaded(currentTrack.url);
+    const dlSaved = Boolean(window.ArchivOffline && window.ArchivOffline.isDownloaded(currentTrack.url));
     [$('#sp-mini-dl-btn'), $('#sp-np-dl-btn')].forEach((b) => {
       if (!b) return;
-      b.style.visibility = isUntitled ? 'hidden' : 'visible';
-      b.classList.toggle('saved', Boolean(dlSaved));
+      b.style.visibility = 'visible';
+      b.classList.toggle('saved', dlSaved);
       b.innerHTML = dlSaved ? ICONS.dlSaved : ICONS.dlDefault;
     });
-    $('#sp-np-device-label').textContent = dlSaved
-      ? 'Offline bereit'
-      : isUntitled
-        ? 'Streaming'
-        : 'Archive.org Stream';
+    $('#sp-np-device-label').textContent = dlSaved ? 'Offline bereit' : 'Archive.org Stream';
+
+    const knownDur = activeAudio.duration || currentTrack.duration || 0;
+    if (knownDur > 0 && isFinite(knownDur)) {
+      $('#sp-np-total').textContent = formatTime(knownDur);
+    }
 
     highlightActiveRows();
   }
@@ -601,16 +558,9 @@
       return;
     }
     const next = currentPlaylist[nextIdx];
-    if (!next) return;
-    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(next));
-    if (isUntitled && !next.url) {
-      // Lazily resolved ~15s before track end inside timeupdate
-      preloadedUrl = null;
-      preloadedIndex = -1;
-      return;
-    }
+    if (!next || !next.url) return;
     const targetUrl = next.url;
-    if (!targetUrl || (preloadedIndex === nextIdx && preloadedUrl === targetUrl)) return;
+    if (preloadedIndex === nextIdx && preloadedUrl === targetUrl) return;
     preloadedUrl = targetUrl;
     preloadedIndex = nextIdx;
 
@@ -630,54 +580,15 @@
       } catch (_) {}
     };
 
-    if (!isUntitled && window.ArchivOffline && window.ArchivOffline.isDownloaded(targetUrl)) {
+    if (window.ArchivOffline && window.ArchivOffline.isDownloaded(targetUrl)) {
       window.ArchivOffline.getPlaybackUrl(targetUrl).then((res) => applyPreload(res.src, res.isBlob));
     } else {
       applyPreload(targetUrl, false);
     }
   }
 
-  async function refreshExpiredTrackIfNeeded(targetTime = null, force = false) {
-    if (!currentTrack || !window.UntitledResolver || !window.UntitledResolver.isUntitledTrack(currentTrack)) {
-      return true;
-    }
-    const needsRefresh = force || window.UntitledResolver.isExpired(currentTrack) || !currentTrack.url;
-    if (!needsRefresh) return true;
-
-    const resumeAt = targetTime !== null ? targetTime : (activeAudio.currentTime || 0);
-    showLoading(currentTrack, 'Stream wird aktualisiert…');
-    try {
-      const freshUrl = await window.UntitledResolver.resolveTrack(currentTrack, {
-        forceRefresh: true,
-        apiBase: currentTrack.apiBase || ''
-      });
-      currentTrack.url = freshUrl;
-      activeAudio.src = freshUrl;
-      const onReady = () => {
-        activeAudio.removeEventListener('loadedmetadata', onReady);
-        if (resumeAt > 0 && activeAudio.duration && resumeAt < activeAudio.duration) {
-          try { activeAudio.currentTime = resumeAt; } catch (_) {}
-        }
-      };
-      activeAudio.addEventListener('loadedmetadata', onReady);
-      shouldBePlaying = true;
-      await activeAudio.play();
-      hideLoading();
-      updateMediaSession();
-      return false;
-    } catch (err) {
-      console.warn('Token-Refresh fehlgeschlagen:', err);
-      hideLoading();
-      return false;
-    }
-  }
-
-  async function seekSafe(targetSec) {
+  function seekSafe(targetSec) {
     if (!currentTrack) return;
-    if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack) && (window.UntitledResolver.isExpired(currentTrack) || !currentTrack.url)) {
-      await refreshExpiredTrackIfNeeded(targetSec, true);
-      return;
-    }
     activeAudio.currentTime = Math.max(0, Math.min(activeAudio.duration || Infinity, targetSec));
   }
 
@@ -690,11 +601,14 @@
     currentPlaylist = list;
     currentIndex = index;
     currentTrack = list[index];
-    preResolvedNext = false;
+
+    $('#sp-mini-progress-fill').style.width = '0%';
+    $('#sp-np-scrub-fill').style.width = '0%';
+    $('#sp-np-cur').textContent = seekTo > 0 ? formatTime(seekTo) : '0:00';
+    $('#sp-np-total').textContent = currentTrack.duration ? formatTime(currentTrack.duration) : '0:00';
     syncPlayerUI();
 
-    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack));
-    const offline = !isUntitled && window.ArchivOffline && window.ArchivOffline.isDownloaded(currentTrack.url);
+    const offline = Boolean(window.ArchivOffline && window.ArchivOffline.isDownloaded(currentTrack.url));
     showLoading(currentTrack, offline ? 'Offline wird geladen…' : 'Kapitel wird geladen…');
 
     let src = currentTrack.url;
@@ -703,17 +617,7 @@
       activeBlobUrl = null;
     }
 
-    if (isUntitled) {
-      try {
-        src = await window.UntitledResolver.resolveTrack(currentTrack, { apiBase: currentTrack.apiBase || '' });
-        currentTrack.url = src;
-      } catch (err) {
-        console.warn('Stream-Auflösung fehlgeschlagen:', err);
-        shouldBePlaying = false;
-        hideLoading();
-        return;
-      }
-    } else if (offline) {
+    if (offline) {
       const res = await window.ArchivOffline.getPlaybackUrl(currentTrack.url);
       src = res.src;
       if (res.isBlob) activeBlobUrl = src;
@@ -783,9 +687,11 @@
 
       currentIndex = nextIdx;
       currentTrack = nextTrack;
-      preResolvedNext = false;
       try { activeAudio.currentTime = 0; } catch (_) {}
 
+      $('#sp-mini-progress-fill').style.width = '0%';
+      $('#sp-np-scrub-fill').style.width = '0%';
+      $('#sp-np-cur').textContent = '0:00';
       syncPlayerUI();
       updateMediaSession();
       activeAudio.play().catch(() => {
@@ -803,7 +709,6 @@
       hideLoading();
       return;
     }
-    const isUntitled = Boolean(window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack));
     if (retryCount >= 2) {
       hideLoading();
       return;
@@ -814,10 +719,6 @@
     clearRetryTimer();
     retryTimer = setTimeout(() => {
       if (!shouldBePlaying || !currentTrack) return;
-      if (isUntitled) {
-        refreshExpiredTrackIfNeeded(resumeAt, true);
-        return;
-      }
       if (!currentTrack.url) { hideLoading(); return; }
       const onReady = () => {
         activeAudio.removeEventListener('loadedmetadata', onReady);
@@ -847,6 +748,10 @@
       hideLoading();
       syncPlayerUI();
       updateMediaSession();
+    });
+    audioEl.addEventListener('loadedmetadata', () => {
+      if (audioEl !== activeAudio || !activeAudio.duration || !isFinite(activeAudio.duration)) return;
+      $('#sp-np-total').textContent = formatTime(activeAudio.duration);
     });
     audioEl.addEventListener('pause', () => {
       if (audioEl !== activeAudio) return;
@@ -878,17 +783,6 @@
         $('#sp-np-total').textContent = formatTime(activeAudio.duration);
       }
       saveHistory(false);
-
-      if (!preResolvedNext && activeAudio.duration - activeAudio.currentTime <= 15) {
-        const next = currentPlaylist[currentIndex + 1];
-        if (next && window.UntitledResolver && window.UntitledResolver.isUntitledTrack(next)) {
-          preResolvedNext = true;
-          window.UntitledResolver.resolveTrack(next, { apiBase: next.apiBase || '' }).then((signed) => {
-            next.url = signed;
-            preloadNextTrack();
-          }).catch(() => {});
-        }
-      }
     });
   }
 
@@ -898,7 +792,6 @@
 
   async function toggleSingleTrackDownload(track, btn) {
     if (!track || !track.url || !window.ArchivOffline) return;
-    if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(track)) return;
     if (window.ArchivOffline.isDownloaded(track.url)) {
       await window.ArchivOffline.removeTrack(track.url);
       syncPlayerUI();
@@ -1227,7 +1120,6 @@
   // Unified ARTIST VIEW & ALBUM VIEW for ALL 6 shows
   function renderRowDlBtn(track) {
     if (!track || !track.url) return '';
-    if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(track)) return '';
     const saved = Boolean(window.ArchivOffline && window.ArchivOffline.isDownloaded(track.url));
     return `<button type="button" class="sp-dl-btn sp-row-dl-btn ${saved ? 'saved' : ''}" data-dl-url="${esc(track.url)}" aria-label="${saved ? 'Offline gespeichert' : 'Herunterladen'}" title="${saved ? 'Offline gespeichert (entfernen)' : 'Herunterladen'}">${saved ? ICONS.dlSaved : ICONS.dlDefault}</button>`;
   }
@@ -1501,14 +1393,15 @@
         <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Teile</h2></section>
         <div id="sp-series-tracks" style="padding:0 8px;">
           ${tracks.map((t, i) => {
-            const playing = currentTrack && currentTrack.title === t.title && currentTrack.showId === 'kanguru';
-            return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${i}" data-title="${esc(t.title)}" style="grid-template-columns:28px 1fr auto;">
+            const playing = currentTrack && currentTrack.url === t.url;
+            return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${i}" data-url="${esc(t.url)}" data-title="${esc(t.title)}">
               <div class="sp-chapter-num num">${i + 1}</div>
               <div style="min-width:0;">
                 <div class="sp-chapter-title">${esc(t.title)}</div>
                 <div class="sp-chapter-sub">${esc(t.artist || 'Marc-Uwe Kling')} • Hörbuch</div>
               </div>
               <div class="sp-chapter-dur num">${esc(t.durationStr || '')}</div>
+              ${renderRowDlBtn(t)}
             </div>`;
           }).join('')}
         </div>
@@ -1810,13 +1703,9 @@
   // Mini player & Fullscreen Now Playing controls
   $('#sp-mini-open-np').onclick = () => $('#sp-np-overlay').classList.add('open');
   $('#sp-np-close').onclick = () => $('#sp-np-overlay').classList.remove('open');
-  const togglePlay = async () => {
+  const togglePlay = () => {
     if (!currentTrack) return;
     if (activeAudio.paused) {
-      if (window.UntitledResolver && window.UntitledResolver.isUntitledTrack(currentTrack) && (window.UntitledResolver.isExpired(currentTrack) || !currentTrack.url)) {
-        await refreshExpiredTrackIfNeeded(activeAudio.currentTime || 0, true);
-        return;
-      }
       shouldBePlaying = true;
       activeAudio.play().catch(() => {});
     } else {
