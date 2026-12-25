@@ -1,5 +1,5 @@
 /* sw.js — Service Worker für das Hörspielarchiv */
-const CACHE_VERSION = 'archiv-shell-v15';
+const CACHE_VERSION = 'archiv-shell-v16';
 const OFFLINE_AUDIO_CACHE = 'archiv-offline-audio-v1';
 
 const APP_SHELL_ASSETS = [
@@ -66,7 +66,8 @@ const APP_SHELL_ASSETS = [
   './kanguru/data/tracks.json',
   './tkkg/index.html',
   './tkkg/cover.jpg',
-  './tkkg/metadata.md'
+  './tkkg/metadata.md',
+  './tkkg/data/books.json'
 ];
 
 const AUDIO_EXT_RE = /\.(mp3|m4a|m4b|aac|ogg|opus|flac|wav|mp4|webm)(\?.*)?$/i;

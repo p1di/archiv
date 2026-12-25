@@ -33,7 +33,7 @@
     alf: '49 Original-Hörspiele • Archive.org',
     greg: 'Jeff Kinney • Nick Romeo Reimann',
     kanguru: 'Marc-Uwe Kling • Komplett',
-    tkkg: 'Bald verfügbar'
+    tkkg: 'Tim, Karl, Klößchen & Gaby • Archive.org'
   };
 
   const ICONS = {
@@ -54,6 +54,7 @@
   const showData = {
     greg: [],
     hp: [],
+    tkkg: [],
     ddf: [],
     dr3i: [],
     alf: [],
@@ -288,6 +289,46 @@
             cover: b.fullCover,
             bandId: b.id,
             href: `#show/hp/${b.id}`,
+            firstTrack: b.chapters[0] || null,
+            playlist: b.chapters
+          });
+        });
+      }
+    } catch (_) {}
+
+    // TKKG (Folgen & Adventskalender • Archive.org)
+    try {
+      const r = await fetch('tkkg/data/books.json');
+      if (r.ok) {
+        const books = await r.json();
+        showData.tkkg = books.map((b) => ({
+          ...b,
+          fullCover: normalizeCover(b.cover, 'tkkg', 'tkkg/cover.jpg'),
+          chapters: (b.chapters || []).map((c) => ({
+            ...c,
+            durationStr: c.duration ? formatTime(c.duration) : (c.durationStr || ''),
+            artist: b.narrator || 'TKKG',
+            album: b.title,
+            cover: normalizeCover(b.cover, 'tkkg', 'tkkg/cover.jpg'),
+            showId: 'tkkg',
+            showName: 'TKKG',
+            bandId: b.id
+          }))
+        }));
+        showData.tkkg.forEach((b) => {
+          const catLabel = b.category === 'adventskalender' ? 'Adventskalender' : 'Hörspiel';
+          const countLabel = b.chapters.length === 1
+            ? (b.duration ? formatTime(b.duration) : '1 Datei')
+            : `${b.chapters.length} Kapitel`;
+          entries.push({
+            kind: 'episode',
+            showId: 'tkkg',
+            showName: 'TKKG',
+            title: b.title,
+            sub: `${catLabel} • TKKG • ${countLabel}`,
+            cover: b.fullCover,
+            bandId: b.id,
+            href: `#show/tkkg/${b.id}`,
             firstTrack: b.chapters[0] || null,
             playlist: b.chapters
           });
@@ -883,7 +924,7 @@
     const targetTime = Number(item.currentTime) || 0;
     const showId = item.showId;
 
-    if ((showId === 'greg' || showId === 'hp') && Array.isArray(showData[showId])) {
+    if ((showId === 'greg' || showId === 'hp' || showId === 'tkkg') && Array.isArray(showData[showId])) {
       const book = item.bandId
         ? showData[showId].find((b) => b.id === Number(item.bandId))
         : showData[showId].find((b) => (b.chapters || []).some((c) => c.url === item.url || c.title === item.title));
@@ -1006,7 +1047,7 @@
       { title: 'ALF', color: '#B44B1E', img: 'alf/cover.jpg', href: '#show/alf' },
       { title: 'Hörspiele', color: '#006450', img: 'ddf/cover.png', filter: 'hoerspiele' },
       { title: 'Hörbücher', color: '#E1118C', img: 'greg/covers/21.jpg', filter: 'hoerbuecher' },
-      { title: 'TKKG (Bald)', color: '#606060', img: 'tkkg/cover.jpg', href: '#show/tkkg' }
+      { title: 'TKKG', color: '#1E5E45', img: 'tkkg/cover.jpg', href: '#show/tkkg' }
     ];
     $('#sp-browse-grid').innerHTML = tiles
       .map(
@@ -1125,6 +1166,9 @@
   }
 
   function buildBandTracksHTML(tracks, filtered) {
+    if (!tracks.length) {
+      return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Wird noch auf Archive.org hochgeladen bzw. indiziert — bald abspielbar.</div>`;
+    }
     if (!filtered.length) {
       return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Keine Kapitel für „${esc(seriesSearch)}“ gefunden.</div>`;
     }
@@ -1252,8 +1296,8 @@
     const show = shows.find((s) => s.id === showId) || { id: showId, title: showId.toUpperCase(), cover: `${showId}/cover.jpg`, badge: '' };
     const tint = SHOW_TINTS[showId] || '#1b2833';
 
-    // Multi-book ALBUM VIEW (Gregs Tagebuch / Harry Potter)
-    if ((showId === 'greg' || showId === 'hp') && bandId !== null) {
+    // Multi-book ALBUM VIEW (Gregs Tagebuch / Harry Potter / TKKG)
+    if ((showId === 'greg' || showId === 'hp' || showId === 'tkkg') && bandId !== null) {
       const books = showData[showId] || [];
       const book = books.find((b) => b.id === Number(bandId)) || books[0];
       if (!book) {
@@ -1267,23 +1311,30 @@
       const dlCount = window.ArchivOffline ? window.ArchivOffline.getDownloadedCount(urls) : 0;
       const allDl = tracks.length > 0 && dlCount === tracks.length;
       const isPlayingBook = currentTrack && currentTrack.showId === showId && currentTrack.bandId === book.id && isPlaying;
+      const isTkkg = showId === 'tkkg';
+      const topLabel = isTkkg
+        ? (book.category === 'adventskalender' ? 'Adventskalender' : 'Folge')
+        : `Band ${book.id}`;
+      const metaLabel = isTkkg
+        ? `Hörspiel • ${tracks.length === 1 ? '1 Datei' : `${tracks.length} Kapitel`}${book.duration ? ` • ${formatTime(book.duration)}` : ''}`
+        : `Hörbuch • ${tracks.length} Kapitel`;
 
       root.innerHTML = `
         <div style="--hero-tint:${tint}">
           <header class="sp-album-header">
             <div class="sp-hero-top">
               <button type="button" class="sp-circle-back" id="sp-album-back" aria-label="Zurück">${ICONS.back}</button>
-              <span style="font-size:0.78rem;color:rgba(255,255,255,0.8);font-weight:600;">Band ${book.id}</span>
+              <span style="font-size:0.78rem;color:rgba(255,255,255,0.8);font-weight:600;">${esc(topLabel)}</span>
             </div>
             <div class="sp-album-cover-wrap">
-              <img class="sp-album-cover-big" src="${esc(book.fullCover)}" alt="${esc(book.shortTitle || book.title)}" />
+              <img class="sp-album-cover-big" src="${esc(book.fullCover)}" alt="${esc(book.shortTitle || book.title)}" ${imgFallbackAttr(show.cover)} />
             </div>
             <h1 class="sp-album-title">${esc(book.shortTitle || book.title)}</h1>
             <a href="#show/${showId}" class="sp-album-artist-link">
               <img src="${esc(show.cover)}" alt="" />
               <span>${esc(show.title)}</span>
             </a>
-            <div class="sp-album-meta num">Hörbuch • ${tracks.length} Kapitel</div>
+            <div class="sp-album-meta num">${esc(metaLabel)}</div>
             <div class="sp-action-row">
               <div class="sp-action-left">
                 <button type="button" id="sp-band-dl-btn" class="sp-dl-btn ${allDl ? 'saved' : ''}" aria-label="${allDl ? 'Offline gespeichert' : 'Band herunterladen'}" title="${allDl ? 'Offline gespeichert (entfernen)' : 'Band herunterladen'}">
@@ -1441,11 +1492,38 @@
         <div id="sp-series-tracks" style="padding:0 8px;">${buildDdfTracksHTML(list, filtered)}</div>
       `;
     } else if (showId === 'tkkg') {
-      statsLine = 'In Vorbereitung • Bald verfügbar';
+      const books = showData.tkkg || [];
+      const totalCh = books.reduce((s, b) => s + (b.chapters?.length || b.chapterCount || 0), 0);
+      statsLine = `${books.length} Folgen & Specials • ${totalCh} Kapitel`;
+      defaultPlayAction = () => {
+        const firstPlayable = books.find((b) => b.chapters && b.chapters.length);
+        if (firstPlayable) playFromList(firstPlayable.chapters, 0);
+      };
       bodyHTML = `
-        <div class="sp-coming-soon-card">
-          <h2 style="font-size:1.1rem;font-weight:700;margin-bottom:6px;">Bald verfügbar</h2>
-          <p style="font-size:0.9rem;color:var(--sp-sub);line-height:1.5;">TKKG wird demnächst hier mit derselben Artist-Ansicht, Suche und Offline-Downloads hinzugefügt.</p>
+        <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Folgen &amp; Adventskalender</h2></section>
+        <div class="sp-album-list">
+          ${books.map((b) => {
+            const urls = (b.chapters || []).map((c) => c.url);
+            const dlCount = window.ArchivOffline ? window.ArchivOffline.getDownloadedCount(urls) : 0;
+            const allDl = b.chapters.length > 0 && dlCount === b.chapters.length;
+            const catLabel = b.category === 'adventskalender' ? 'Adventskalender' : 'Hörspiel';
+            const detailLabel = b.chapters.length === 0
+              ? 'Wird noch indiziert'
+              : b.chapters.length === 1
+                ? (b.duration ? formatTime(b.duration) : '1 Datei')
+                : `${b.chapters.length} Kapitel`;
+            return `<a href="#show/tkkg/${b.id}" class="sp-album-row">
+              <img src="${esc(b.fullCover)}" alt="${esc(b.shortTitle)}" loading="lazy" ${imgFallbackAttr(show.cover)} />
+              <div class="sp-album-row-meta">
+                <div class="sp-album-row-title">${esc(b.shortTitle || b.title)}</div>
+                <div class="sp-album-row-sub num">
+                  ${allDl ? `<span class="sp-dl-badge">${ICONS.dlSaved}</span>` : ''}
+                  <span>${esc(catLabel)} • ${esc(detailLabel)}</span>
+                </div>
+              </div>
+              <span style="color:var(--sp-sub);">${ICONS.chev}</span>
+            </a>`;
+          }).join('')}
         </div>
       `;
     }
@@ -1670,7 +1748,7 @@
   };
 
   // New update modal key
-  const INFO_KEY = 'archiv_info_update_v2_dismissed';
+  const INFO_KEY = 'archiv_info_update_v3_dismissed';
   try {
     if (localStorage.getItem(INFO_KEY) !== '1') openModal('sp-info-modal');
   } catch (_) {}

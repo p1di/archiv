@@ -1,0 +1,3077 @@
+[
+  {
+    "id": 1,
+    "slug": "tkkg-017",
+    "title": "017: Die Doppelgängerin",
+    "shortTitle": "017: Die Doppelgängerin",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 1,
+    "duration": 2599.46,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "017: Die Doppelgängerin",
+        "url": "https://archive.org/download/tkkg-017/017%20-%20Die%20Doppelg%C3%A4ngerin.m4a",
+        "duration": 2599.46,
+        "durationStr": "43:19",
+        "size": 42073250
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "tkkg-159",
+    "title": "159: Böses Spiel im Sommercamp",
+    "shortTitle": "159: Böses Spiel im Sommercamp",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 1,
+    "duration": 2908.76,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "159: Böses Spiel im Sommercamp",
+        "url": "https://archive.org/download/tkkg-159/159%20-%20B%C3%B6ses%20Spiel%20im%20Sommercamp.m4a",
+        "duration": 2908.76,
+        "durationStr": "48:28",
+        "size": 47090961
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "tkkg-226",
+    "title": "226: Der Täter ist unter uns",
+    "shortTitle": "226: Der Täter ist unter uns",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 1,
+    "duration": 4210.73,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "226: Der Täter ist unter uns",
+        "url": "https://archive.org/download/tkkg-226/TKKG%20Folge%20226%EF%BC%9A%20Der%20T%C3%A4ter%20ist%20unter%20uns%20%EF%BD%9C%20Ganzes%20H%C3%B6rspiel%20des%20Monats%20Dezember%202026.m4a",
+        "duration": 4210.73,
+        "durationStr": "1:10:10",
+        "size": 68103311
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "tkkg-237",
+    "title": "237: K.I. Kriminelle Illusion",
+    "shortTitle": "237: K.I. Kriminelle Illusion",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 40,
+    "duration": 3652.94,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "K.I. Kriminelle Illusion (Inhaltsangabe)",
+        "url": "https://archive.org/download/tkkg-237/01%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Inhaltsangabe%29.mp3",
+        "duration": 65.23,
+        "durationStr": "1:05",
+        "size": 2848968
+      },
+      {
+        "num": 2,
+        "title": "TKKG Titelsong",
+        "url": "https://archive.org/download/tkkg-237/02%20-%20TKKG%20Titelsong.mp3",
+        "duration": 36.31,
+        "durationStr": "0:36",
+        "size": 1693381
+      },
+      {
+        "num": 3,
+        "title": "K.I. Kriminelle Illusion (Teil 01)",
+        "url": "https://archive.org/download/tkkg-237/03%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2001%29.mp3",
+        "duration": 94.56,
+        "durationStr": "1:34",
+        "size": 4022382
+      },
+      {
+        "num": 4,
+        "title": "K.I. Kriminelle Illusion (Teil 02)",
+        "url": "https://archive.org/download/tkkg-237/04%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2002%29.mp3",
+        "duration": 94.2,
+        "durationStr": "1:34",
+        "size": 4007754
+      },
+      {
+        "num": 5,
+        "title": "K.I. Kriminelle Illusion (Teil 03)",
+        "url": "https://archive.org/download/tkkg-237/05%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2003%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3841615
+      },
+      {
+        "num": 6,
+        "title": "K.I. Kriminelle Illusion (Teil 04)",
+        "url": "https://archive.org/download/tkkg-237/06%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2004%29.mp3",
+        "duration": 92.97,
+        "durationStr": "1:32",
+        "size": 3958643
+      },
+      {
+        "num": 7,
+        "title": "K.I. Kriminelle Illusion (Teil 05)",
+        "url": "https://archive.org/download/tkkg-237/07%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2005%29.mp3",
+        "duration": 94.04,
+        "durationStr": "1:34",
+        "size": 4001484
+      },
+      {
+        "num": 8,
+        "title": "K.I. Kriminelle Illusion (Teil 06)",
+        "url": "https://archive.org/download/tkkg-237/08%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2006%29.mp3",
+        "duration": 96.13,
+        "durationStr": "1:36",
+        "size": 4085076
+      },
+      {
+        "num": 9,
+        "title": "K.I. Kriminelle Illusion (Teil 07)",
+        "url": "https://archive.org/download/tkkg-237/09%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2007%29.mp3",
+        "duration": 92.16,
+        "durationStr": "1:32",
+        "size": 3926252
+      },
+      {
+        "num": 10,
+        "title": "K.I. Kriminelle Illusion (Teil 08)",
+        "url": "https://archive.org/download/tkkg-237/10%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2008%29.mp3",
+        "duration": 93.23,
+        "durationStr": "1:33",
+        "size": 3969093
+      },
+      {
+        "num": 11,
+        "title": "K.I. Kriminelle Illusion (Teil 09)",
+        "url": "https://archive.org/download/tkkg-237/11%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2009%29.mp3",
+        "duration": 91.32,
+        "durationStr": "1:31",
+        "size": 3892816
+      },
+      {
+        "num": 12,
+        "title": "K.I. Kriminelle Illusion (Teil 10)",
+        "url": "https://archive.org/download/tkkg-237/12%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2010%29.mp3",
+        "duration": 93.39,
+        "durationStr": "1:33",
+        "size": 3975363
+      },
+      {
+        "num": 13,
+        "title": "K.I. Kriminelle Illusion (Teil 11)",
+        "url": "https://archive.org/download/tkkg-237/13%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2011%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3872963
+      },
+      {
+        "num": 14,
+        "title": "K.I. Kriminelle Illusion (Teil 12)",
+        "url": "https://archive.org/download/tkkg-237/14%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2012%29.mp3",
+        "duration": 95.95,
+        "durationStr": "1:35",
+        "size": 4077763
+      },
+      {
+        "num": 15,
+        "title": "K.I. Kriminelle Illusion (Teil 13)",
+        "url": "https://archive.org/download/tkkg-237/15%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2013%29.mp3",
+        "duration": 96.86,
+        "durationStr": "1:36",
+        "size": 4114334
+      },
+      {
+        "num": 16,
+        "title": "K.I. Kriminelle Illusion (Teil 14)",
+        "url": "https://archive.org/download/tkkg-237/16%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2014%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3872963
+      },
+      {
+        "num": 17,
+        "title": "K.I. Kriminelle Illusion (Teil 15)",
+        "url": "https://archive.org/download/tkkg-237/17%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2015%29.mp3",
+        "duration": 92.37,
+        "durationStr": "1:32",
+        "size": 3934612
+      },
+      {
+        "num": 18,
+        "title": "K.I. Kriminelle Illusion (Teil 16)",
+        "url": "https://archive.org/download/tkkg-237/18%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2016%29.mp3",
+        "duration": 95.11,
+        "durationStr": "1:35",
+        "size": 4044326
+      },
+      {
+        "num": 19,
+        "title": "K.I. Kriminelle Illusion (Teil 17)",
+        "url": "https://archive.org/download/tkkg-237/19%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2017%29.mp3",
+        "duration": 91.25,
+        "durationStr": "1:31",
+        "size": 3889681
+      },
+      {
+        "num": 20,
+        "title": "K.I. Kriminelle Illusion (Teil 18)",
+        "url": "https://archive.org/download/tkkg-237/20%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2018%29.mp3",
+        "duration": 94.93,
+        "durationStr": "1:34",
+        "size": 4037012
+      },
+      {
+        "num": 21,
+        "title": "K.I. Kriminelle Illusion (Teil 19)",
+        "url": "https://archive.org/download/tkkg-237/21%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2019%29.mp3",
+        "duration": 100.65,
+        "durationStr": "1:40",
+        "size": 4265844
+      },
+      {
+        "num": 22,
+        "title": "K.I. Kriminelle Illusion (Teil 20)",
+        "url": "https://archive.org/download/tkkg-237/22%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2020%29.mp3",
+        "duration": 90.33,
+        "durationStr": "1:30",
+        "size": 3853110
+      },
+      {
+        "num": 23,
+        "title": "K.I. Kriminelle Illusion (Teil 21)",
+        "url": "https://archive.org/download/tkkg-237/23%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2021%29.mp3",
+        "duration": 92.6,
+        "durationStr": "1:32",
+        "size": 3944016
+      },
+      {
+        "num": 24,
+        "title": "K.I. Kriminelle Illusion (Teil 22)",
+        "url": "https://archive.org/download/tkkg-237/24%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2022%29.mp3",
+        "duration": 91.64,
+        "durationStr": "1:31",
+        "size": 3905355
+      },
+      {
+        "num": 25,
+        "title": "K.I. Kriminelle Illusion (Teil 23)",
+        "url": "https://archive.org/download/tkkg-237/25%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2023%29.mp3",
+        "duration": 93.31,
+        "durationStr": "1:33",
+        "size": 3972228
+      },
+      {
+        "num": 26,
+        "title": "K.I. Kriminelle Illusion (Teil 24)",
+        "url": "https://archive.org/download/tkkg-237/26%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2024%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3841616
+      },
+      {
+        "num": 27,
+        "title": "K.I. Kriminelle Illusion (Teil 25)",
+        "url": "https://archive.org/download/tkkg-237/27%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2025%29.mp3",
+        "duration": 96.21,
+        "durationStr": "1:36",
+        "size": 4088212
+      },
+      {
+        "num": 28,
+        "title": "K.I. Kriminelle Illusion (Teil 26)",
+        "url": "https://archive.org/download/tkkg-237/28%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2026%29.mp3",
+        "duration": 92.58,
+        "durationStr": "1:32",
+        "size": 3942971
+      },
+      {
+        "num": 29,
+        "title": "K.I. Kriminelle Illusion (Teil 27)",
+        "url": "https://archive.org/download/tkkg-237/29%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2027%29.mp3",
+        "duration": 94.25,
+        "durationStr": "1:34",
+        "size": 4009844
+      },
+      {
+        "num": 30,
+        "title": "K.I. Kriminelle Illusion (Teil 28)",
+        "url": "https://archive.org/download/tkkg-237/30%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2028%29.mp3",
+        "duration": 93.39,
+        "durationStr": "1:33",
+        "size": 3975363
+      },
+      {
+        "num": 31,
+        "title": "K.I. Kriminelle Illusion (Teil 29)",
+        "url": "https://archive.org/download/tkkg-237/31%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2029%29.mp3",
+        "duration": 92.03,
+        "durationStr": "1:32",
+        "size": 3921028
+      },
+      {
+        "num": 32,
+        "title": "K.I. Kriminelle Illusion (Teil 30)",
+        "url": "https://archive.org/download/tkkg-237/32%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2030%29.mp3",
+        "duration": 90.67,
+        "durationStr": "1:30",
+        "size": 3866693
+      },
+      {
+        "num": 33,
+        "title": "K.I. Kriminelle Illusion (Teil 31)",
+        "url": "https://archive.org/download/tkkg-237/33%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2031%29.mp3",
+        "duration": 92.03,
+        "durationStr": "1:32",
+        "size": 3921028
+      },
+      {
+        "num": 34,
+        "title": "K.I. Kriminelle Illusion (Teil 32)",
+        "url": "https://archive.org/download/tkkg-237/34%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2032%29.mp3",
+        "duration": 91.85,
+        "durationStr": "1:31",
+        "size": 3913714
+      },
+      {
+        "num": 35,
+        "title": "K.I. Kriminelle Illusion (Teil 33)",
+        "url": "https://archive.org/download/tkkg-237/35%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2033%29.mp3",
+        "duration": 93.41,
+        "durationStr": "1:33",
+        "size": 3976408
+      },
+      {
+        "num": 36,
+        "title": "K.I. Kriminelle Illusion (Teil 34)",
+        "url": "https://archive.org/download/tkkg-237/36%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2034%29.mp3",
+        "duration": 91.43,
+        "durationStr": "1:31",
+        "size": 3896995
+      },
+      {
+        "num": 37,
+        "title": "K.I. Kriminelle Illusion (Teil 35)",
+        "url": "https://archive.org/download/tkkg-237/37%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2035%29.mp3",
+        "duration": 91.19,
+        "durationStr": "1:31",
+        "size": 3887591
+      },
+      {
+        "num": 38,
+        "title": "K.I. Kriminelle Illusion (Teil 36)",
+        "url": "https://archive.org/download/tkkg-237/38%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Teil%2036%29.mp3",
+        "duration": 176.8,
+        "durationStr": "2:56",
+        "size": 7311722
+      },
+      {
+        "num": 39,
+        "title": "TKKG Schlußsong",
+        "url": "https://archive.org/download/tkkg-237/39%20-%20TKKG%20Schlu%C3%9Fsong.mp3",
+        "duration": 38.56,
+        "durationStr": "0:38",
+        "size": 1783260
+      },
+      {
+        "num": 40,
+        "title": "K.I. Kriminelle Illusion (Outro)",
+        "url": "https://archive.org/download/tkkg-237/40%20-%20237%20-%20K.I.%20Kriminelle%20Illusion%20%28Outro%29.mp3",
+        "duration": 78.26,
+        "durationStr": "1:18",
+        "size": 3370365
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "tkkg-238",
+    "title": "238: Nur Tote schlafen länger",
+    "shortTitle": "238: Nur Tote schlafen länger",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 45,
+    "duration": 4052.89,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Inhaltsangabe: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/01%20-%20Inhaltsangabe_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 55.17,
+        "durationStr": "0:55",
+        "size": 2424657
+      },
+      {
+        "num": 2,
+        "title": "TKKG Titelsong",
+        "url": "https://archive.org/download/tkkg-238/02%20-%20TKKG%20Titelsong.mp3",
+        "duration": 35.87,
+        "durationStr": "0:35",
+        "size": 1653533
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 01: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/03%20-%20Kapitel%2001_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.57,
+        "durationStr": "1:30",
+        "size": 3840488
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 02: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/04%20-%20Kapitel%2002_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 96.89,
+        "durationStr": "1:36",
+        "size": 4093353
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 03: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/05%20-%20Kapitel%2003_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 95.53,
+        "durationStr": "1:35",
+        "size": 4039018
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 04: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/06%20-%20Kapitel%2004_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.38,
+        "durationStr": "1:30",
+        "size": 3833174
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 05: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/07%20-%20Kapitel%2005_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.57,
+        "durationStr": "1:30",
+        "size": 3840488
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 06: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/08%20-%20Kapitel%2006_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.12,
+        "durationStr": "1:30",
+        "size": 3822725
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 07: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/09%20-%20Kapitel%2007_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 97.72,
+        "durationStr": "1:37",
+        "size": 4126790
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 08: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/10%20-%20Kapitel%2008_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.12,
+        "durationStr": "1:30",
+        "size": 3822726
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 09: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/11%20-%20Kapitel%2009_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.36,
+        "durationStr": "1:30",
+        "size": 3832130
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 10: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/12%20-%20Kapitel%2010_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.31,
+        "durationStr": "1:30",
+        "size": 3830040
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 11: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/13%20-%20Kapitel%2011_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.14,
+        "durationStr": "1:31",
+        "size": 3863477
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 12: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/14%20-%20Kapitel%2012_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.75,
+        "durationStr": "1:30",
+        "size": 3847803
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 13: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/15%20-%20Kapitel%2013_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.36,
+        "durationStr": "1:30",
+        "size": 3832130
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 14: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/16%20-%20Kapitel%2014_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 93.68,
+        "durationStr": "1:33",
+        "size": 3964832
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 15: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/17%20-%20Kapitel%2015_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.85,
+        "durationStr": "1:31",
+        "size": 3891689
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 16: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/18%20-%20Kapitel%2016_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.28,
+        "durationStr": "1:30",
+        "size": 3828995
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 17: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/19%20-%20Kapitel%2017_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.54,
+        "durationStr": "1:30",
+        "size": 3839444
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 18: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/20%20-%20Kapitel%2018_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 92.42,
+        "durationStr": "1:32",
+        "size": 3914677
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 19: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/21%20-%20Kapitel%2019_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 93.88,
+        "durationStr": "1:33",
+        "size": 3973191
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 20: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/22%20-%20Kapitel%2020_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.61,
+        "durationStr": "1:31",
+        "size": 3882285
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 21: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/23%20-%20Kapitel%2021_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.41,
+        "durationStr": "1:30",
+        "size": 3834219
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 22: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/24%20-%20Kapitel%2022_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 92.4,
+        "durationStr": "1:32",
+        "size": 3913632
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 23: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/25%20-%20Kapitel%2023_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.17,
+        "durationStr": "1:30",
+        "size": 3824815
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 24: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/26%20-%20Kapitel%2024_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 121.76,
+        "durationStr": "2:01",
+        "size": 5088097
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 25: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/27%20-%20Kapitel%2025_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.79,
+        "durationStr": "1:31",
+        "size": 3889599
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 26: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/28%20-%20Kapitel%2026_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.66,
+        "durationStr": "1:31",
+        "size": 3884375
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 27: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/29%20-%20Kapitel%2027_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.66,
+        "durationStr": "1:31",
+        "size": 3884375
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 28: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/30%20-%20Kapitel%2028_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3850938
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 29: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/31%20-%20Kapitel%2029_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.95,
+        "durationStr": "1:31",
+        "size": 3895868
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 30: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/32%20-%20Kapitel%2030_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 92.29,
+        "durationStr": "1:32",
+        "size": 3909452
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 31: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/33%20-%20Kapitel%2031_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 93.18,
+        "durationStr": "1:33",
+        "size": 3944979
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 32: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/34%20-%20Kapitel%2032_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 92.03,
+        "durationStr": "1:32",
+        "size": 3899003
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 33: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/35%20-%20Kapitel%2033_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.51,
+        "durationStr": "1:30",
+        "size": 3838399
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 34: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/36%20-%20Kapitel%2034_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.41,
+        "durationStr": "1:30",
+        "size": 3834219
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 35: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/37%20-%20Kapitel%2035_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.43,
+        "durationStr": "1:31",
+        "size": 3874970
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 36: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/38%20-%20Kapitel%2036_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 93.15,
+        "durationStr": "1:33",
+        "size": 3943934
+      },
+      {
+        "num": 39,
+        "title": "Kapitel 37: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/39%20-%20Kapitel%2037_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.75,
+        "durationStr": "1:30",
+        "size": 3847803
+      },
+      {
+        "num": 40,
+        "title": "Kapitel 38: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/40%20-%20Kapitel%2038_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 90.98,
+        "durationStr": "1:30",
+        "size": 3857207
+      },
+      {
+        "num": 41,
+        "title": "Kapitel 39: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/41%20-%20Kapitel%2039_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 92.42,
+        "durationStr": "1:32",
+        "size": 3914677
+      },
+      {
+        "num": 42,
+        "title": "Kapitel 40: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/42%20-%20Kapitel%2040_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 91.43,
+        "durationStr": "1:31",
+        "size": 3874970
+      },
+      {
+        "num": 43,
+        "title": "Kapitel 41: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/43%20-%20Kapitel%2041_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 123.69,
+        "durationStr": "2:03",
+        "size": 5165419
+      },
+      {
+        "num": 44,
+        "title": "TKKG Schlußsong",
+        "url": "https://archive.org/download/tkkg-238/44%20-%20TKKG%20Schlu%C3%9Fsong.mp3",
+        "duration": 38.32,
+        "durationStr": "0:38",
+        "size": 1751772
+      },
+      {
+        "num": 45,
+        "title": "Outro: Nur Tote schlafen länger (Folge 238)",
+        "url": "https://archive.org/download/tkkg-238/45%20-%20Outro_%20Nur%20Tote%20schlafen%20l%C3%A4nger%20%28Folge%20238%29.mp3",
+        "duration": 99.55,
+        "durationStr": "1:39",
+        "size": 4199924
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "tkkg-239",
+    "title": "239: Vollgas ins Verderben",
+    "shortTitle": "239: Vollgas ins Verderben",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 44,
+    "duration": 3915.49,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Inhaltsangabe: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/01%20-%20Inhaltsangabe_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 66.69,
+        "durationStr": "1:06",
+        "size": 2916621
+      },
+      {
+        "num": 2,
+        "title": "TKKG Titelsong",
+        "url": "https://archive.org/download/tkkg-239/02%20-%20TKKG%20Titelsong.mp3",
+        "duration": 35.94,
+        "durationStr": "0:35",
+        "size": 1687889
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 01: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/03%20-%20Kapitel%2001_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.36,
+        "durationStr": "1:30",
+        "size": 3863296
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 02: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/04%20-%20Kapitel%2002_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 95.97,
+        "durationStr": "1:35",
+        "size": 4087949
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 03: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/05%20-%20Kapitel%2003_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.91,
+        "durationStr": "1:30",
+        "size": 3885238
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 04: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/06%20-%20Kapitel%2004_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.19,
+        "durationStr": "1:31",
+        "size": 3896732
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 05: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/07%20-%20Kapitel%2005_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.87,
+        "durationStr": "1:31",
+        "size": 3923900
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 06: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/08%20-%20Kapitel%2006_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.61,
+        "durationStr": "1:31",
+        "size": 3913451
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 07: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/09%20-%20Kapitel%2007_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 94.56,
+        "durationStr": "1:34",
+        "size": 4031524
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 08: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/10%20-%20Kapitel%2008_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.15,
+        "durationStr": "1:30",
+        "size": 3854937
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 09: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/11%20-%20Kapitel%2009_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 94.67,
+        "durationStr": "1:34",
+        "size": 4035705
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 10: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/12%20-%20Kapitel%2010_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.92,
+        "durationStr": "1:31",
+        "size": 3925991
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 11: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/13%20-%20Kapitel%2011_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.12,
+        "durationStr": "1:30",
+        "size": 3853893
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 12: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/14%20-%20Kapitel%2012_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 96.94,
+        "durationStr": "1:36",
+        "size": 4126611
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 13: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/15%20-%20Kapitel%2013_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.78,
+        "durationStr": "1:30",
+        "size": 3880015
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 14: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/16%20-%20Kapitel%2014_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 92.73,
+        "durationStr": "1:32",
+        "size": 3958382
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 15: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/17%20-%20Kapitel%2015_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 93.78,
+        "durationStr": "1:33",
+        "size": 4000178
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 16: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/18%20-%20Kapitel%2016_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.88,
+        "durationStr": "1:30",
+        "size": 3884195
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 17: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/19%20-%20Kapitel%2017_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.51,
+        "durationStr": "1:30",
+        "size": 3869566
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 18: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/20%20-%20Kapitel%2018_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.41,
+        "durationStr": "1:30",
+        "size": 3865386
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 19: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/21%20-%20Kapitel%2019_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 92.63,
+        "durationStr": "1:32",
+        "size": 3954203
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 20: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/22%20-%20Kapitel%2020_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3882105
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 21: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/23%20-%20Kapitel%2021_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.8,
+        "durationStr": "1:30",
+        "size": 3881060
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 22: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/24%20-%20Kapitel%2022_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.96,
+        "durationStr": "1:30",
+        "size": 3887329
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 23: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/25%20-%20Kapitel%2023_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.12,
+        "durationStr": "1:30",
+        "size": 3853893
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 24: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/26%20-%20Kapitel%2024_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.2,
+        "durationStr": "1:30",
+        "size": 3857027
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 25: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/27%20-%20Kapitel%2025_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 92.34,
+        "durationStr": "1:32",
+        "size": 3942709
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 26: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/28%20-%20Kapitel%2026_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.15,
+        "durationStr": "1:30",
+        "size": 3854937
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 27: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/29%20-%20Kapitel%2027_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 93.57,
+        "durationStr": "1:33",
+        "size": 3991819
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 28: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/30%20-%20Kapitel%2028_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 93.36,
+        "durationStr": "1:33",
+        "size": 3983460
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 29: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/31%20-%20Kapitel%2029_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.09,
+        "durationStr": "1:31",
+        "size": 3892554
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 30: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/32%20-%20Kapitel%2030_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.06,
+        "durationStr": "1:31",
+        "size": 3891509
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 31: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/33%20-%20Kapitel%2031_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 93.18,
+        "durationStr": "1:33",
+        "size": 3976146
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 32: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/34%20-%20Kapitel%2032_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.69,
+        "durationStr": "1:31",
+        "size": 3916586
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 33: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/35%20-%20Kapitel%2033_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.91,
+        "durationStr": "1:30",
+        "size": 3885239
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 34: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/36%20-%20Kapitel%2034_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.62,
+        "durationStr": "1:30",
+        "size": 3873746
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 35: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/37%20-%20Kapitel%2035_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 92.13,
+        "durationStr": "1:32",
+        "size": 3934350
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 36: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/38%20-%20Kapitel%2036_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 91.09,
+        "durationStr": "1:31",
+        "size": 3892554
+      },
+      {
+        "num": 39,
+        "title": "Kapitel 37: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/39%20-%20Kapitel%2037_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3882105
+      },
+      {
+        "num": 40,
+        "title": "Kapitel 38: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/40%20-%20Kapitel%2038_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 92.45,
+        "durationStr": "1:32",
+        "size": 3946888
+      },
+      {
+        "num": 41,
+        "title": "Kapitel 39: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/41%20-%20Kapitel%2039_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 96.44,
+        "durationStr": "1:36",
+        "size": 4106758
+      },
+      {
+        "num": 42,
+        "title": "Kapitel 40: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/42%20-%20Kapitel%2040_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 105.14,
+        "durationStr": "1:45",
+        "size": 4454709
+      },
+      {
+        "num": 43,
+        "title": "TKKG Schlußsong",
+        "url": "https://archive.org/download/tkkg-239/43%20-%20TKKG%20Schlu%C3%9Fsong.mp3",
+        "duration": 38.58,
+        "durationStr": "0:38",
+        "size": 1793442
+      },
+      {
+        "num": 44,
+        "title": "Outro: Vollgas ins Verderben (Folge 239)",
+        "url": "https://archive.org/download/tkkg-239/44%20-%20Outro_%20Vollgas%20ins%20Verderben%20%28Folge%20239%29.mp3",
+        "duration": 83.33,
+        "durationStr": "1:23",
+        "size": 3582214
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "tkkg-240",
+    "title": "240: Das verschollene Zepter von Gizeh",
+    "shortTitle": "240: Das verschollene Zepter von Gizeh",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 73,
+    "duration": 6609.18,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Inhaltsangabe: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/01%20-%20Inhaltsangabe_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 77.77,
+        "durationStr": "1:17",
+        "size": 3359012
+      },
+      {
+        "num": 2,
+        "title": "TKKG Titelsong",
+        "url": "https://archive.org/download/tkkg-240/02%20-%20TKKG%20Titelsong.mp3",
+        "duration": 35.34,
+        "durationStr": "0:35",
+        "size": 1663199
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 01: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/03%20-%20Kapitel%2001_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.51,
+        "durationStr": "1:31",
+        "size": 3908625
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 02: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/04%20-%20Kapitel%2002_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850111
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 03: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/05%20-%20Kapitel%2003_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.31,
+        "durationStr": "1:33",
+        "size": 3980723
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 04: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/06%20-%20Kapitel%2004_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.4,
+        "durationStr": "1:31",
+        "size": 3904446
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 05: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/07%20-%20Kapitel%2005_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.69,
+        "durationStr": "1:31",
+        "size": 3915939
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 06: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/08%20-%20Kapitel%2006_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.11,
+        "durationStr": "1:32",
+        "size": 3932658
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 07: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/09%20-%20Kapitel%2007_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.51,
+        "durationStr": "1:31",
+        "size": 3908625
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 08: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/10%20-%20Kapitel%2008_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.59,
+        "durationStr": "1:31",
+        "size": 3911761
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 09: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/11%20-%20Kapitel%2009_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 101.51,
+        "durationStr": "1:41",
+        "size": 4308822
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 10: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/12%20-%20Kapitel%2010_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.41,
+        "durationStr": "1:30",
+        "size": 3864740
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 11: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/13%20-%20Kapitel%2011_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.33,
+        "durationStr": "1:30",
+        "size": 3861606
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 12: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/14%20-%20Kapitel%2012_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 13: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/15%20-%20Kapitel%2013_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.51,
+        "durationStr": "1:30",
+        "size": 3868920
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 14: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/16%20-%20Kapitel%2014_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.26,
+        "durationStr": "1:32",
+        "size": 3938928
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 15: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/17%20-%20Kapitel%2015_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.56,
+        "durationStr": "1:31",
+        "size": 3910716
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 16: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/18%20-%20Kapitel%2016_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.54,
+        "durationStr": "1:33",
+        "size": 3990128
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 17: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/19%20-%20Kapitel%2017_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.44,
+        "durationStr": "1:33",
+        "size": 3985949
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 18: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/20%20-%20Kapitel%2018_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 95.71,
+        "durationStr": "1:35",
+        "size": 4076855
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 19: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/21%20-%20Kapitel%2019_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 94.75,
+        "durationStr": "1:34",
+        "size": 4038193
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 20: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/22%20-%20Kapitel%2020_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.68,
+        "durationStr": "1:32",
+        "size": 3955647
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 21: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/23%20-%20Kapitel%2021_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.33,
+        "durationStr": "1:30",
+        "size": 3861606
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 22: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/24%20-%20Kapitel%2022_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.12,
+        "durationStr": "1:30",
+        "size": 3853247
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 23: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/25%20-%20Kapitel%2023_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.78,
+        "durationStr": "1:30",
+        "size": 3879369
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 24: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/26%20-%20Kapitel%2024_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.36,
+        "durationStr": "1:30",
+        "size": 3862651
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 25: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/27%20-%20Kapitel%2025_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 98.4,
+        "durationStr": "1:38",
+        "size": 4184479
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 26: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/28%20-%20Kapitel%2026_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 95.09,
+        "durationStr": "1:35",
+        "size": 4051777
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 27: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/29%20-%20Kapitel%2027_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 95.5,
+        "durationStr": "1:35",
+        "size": 4068496
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 28: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/30%20-%20Kapitel%2028_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.78,
+        "durationStr": "1:30",
+        "size": 3879369
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 29: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/31%20-%20Kapitel%2029_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 30: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/32%20-%20Kapitel%2030_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 31: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/33%20-%20Kapitel%2031_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.4,
+        "durationStr": "1:32",
+        "size": 3944153
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 32: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/34%20-%20Kapitel%2032_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.27,
+        "durationStr": "1:31",
+        "size": 3899222
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 33: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/35%20-%20Kapitel%2033_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.88,
+        "durationStr": "1:33",
+        "size": 4003712
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 34: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/36%20-%20Kapitel%2034_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.72,
+        "durationStr": "1:31",
+        "size": 3916985
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 35: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/37%20-%20Kapitel%2035_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.69,
+        "durationStr": "1:31",
+        "size": 3915940
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 36: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/38%20-%20Kapitel%2036_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.28,
+        "durationStr": "1:30",
+        "size": 3859516
+      },
+      {
+        "num": 39,
+        "title": "Kapitel 37: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/39%20-%20Kapitel%2037_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 40,
+        "title": "Kapitel 38: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/40%20-%20Kapitel%2038_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.43,
+        "durationStr": "1:31",
+        "size": 3905491
+      },
+      {
+        "num": 41,
+        "title": "Kapitel 39: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/41%20-%20Kapitel%2039_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 95.14,
+        "durationStr": "1:35",
+        "size": 4053867
+      },
+      {
+        "num": 42,
+        "title": "Kapitel 40: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/42%20-%20Kapitel%2040_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3881459
+      },
+      {
+        "num": 43,
+        "title": "Kapitel 41: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/43%20-%20Kapitel%2041_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 95.14,
+        "durationStr": "1:35",
+        "size": 4053867
+      },
+      {
+        "num": 44,
+        "title": "Kapitel 42: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/44%20-%20Kapitel%2042_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.56,
+        "durationStr": "1:31",
+        "size": 3910716
+      },
+      {
+        "num": 45,
+        "title": "Kapitel 43: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/45%20-%20Kapitel%2043_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.47,
+        "durationStr": "1:32",
+        "size": 3947287
+      },
+      {
+        "num": 46,
+        "title": "Kapitel 44: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/46%20-%20Kapitel%2044_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.19,
+        "durationStr": "1:32",
+        "size": 3935793
+      },
+      {
+        "num": 47,
+        "title": "Kapitel 45: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/47%20-%20Kapitel%2045_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.3,
+        "durationStr": "1:31",
+        "size": 3900267
+      },
+      {
+        "num": 48,
+        "title": "Kapitel 46: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/48%20-%20Kapitel%2046_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.26,
+        "durationStr": "1:32",
+        "size": 3938928
+      },
+      {
+        "num": 49,
+        "title": "Kapitel 47: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/49%20-%20Kapitel%2047_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.02,
+        "durationStr": "1:33",
+        "size": 3969230
+      },
+      {
+        "num": 50,
+        "title": "Kapitel 48: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/50%20-%20Kapitel%2048_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.63,
+        "durationStr": "1:32",
+        "size": 3953557
+      },
+      {
+        "num": 51,
+        "title": "Kapitel 49: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/51%20-%20Kapitel%2049_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 52,
+        "title": "Kapitel 50: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/52%20-%20Kapitel%2050_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.9,
+        "durationStr": "1:31",
+        "size": 3924300
+      },
+      {
+        "num": 53,
+        "title": "Kapitel 51: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/53%20-%20Kapitel%2051_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.92,
+        "durationStr": "1:32",
+        "size": 3965051
+      },
+      {
+        "num": 54,
+        "title": "Kapitel 52: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/54%20-%20Kapitel%2052_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.12,
+        "durationStr": "1:30",
+        "size": 3853247
+      },
+      {
+        "num": 55,
+        "title": "Kapitel 53: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/55%20-%20Kapitel%2053_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 94.62,
+        "durationStr": "1:34",
+        "size": 4032969
+      },
+      {
+        "num": 56,
+        "title": "Kapitel 54: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/56%20-%20Kapitel%2054_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 57,
+        "title": "Kapitel 55: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/57%20-%20Kapitel%2055_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.56,
+        "durationStr": "1:31",
+        "size": 3910716
+      },
+      {
+        "num": 58,
+        "title": "Kapitel 56: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/58%20-%20Kapitel%2056_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.38,
+        "durationStr": "1:31",
+        "size": 3903402
+      },
+      {
+        "num": 59,
+        "title": "Kapitel 57: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/59%20-%20Kapitel%2057_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.1,
+        "durationStr": "1:30",
+        "size": 3852202
+      },
+      {
+        "num": 60,
+        "title": "Kapitel 58: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/60%20-%20Kapitel%2058_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.98,
+        "durationStr": "1:30",
+        "size": 3887728
+      },
+      {
+        "num": 61,
+        "title": "Kapitel 59: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/61%20-%20Kapitel%2059_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 62,
+        "title": "Kapitel 60: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/62%20-%20Kapitel%2060_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.73,
+        "durationStr": "1:33",
+        "size": 3997442
+      },
+      {
+        "num": 63,
+        "title": "Kapitel 61: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/63%20-%20Kapitel%2061_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.31,
+        "durationStr": "1:33",
+        "size": 3980724
+      },
+      {
+        "num": 64,
+        "title": "Kapitel 62: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/64%20-%20Kapitel%2062_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 93.44,
+        "durationStr": "1:33",
+        "size": 3985949
+      },
+      {
+        "num": 65,
+        "title": "Kapitel 63: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/65%20-%20Kapitel%2063_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.19,
+        "durationStr": "1:31",
+        "size": 3896087
+      },
+      {
+        "num": 66,
+        "title": "Kapitel 64: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/66%20-%20Kapitel%2064_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 92.42,
+        "durationStr": "1:32",
+        "size": 3945198
+      },
+      {
+        "num": 67,
+        "title": "Kapitel 65: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/67%20-%20Kapitel%2065_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 68,
+        "title": "Kapitel 66: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/68%20-%20Kapitel%2066_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 99.21,
+        "durationStr": "1:39",
+        "size": 4216871
+      },
+      {
+        "num": 69,
+        "title": "Kapitel 67: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/69%20-%20Kapitel%2067_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3850112
+      },
+      {
+        "num": 70,
+        "title": "Kapitel 68: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/70%20-%20Kapitel%2068_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 91.19,
+        "durationStr": "1:31",
+        "size": 3896087
+      },
+      {
+        "num": 71,
+        "title": "Kapitel 69: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/71%20-%20Kapitel%2069_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 94.43,
+        "durationStr": "1:34",
+        "size": 4025655
+      },
+      {
+        "num": 72,
+        "title": "TKKG Schlußsong",
+        "url": "https://archive.org/download/tkkg-240/72%20-%20TKKG%20Schlu%C3%9Fsong.mp3",
+        "duration": 47.36,
+        "durationStr": "0:47",
+        "size": 2143870
+      },
+      {
+        "num": 73,
+        "title": "Outro: Das verschollene Zepter von Gizeh (Folge 240)",
+        "url": "https://archive.org/download/tkkg-240/73%20-%20Outro_%20Das%20verschollene%20Zepter%20von%20Gizeh%20%28Folge%20240%29.mp3",
+        "duration": 85.42,
+        "durationStr": "1:25",
+        "size": 3665160
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "tkkg-241",
+    "title": "241: Das Rätsel der Gruselvilla",
+    "shortTitle": "241: Das Rätsel der Gruselvilla",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 44,
+    "duration": 3923.54,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Inhaltsangabe: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/01%20-%20Inhaltsangabe_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 57.13,
+        "durationStr": "0:57",
+        "size": 2559346
+      },
+      {
+        "num": 2,
+        "title": "TKKG Titelsong",
+        "url": "https://archive.org/download/tkkg-241/02%20-%20TKKG%20Titelsong.mp3",
+        "duration": 36.05,
+        "durationStr": "0:36",
+        "size": 1717164
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 01: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/03%20-%20Kapitel%2001_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.27,
+        "durationStr": "1:31",
+        "size": 3925022
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 02: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/04%20-%20Kapitel%2002_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 95.19,
+        "durationStr": "1:35",
+        "size": 4081757
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 03: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/05%20-%20Kapitel%2003_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 92.97,
+        "durationStr": "1:32",
+        "size": 3992940
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 04: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/06%20-%20Kapitel%2004_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.88,
+        "durationStr": "1:30",
+        "size": 3909349
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 05: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/07%20-%20Kapitel%2005_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 93.86,
+        "durationStr": "1:33",
+        "size": 4028467
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 06: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/08%20-%20Kapitel%2006_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.38,
+        "durationStr": "1:31",
+        "size": 3929202
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 07: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/09%20-%20Kapitel%2007_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.85,
+        "durationStr": "1:31",
+        "size": 3948010
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 08: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/10%20-%20Kapitel%2008_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.79,
+        "durationStr": "1:31",
+        "size": 3945921
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 09: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/11%20-%20Kapitel%2009_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3875913
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 10: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/12%20-%20Kapitel%2010_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.59,
+        "durationStr": "1:31",
+        "size": 3937562
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 11: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/13%20-%20Kapitel%2011_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 93.2,
+        "durationStr": "1:33",
+        "size": 4002346
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 12: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/14%20-%20Kapitel%2012_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 92.32,
+        "durationStr": "1:32",
+        "size": 3966819
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 13: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/15%20-%20Kapitel%2013_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.22,
+        "durationStr": "1:31",
+        "size": 3922933
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 14: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/16%20-%20Kapitel%2014_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.66,
+        "durationStr": "1:31",
+        "size": 3940697
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 15: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/17%20-%20Kapitel%2015_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 93.65,
+        "durationStr": "1:33",
+        "size": 4020109
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 16: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/18%20-%20Kapitel%2016_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3875913
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 17: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/19%20-%20Kapitel%2017_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 93.18,
+        "durationStr": "1:33",
+        "size": 4001301
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 18: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/20%20-%20Kapitel%2018_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 93.2,
+        "durationStr": "1:33",
+        "size": 4002346
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 19: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/21%20-%20Kapitel%2019_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3875913
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 20: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/22%20-%20Kapitel%2020_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 95.22,
+        "durationStr": "1:35",
+        "size": 4082803
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 21: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/23%20-%20Kapitel%2021_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 95.45,
+        "durationStr": "1:35",
+        "size": 4092207
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 22: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/24%20-%20Kapitel%2022_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 96.65,
+        "durationStr": "1:36",
+        "size": 4140272
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 23: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/25%20-%20Kapitel%2023_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.15,
+        "durationStr": "1:30",
+        "size": 3880092
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 24: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/26%20-%20Kapitel%2024_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 94.59,
+        "durationStr": "1:34",
+        "size": 4057725
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 25: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/27%20-%20Kapitel%2025_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.64,
+        "durationStr": "1:31",
+        "size": 3939652
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 26: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/28%20-%20Kapitel%2026_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.64,
+        "durationStr": "1:31",
+        "size": 3939652
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 27: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/29%20-%20Kapitel%2027_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 92.16,
+        "durationStr": "1:32",
+        "size": 3960550
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 28: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/30%20-%20Kapitel%2028_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.12,
+        "durationStr": "1:31",
+        "size": 3918754
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 29: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/31%20-%20Kapitel%2029_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.12,
+        "durationStr": "1:30",
+        "size": 3879048
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 30: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/32%20-%20Kapitel%2030_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 93.07,
+        "durationStr": "1:33",
+        "size": 3997121
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 31: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/33%20-%20Kapitel%2031_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.92,
+        "durationStr": "1:31",
+        "size": 3951146
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 32: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/34%20-%20Kapitel%2032_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.43,
+        "durationStr": "1:31",
+        "size": 3931292
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 33: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/35%20-%20Kapitel%2033_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.33,
+        "durationStr": "1:30",
+        "size": 3887407
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 34: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/36%20-%20Kapitel%2034_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3875913
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 35: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/37%20-%20Kapitel%2035_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 91.77,
+        "durationStr": "1:31",
+        "size": 3944876
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 36: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/38%20-%20Kapitel%2036_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3875913
+      },
+      {
+        "num": 39,
+        "title": "Kapitel 37: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/39%20-%20Kapitel%2037_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 93.0,
+        "durationStr": "1:33",
+        "size": 3993986
+      },
+      {
+        "num": 40,
+        "title": "Kapitel 38: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/40%20-%20Kapitel%2038_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 90.51,
+        "durationStr": "1:30",
+        "size": 3894721
+      },
+      {
+        "num": 41,
+        "title": "Kapitel 39: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/41%20-%20Kapitel%2039_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 94.64,
+        "durationStr": "1:34",
+        "size": 4059815
+      },
+      {
+        "num": 42,
+        "title": "Kapitel 40: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/42%20-%20Kapitel%2040_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 128.99,
+        "durationStr": "2:08",
+        "size": 5433856
+      },
+      {
+        "num": 43,
+        "title": "TKKG Schlußsong",
+        "url": "https://archive.org/download/tkkg-241/43%20-%20TKKG%20Schlu%C3%9Fsong.mp3",
+        "duration": 34.3,
+        "durationStr": "0:34",
+        "size": 1647174
+      },
+      {
+        "num": 44,
+        "title": "Outro: Das Rätsel der Gruselvilla (Folge 241)",
+        "url": "https://archive.org/download/tkkg-241/44%20-%20Outro_%20Das%20R%C3%A4tsel%20der%20Gruselvilla%20%28Folge%20241%29.mp3",
+        "duration": 72.25,
+        "durationStr": "1:12",
+        "size": 3164327
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "tkkg-242",
+    "title": "242: Verbrechen live im Radio",
+    "shortTitle": "242: Verbrechen live im Radio",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 30,
+    "duration": 2658.22,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Inhaltsangabe: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/01%20-%20Inhaltsangabe_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 62.3,
+        "durationStr": "1:02",
+        "size": 2708979
+      },
+      {
+        "num": 2,
+        "title": "TKKG Titelsong",
+        "url": "https://archive.org/download/tkkg-242/02%20-%20TKKG%20Titelsong.mp3",
+        "duration": 35.87,
+        "durationStr": "0:35",
+        "size": 1652652
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 01: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/03%20-%20Kapitel%2001_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.49,
+        "durationStr": "1:30",
+        "size": 3836421
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 02: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/04%20-%20Kapitel%2002_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.04,
+        "durationStr": "1:31",
+        "size": 3858364
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 03: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/05%20-%20Kapitel%2003_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.06,
+        "durationStr": "1:31",
+        "size": 3859409
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 04: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/06%20-%20Kapitel%2004_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 94.17,
+        "durationStr": "1:34",
+        "size": 3983752
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 05: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/07%20-%20Kapitel%2005_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.72,
+        "durationStr": "1:31",
+        "size": 3885531
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 06: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/08%20-%20Kapitel%2006_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 97.12,
+        "durationStr": "1:37",
+        "size": 4101825
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 07: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/09%20-%20Kapitel%2007_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.38,
+        "durationStr": "1:30",
+        "size": 3832242
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 08: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/10%20-%20Kapitel%2008_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3818659
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 09: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/11%20-%20Kapitel%2009_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.48,
+        "durationStr": "1:31",
+        "size": 3876128
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 10: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/12%20-%20Kapitel%2010_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.8,
+        "durationStr": "1:30",
+        "size": 3848961
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 11: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/13%20-%20Kapitel%2011_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3818659
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 12: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/14%20-%20Kapitel%2012_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3818659
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 13: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/15%20-%20Kapitel%2013_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.45,
+        "durationStr": "1:31",
+        "size": 3875083
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 14: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/16%20-%20Kapitel%2014_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.33,
+        "durationStr": "1:30",
+        "size": 3830153
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 15: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/17%20-%20Kapitel%2015_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 92.55,
+        "durationStr": "1:32",
+        "size": 3918969
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 16: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/18%20-%20Kapitel%2016_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3850006
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 17: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/19%20-%20Kapitel%2017_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3818659
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 18: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/20%20-%20Kapitel%2018_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 92.24,
+        "durationStr": "1:32",
+        "size": 3906430
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 19: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/21%20-%20Kapitel%2019_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.04,
+        "durationStr": "1:30",
+        "size": 3818659
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 20: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/22%20-%20Kapitel%2020_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.48,
+        "durationStr": "1:31",
+        "size": 3876128
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 21: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/23%20-%20Kapitel%2021_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 92.19,
+        "durationStr": "1:32",
+        "size": 3904340
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 22: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/24%20-%20Kapitel%2022_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.1,
+        "durationStr": "1:30",
+        "size": 3820749
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 23: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/25%20-%20Kapitel%2023_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 92.47,
+        "durationStr": "1:32",
+        "size": 3915834
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 24: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/26%20-%20Kapitel%2024_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.62,
+        "durationStr": "1:30",
+        "size": 3841647
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 25: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/27%20-%20Kapitel%2025_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.98,
+        "durationStr": "1:31",
+        "size": 3895981
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 26: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/28%20-%20Kapitel%2026_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 90.51,
+        "durationStr": "1:30",
+        "size": 3837467
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 27: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/29%20-%20Kapitel%2027_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 92.94,
+        "durationStr": "1:32",
+        "size": 3934643
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 28: Verbrechen live im Radio (Folge 242)",
+        "url": "https://archive.org/download/tkkg-242/30%20-%20Kapitel%2028_%20Verbrechen%20live%20im%20Radio%20%28Folge%20242%29.mp3",
+        "duration": 91.9,
+        "durationStr": "1:31",
+        "size": 3892847
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "tkkg-243",
+    "title": "243: Die Fährte des Hehlers",
+    "shortTitle": "243: Die Fährte des Hehlers",
+    "category": "folge",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 44,
+    "duration": 3954.54,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Inhaltsangabe Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Inhaltsangabe%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 51.8,
+        "durationStr": "0:51",
+        "size": 3858264
+      },
+      {
+        "num": 2,
+        "title": "Kapitel 01 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2001%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.49,
+        "durationStr": "1:30",
+        "size": 9447512
+      },
+      {
+        "num": 3,
+        "title": "Kapitel 02 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2002%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 92.97,
+        "durationStr": "1:32",
+        "size": 9402137
+      },
+      {
+        "num": 4,
+        "title": "Kapitel 03 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2003%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.4,
+        "durationStr": "1:31",
+        "size": 9342329
+      },
+      {
+        "num": 5,
+        "title": "Kapitel 04 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2004%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.68,
+        "durationStr": "1:30",
+        "size": 9964824
+      },
+      {
+        "num": 6,
+        "title": "Kapitel 05 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2005%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 95.04,
+        "durationStr": "1:35",
+        "size": 9172471
+      },
+      {
+        "num": 7,
+        "title": "Kapitel 06 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2006%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.63,
+        "durationStr": "1:31",
+        "size": 9209431
+      },
+      {
+        "num": 8,
+        "title": "Kapitel 07 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2007%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 96.17,
+        "durationStr": "1:36",
+        "size": 9266378
+      },
+      {
+        "num": 9,
+        "title": "Kapitel 08 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2008%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 94.28,
+        "durationStr": "1:34",
+        "size": 9167997
+      },
+      {
+        "num": 10,
+        "title": "Kapitel 09 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2009%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.53,
+        "durationStr": "1:30",
+        "size": 8710903
+      },
+      {
+        "num": 11,
+        "title": "Kapitel 10 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2010%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 94.28,
+        "durationStr": "1:34",
+        "size": 9306902
+      },
+      {
+        "num": 12,
+        "title": "Kapitel 11 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2011%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 92.21,
+        "durationStr": "1:32",
+        "size": 8966705
+      },
+      {
+        "num": 13,
+        "title": "Kapitel 12 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2012%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.69,
+        "durationStr": "1:30",
+        "size": 9168632
+      },
+      {
+        "num": 14,
+        "title": "Kapitel 13 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2013%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.2,
+        "durationStr": "1:31",
+        "size": 9257577
+      },
+      {
+        "num": 15,
+        "title": "Kapitel 14 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2014%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.93,
+        "durationStr": "1:30",
+        "size": 9739773
+      },
+      {
+        "num": 16,
+        "title": "Kapitel 15 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2015%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.92,
+        "durationStr": "1:30",
+        "size": 9105146
+      },
+      {
+        "num": 17,
+        "title": "Kapitel 16 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2016%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 92.08,
+        "durationStr": "1:32",
+        "size": 9271517
+      },
+      {
+        "num": 18,
+        "title": "Kapitel 17 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2017%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 94.09,
+        "durationStr": "1:34",
+        "size": 9221399
+      },
+      {
+        "num": 19,
+        "title": "Kapitel 18 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2018%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.73,
+        "durationStr": "1:31",
+        "size": 8998744
+      },
+      {
+        "num": 20,
+        "title": "Kapitel 19 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2019%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 93.2,
+        "durationStr": "1:33",
+        "size": 9097346
+      },
+      {
+        "num": 21,
+        "title": "Kapitel 20 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2020%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.65,
+        "durationStr": "1:30",
+        "size": 8458689
+      },
+      {
+        "num": 22,
+        "title": "Kapitel 21 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2021%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.05,
+        "durationStr": "1:30",
+        "size": 8610378
+      },
+      {
+        "num": 23,
+        "title": "Kapitel 22 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2022%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.79,
+        "durationStr": "1:31",
+        "size": 10292148
+      },
+      {
+        "num": 24,
+        "title": "Kapitel 23 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2023%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.09,
+        "durationStr": "1:30",
+        "size": 9047333
+      },
+      {
+        "num": 25,
+        "title": "Kapitel 24 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2024%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.48,
+        "durationStr": "1:31",
+        "size": 9346149
+      },
+      {
+        "num": 26,
+        "title": "Kapitel 25 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2025%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.07,
+        "durationStr": "1:30",
+        "size": 9091254
+      },
+      {
+        "num": 27,
+        "title": "Kapitel 26 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2026%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 92.21,
+        "durationStr": "1:32",
+        "size": 9266794
+      },
+      {
+        "num": 28,
+        "title": "Kapitel 27 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2027%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.88,
+        "durationStr": "1:30",
+        "size": 9304740
+      },
+      {
+        "num": 29,
+        "title": "Kapitel 28 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2028%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.93,
+        "durationStr": "1:31",
+        "size": 9294389
+      },
+      {
+        "num": 30,
+        "title": "Kapitel 29 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2029%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 93.73,
+        "durationStr": "1:33",
+        "size": 9364641
+      },
+      {
+        "num": 31,
+        "title": "Kapitel 30 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2030%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.67,
+        "durationStr": "1:30",
+        "size": 9015734
+      },
+      {
+        "num": 32,
+        "title": "Kapitel 31 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2031%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.2,
+        "durationStr": "1:30",
+        "size": 8822859
+      },
+      {
+        "num": 33,
+        "title": "Kapitel 32 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2032%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.72,
+        "durationStr": "1:30",
+        "size": 9413739
+      },
+      {
+        "num": 34,
+        "title": "Kapitel 33 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2033%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.59,
+        "durationStr": "1:31",
+        "size": 9089090
+      },
+      {
+        "num": 35,
+        "title": "Kapitel 34 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2034%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.81,
+        "durationStr": "1:30",
+        "size": 9101791
+      },
+      {
+        "num": 36,
+        "title": "Kapitel 35 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2035%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 92.81,
+        "durationStr": "1:32",
+        "size": 8932923
+      },
+      {
+        "num": 37,
+        "title": "Kapitel 36 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2036%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.79,
+        "durationStr": "1:30",
+        "size": 9210232
+      },
+      {
+        "num": 38,
+        "title": "Kapitel 37 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2037%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.37,
+        "durationStr": "1:31",
+        "size": 8961606
+      },
+      {
+        "num": 39,
+        "title": "Kapitel 38 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2038%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.51,
+        "durationStr": "1:31",
+        "size": 8824574
+      },
+      {
+        "num": 40,
+        "title": "Kapitel 39 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2039%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 91.23,
+        "durationStr": "1:31",
+        "size": 9079507
+      },
+      {
+        "num": 41,
+        "title": "Kapitel 40 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2040%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 9264192
+      },
+      {
+        "num": 42,
+        "title": "Kapitel 41 Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Kapitel%2041%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 111.39,
+        "durationStr": "1:51",
+        "size": 11220539
+      },
+      {
+        "num": 43,
+        "title": "Outro Die Fährte des Hehlers (Folge 243) - TKKG",
+        "url": "https://archive.org/download/tkkg-243/Outro%20Die%20F%C3%A4hrte%20des%20Hehlers%20%28Folge%20243%29%20-%20TKKG.flac",
+        "duration": 74.11,
+        "durationStr": "1:14",
+        "size": 4747609
+      },
+      {
+        "num": 44,
+        "title": "TKKG Schlußsong - TKKG",
+        "url": "https://archive.org/download/tkkg-243/TKKG%20Schlu%C3%9Fsong%20-%20TKKG.flac",
+        "duration": 47.31,
+        "durationStr": "0:47",
+        "size": 4801261
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "tkkg-adventskalender-luxus",
+    "title": "Die Jagd nach dem Luxusadventskalender",
+    "shortTitle": "Die Jagd nach dem Luxusadventskalender",
+    "category": "adventskalender",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 42,
+    "duration": 3993.4,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Inhaltsangabe; Die Jagd nach dem Luxusadventskalender - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Inhaltsangabe%3B%20Die%20Jagd%20nach%20dem%20Luxusadventskalender%20-%20TKKG.flac",
+        "duration": 55.23,
+        "durationStr": "0:55",
+        "size": 2745642
+      },
+      {
+        "num": 2,
+        "title": "TKKG Titelsong - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/TKKG%20Titelsong%20-%20TKKG.flac",
+        "duration": 36.18,
+        "durationStr": "0:36",
+        "size": 4054739
+      },
+      {
+        "num": 3,
+        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2001%20-%20Diamantbesetzte%20Halskette%20mit%20echten%20Perlen%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.56,
+        "durationStr": "1:30",
+        "size": 9268921
+      },
+      {
+        "num": 4,
+        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2001%20-%20Diamantbesetzte%20Halskette%20mit%20echten%20Perlen%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 93.3,
+        "durationStr": "1:33",
+        "size": 8692527
+      },
+      {
+        "num": 5,
+        "title": "Tag 01 - Diamantbesetzte Halskette mit echten Perlen (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2001%20-%20Diamantbesetzte%20Halskette%20mit%20echten%20Perlen%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 162.96,
+        "durationStr": "2:42",
+        "size": 15137451
+      },
+      {
+        "num": 6,
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2001%29%20-%20TKKG.m4a",
+        "duration": 91.39,
+        "durationStr": "1:31",
+        "size": 3320563
+      },
+      {
+        "num": 7,
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.32,
+        "durationStr": "1:30",
+        "size": 8825642
+      },
+      {
+        "num": 8,
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2003%29%20-%20TKKG.m4a",
+        "duration": 96.54,
+        "durationStr": "1:36",
+        "size": 3477946
+      },
+      {
+        "num": 9,
+        "title": "Tag 02 - Privatkonzert von Lady Gaga (Teil 04) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2002%20-%20Privatkonzert%20von%20Lady%20Gaga%20%28Teil%2004%29%20-%20TKKG.m4a",
+        "duration": 119.62,
+        "durationStr": "1:59",
+        "size": 4276013
+      },
+      {
+        "num": 10,
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2001%29%20-%20TKKG.m4a",
+        "duration": 91.81,
+        "durationStr": "1:31",
+        "size": 3356665
+      },
+      {
+        "num": 11,
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2002%29%20-%20TKKG.m4a",
+        "duration": 92.64,
+        "durationStr": "1:32",
+        "size": 3350345
+      },
+      {
+        "num": 12,
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2003%29%20-%20TKKG.m4a",
+        "duration": 90.99,
+        "durationStr": "1:30",
+        "size": 3351266
+      },
+      {
+        "num": 13,
+        "title": "Tag 03 - Handbemalter Seidenschal mit Goldfäden (Teil 04) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2003%20-%20Handbemalter%20Seidenschal%20mit%20Goldf%C3%A4den%20%28Teil%2004%29%20-%20TKKG.m4a",
+        "duration": 122.51,
+        "durationStr": "2:02",
+        "size": 4373825
+      },
+      {
+        "num": 14,
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2001%29%20-%20TKKG.m4a",
+        "duration": 91.46,
+        "durationStr": "1:31",
+        "size": 3362334
+      },
+      {
+        "num": 15,
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 92.15,
+        "durationStr": "1:32",
+        "size": 8686965
+      },
+      {
+        "num": 16,
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2003%29%20-%20TKKG.m4a",
+        "duration": 96.43,
+        "durationStr": "1:36",
+        "size": 3488009
+      },
+      {
+        "num": 17,
+        "title": "Tag 04 - Spezialgefertigtes Samurai-Messer (Teil 04) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2004%20-%20Spezialgefertigtes%20Samurai-Messer%20%28Teil%2004%29%20-%20TKKG.m4a",
+        "duration": 94.49,
+        "durationStr": "1:34",
+        "size": 3452867
+      },
+      {
+        "num": 18,
+        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2005%20-%20Luxusg%C3%BCrtel%20aus%20Krokodilleder%20und%20Wei%C3%9Fgold%20%28Teil%2001%29%20-%20TKKG.m4a",
+        "duration": 91.14,
+        "durationStr": "1:31",
+        "size": 3342326
+      },
+      {
+        "num": 19,
+        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2005%20-%20Luxusg%C3%BCrtel%20aus%20Krokodilleder%20und%20Wei%C3%9Fgold%20%28Teil%2002%29%20-%20TKKG.m4a",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 3283957
+      },
+      {
+        "num": 20,
+        "title": "Tag 05 - Luxusgürtel aus Krokodilleder und Weißgold (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2005%20-%20Luxusg%C3%BCrtel%20aus%20Krokodilleder%20und%20Wei%C3%9Fgold%20%28Teil%2003%29%20-%20TKKG.m4a",
+        "duration": 138.62,
+        "durationStr": "2:18",
+        "size": 4855547
+      },
+      {
+        "num": 21,
+        "title": "Tag 06 - Flug ins Weltall (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2006%20-%20Flug%20ins%20Weltall%20%28Teil%2001%29%20-%20TKKG.m4a",
+        "duration": 97.5,
+        "durationStr": "1:37",
+        "size": 3542166
+      },
+      {
+        "num": 22,
+        "title": "Tag 06 - Flug ins Weltall (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2006%20-%20Flug%20ins%20Weltall%20%28Teil%2002%29%20-%20TKKG.m4a",
+        "duration": 95.5,
+        "durationStr": "1:35",
+        "size": 3514748
+      },
+      {
+        "num": 23,
+        "title": "Tag 06 - Flug ins Weltall (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2006%20-%20Flug%20ins%20Weltall%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 106.61,
+        "durationStr": "1:46",
+        "size": 10107325
+      },
+      {
+        "num": 24,
+        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2007%20-%20Luxus-Sonnenbrille%20mit%20Edelsteinen%20besetzt%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 92.31,
+        "durationStr": "1:32",
+        "size": 8674920
+      },
+      {
+        "num": 25,
+        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2007%20-%20Luxus-Sonnenbrille%20mit%20Edelsteinen%20besetzt%20%28Teil%2002%29%20-%20TKKG.m4a",
+        "duration": 90.59,
+        "durationStr": "1:30",
+        "size": 3300624
+      },
+      {
+        "num": 26,
+        "title": "Tag 07 - Luxus-Sonnenbrille mit Edelsteinen besetzt (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2007%20-%20Luxus-Sonnenbrille%20mit%20Edelsteinen%20besetzt%20%28Teil%2003%29%20-%20TKKG.m4a",
+        "duration": 135.48,
+        "durationStr": "2:15",
+        "size": 4725903
+      },
+      {
+        "num": 27,
+        "title": "Tag 08 - Goldenes Besteck (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2008%20-%20Goldenes%20Besteck%20%28Teil%2001%29%20-%20TKKG.m4a",
+        "duration": 92.33,
+        "durationStr": "1:32",
+        "size": 3397708
+      },
+      {
+        "num": 28,
+        "title": "Tag 08 - Goldenes Besteck (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2008%20-%20Goldenes%20Besteck%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 98.15,
+        "durationStr": "1:38",
+        "size": 10635327
+      },
+      {
+        "num": 29,
+        "title": "Tag 08 - Goldenes Besteck (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2008%20-%20Goldenes%20Besteck%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 106.53,
+        "durationStr": "1:46",
+        "size": 10677633
+      },
+      {
+        "num": 30,
+        "title": "Tag 09 - Luxus-Stofftier (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.71,
+        "durationStr": "1:30",
+        "size": 8510263
+      },
+      {
+        "num": 31,
+        "title": "Tag 09 - Luxus-Stofftier (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.66,
+        "durationStr": "1:30",
+        "size": 9010847
+      },
+      {
+        "num": 32,
+        "title": "Tag 09 - Luxus-Stofftier (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 92.25,
+        "durationStr": "1:32",
+        "size": 8501419
+      },
+      {
+        "num": 33,
+        "title": "Tag 09 - Luxus-Stofftier (Teil 04) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2009%20-%20Luxus-Stofftier%20%28Teil%2004%29%20-%20TKKG.flac",
+        "duration": 90.8,
+        "durationStr": "1:30",
+        "size": 8204985
+      },
+      {
+        "num": 34,
+        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2010%20-%20Cocktailkleid%20mit%20Edelsteinen%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.11,
+        "durationStr": "1:30",
+        "size": 8479301
+      },
+      {
+        "num": 35,
+        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2010%20-%20Cocktailkleid%20mit%20Edelsteinen%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.75,
+        "durationStr": "1:30",
+        "size": 8816397
+      },
+      {
+        "num": 36,
+        "title": "Tag 10 - Cocktailkleid mit Edelsteinen (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2010%20-%20Cocktailkleid%20mit%20Edelsteinen%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 94.3,
+        "durationStr": "1:34",
+        "size": 9044525
+      },
+      {
+        "num": 37,
+        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2011%20-%20Wohnzimmereinrichtung%20aus%20Bernstein%20und%20Gold%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 90.83,
+        "durationStr": "1:30",
+        "size": 8746964
+      },
+      {
+        "num": 38,
+        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 02) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2011%20-%20Wohnzimmereinrichtung%20aus%20Bernstein%20und%20Gold%20%28Teil%2002%29%20-%20TKKG.flac",
+        "duration": 90.29,
+        "durationStr": "1:30",
+        "size": 8861664
+      },
+      {
+        "num": 39,
+        "title": "Tag 11 - Wohnzimmereinrichtung aus Bernstein und Gold (Teil 03) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2011%20-%20Wohnzimmereinrichtung%20aus%20Bernstein%20und%20Gold%20%28Teil%2003%29%20-%20TKKG.flac",
+        "duration": 104.9,
+        "durationStr": "1:44",
+        "size": 10101410
+      },
+      {
+        "num": 40,
+        "title": "Tag 12 - Briefmarke Blaue Mauritius (Teil 01) - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Tag%2012%20-%20Briefmarke%20Blaue%20Mauritius%20%28Teil%2001%29%20-%20TKKG.flac",
+        "duration": 92.39,
+        "durationStr": "1:32",
+        "size": 8923616
+      },
+      {
+        "num": 41,
+        "title": "Outro Die Jagd nach dem Luxusadventskalender - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/Outro%20Die%20Jagd%20nach%20dem%20Luxusadventskalender%20-%20TKKG.m4a",
+        "duration": 92.23,
+        "durationStr": "1:32",
+        "size": 4062226
+      },
+      {
+        "num": 42,
+        "title": "TKKG Schlußsong - TKKG",
+        "url": "https://archive.org/download/tkkg-adventskalender-luxus/TKKG%20Schlu%C3%9Fsong%20-%20TKKG.flac",
+        "duration": 39.01,
+        "durationStr": "0:39",
+        "size": 4219753
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "tkkg-adventskalender-weihnachtsgeiseln",
+    "title": "Die Weihnachtsgeiseln",
+    "shortTitle": "Die Weihnachtsgeiseln",
+    "category": "adventskalender",
+    "narrator": "TKKG",
+    "cover": "cover.jpg",
+    "chapterCount": 0,
+    "duration": 0.0,
+    "chapters": []
+  }
+]
