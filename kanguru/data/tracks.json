@@ -8,8 +8,12 @@
     "duration": 17571.34,
     "durationStr": "4:52:51",
     "size": 565139588,
-    "cover": "cover.jpg",
-    "url": "https://archive.org/download/kaenguru-1/Die%20Kaenguru%20Chroniken%20-%20Live%20und%20Ungekuerzt.mp3"
+    "cover": "covers/1.jpg",
+    "url": "https://archive.org/download/kaenguru-1/Die%20Kaenguru%20Chroniken%20-%20Live%20und%20Ungekuerzt.mp3",
+    "description": "Marc-Uwe Kling lebt mit einem Känguru zusammen. Das Känguru ist Kommunist und steht total auf Nirvana. Die Känguru-Chroniken berichten von den Abenteuern und Wortgefechten des Duos. Und so bekommen wir endlich Antworten auf die drängendsten Fragen unserer Zeit: War das Känguru wirklich beim Vietcong? Und wieso ist es schnapspralinensüchtig? Könnte man die Essenz des Hegelschen Gesamtwerkes in eine SMS packen? Und wer ist besser: Bud Spencer oder Terence Hill?\nFür Die Känguru-Chroniken erhielt Marc-Uwe Kling den Deutschen Hörbuchpreis 2013.",
+    "releaseDate": "2012-07-13",
+    "year": 2012,
+    "publisher": "© 2012 Hörbuch Hamburg HHV GmbH, Hamburg"
   },
   {
     "index": 2,
@@ -20,8 +24,12 @@
     "duration": 18920.83,
     "durationStr": "5:15:20",
     "size": 607981212,
-    "cover": "cover.jpg",
-    "url": "https://archive.org/download/kaenguru-2/Das%20Kaenguru%20Manifest%20-%20Live%20und%20Ungekuerzt.mp3"
+    "cover": "covers/2.jpg",
+    "url": "https://archive.org/download/kaenguru-2/Das%20Kaenguru%20Manifest%20-%20Live%20und%20Ungekuerzt.mp3",
+    "description": "Sie sind wieder da – das kommunistische Känguru und der stoische Kleinkünstler! Auf der Jagd nach dem höchstverdächtigen Pinguin rasen sie durch die ganze Welt. Spektakuläre Enthüllungen! Skandale! Intrigen! Ein Mord, für den sich niemand interessiert! Eine Verschwörung auf niedrigster Ebene! Ein völlig abstruser Weltbeherrschungsplan! Mit Spaß, Spannung und Schnapspralinen ...",
+    "releaseDate": "2011-08-12",
+    "year": 2011,
+    "publisher": "© 2011 Hörbuch Hamburg HHV GmbH, Hamburg"
   },
   {
     "index": 3,
@@ -32,8 +40,12 @@
     "duration": 27581.52,
     "durationStr": "7:39:41",
     "size": 885141206,
-    "cover": "cover.jpg",
-    "url": "https://archive.org/download/kaenguru-3/Die%20Kaenguru%20Offenbarung%20-%20Live%20und%20Ungekuerzt.mp3"
+    "cover": "covers/3.jpg",
+    "url": "https://archive.org/download/kaenguru-3/Die%20Kaenguru%20Offenbarung%20-%20Live%20und%20Ungekuerzt.mp3",
+    "description": "Endlich: Es geht weiter! Nach dem Manifest folgt die Offenbarung! Hier kommt die fulminante Fortsetzung der Fortsetzung: der »Känguru-Chroniken« dritter Teil. Das Beuteltier und der Kleinkünstler auf der Jagd nach dem mysteriösen Pinguin. Haltet euch bereit: »Dies ist die Offenbarung des Kängurus, dem Asozialen Netzwerk zu zeigen, was in der Kürze geschehen soll; und sie wurde gesandt durch eine E-Mail zu seinem Knecht Marc-Uwe, der bezeugt hat das Wort des Kängurus und das Zeugnis vom Asozialen Netzwerk, was er gesehen hat. Selig ist, der da liest und die da hören die Worte der Weissagung, denn die Zeit ist nahe.« Halleluja.",
+    "releaseDate": "2014-03-10",
+    "year": 2014,
+    "publisher": "© 2014 Hörbuch Hamburg HHV GmbH, Hamburg"
   },
   {
     "index": 4,
@@ -44,7 +56,11 @@
     "duration": 15693.19,
     "durationStr": "4:21:33",
     "size": 504880773,
-    "cover": "cover.jpg",
-    "url": "https://archive.org/download/kaenguru-4/Die%20Kaenguru%20Apokryphen%20-%20Live%20und%20Ungekuerzt.mp3"
+    "cover": "covers/4.jpg",
+    "url": "https://archive.org/download/kaenguru-4/Die%20Kaenguru%20Apokryphen%20-%20Live%20und%20Ungekuerzt.mp3",
+    "description": "Sensation, Sensation: Archäologen haben in einem Geheimfach in Marc-Uwes Schreibtisch neue Geschichten vom Känguru und seinem Kleinkünstler gefunden! Dies ist nicht die Fortsetzung der Fortsetzung der Fortsetzung der Känguru-Chroniken. Triologie bleibt Triologie. Aber ein anständiger Kleinkünstler hat natürlich eine Zugabe vorbereitet.\nDie Känguru-Apokryphen versammeln zum ersten Mal alle weniger bekannten Eskapaden des dynamischen Duos: Episoden, die zwar nicht im allgemein gültigen Hochkanon der Känguru-Trilogie vertreten, aber ebenso witzig sind. Geschichten aus Anthologien, Live-Programmen ... und aus besagtem Geheimfach.",
+    "releaseDate": "2018-10-12",
+    "year": 2018,
+    "publisher": "© 2018 Hörbuch Hamburg HHV GmbH, Hamburg"
   }
 ]

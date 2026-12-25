@@ -1,5 +1,5 @@
 /* sw.js — Service Worker für das Hörspielarchiv */
-const CACHE_VERSION = 'archiv-shell-v17';
+const CACHE_VERSION = 'archiv-shell-v18';
 const OFFLINE_AUDIO_CACHE = 'archiv-offline-audio-v1';
 
 const APP_SHELL_ASSETS = [
@@ -9,6 +9,7 @@ const APP_SHELL_ASSETS = [
   './shows.json',
   './assets/css/spotify-app.css',
   './assets/js/spotify-home.js',
+  './assets/js/exporter.js',
   './assets/js/offline.js',
   './assets/js/pwa.js',
   './assets/icons/icon-192.png',
@@ -64,10 +65,26 @@ const APP_SHELL_ASSETS = [
   './kanguru/cover.jpg',
   './kanguru/metadata.md',
   './kanguru/data/tracks.json',
+  './kanguru/covers/1.jpg',
+  './kanguru/covers/2.jpg',
+  './kanguru/covers/3.jpg',
+  './kanguru/covers/4.jpg',
   './tkkg/index.html',
   './tkkg/cover.jpg',
   './tkkg/metadata.md',
-  './tkkg/data/books.json'
+  './tkkg/data/books.json',
+  './tkkg/covers/1.jpg',
+  './tkkg/covers/2.jpg',
+  './tkkg/covers/3.jpg',
+  './tkkg/covers/4.jpg',
+  './tkkg/covers/5.jpg',
+  './tkkg/covers/6.jpg',
+  './tkkg/covers/7.jpg',
+  './tkkg/covers/8.jpg',
+  './tkkg/covers/9.jpg',
+  './tkkg/covers/10.jpg',
+  './tkkg/covers/11.jpg',
+  './tkkg/covers/12.jpg'
 ];
 
 const AUDIO_EXT_RE = /\.(mp3|m4a|m4b|aac|ogg|opus|flac|wav|mp4|webm)(\?.*)?$/i;

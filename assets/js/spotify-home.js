@@ -37,8 +37,12 @@
   };
 
   const ICONS = {
-    back: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>`,
-    verified: `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#3D91F4"/><path d="M8 12.5l2.7 2.7L16.5 9" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    back: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>`,
+    verified: `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l2.5 1.8 3.1-.1 1 2.9 2.6 1.7-.9 3 1 2.9-2.5 1.8-1 2.9-3.1-.1L12 22.2l-2.5-1.8-3.1.1-1-2.9-2.6-1.7.9-3-1-2.9 2.5-1.8 1-2.9 3.1.1L12 1.8z" fill="#B8F5CE"/><path d="M8.4 12.2l2.4 2.4 4.8-5" fill="none" stroke="#102016" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    shuffle: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>`,
+    more: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>`,
+    exportFile: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
+    info: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>`,
     dlDefault: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12z"/><path d="M12 6.05a1 1 0 0 1 1 1v7.486l1.793-1.793a1 1 0 1 1 1.414 1.414L12 18.364l-4.207-4.207a1 1 0 1 1 1.414-1.414L11 14.536V7.05a1 1 0 0 1 1-1z"/></svg>`,
     dlSaved: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12zm12-4.95a1 1 0 1 0-2 0v7.486l-1.793-1.793a1 1 0 1 0-1.414 1.414L12 18.364l4.207-4.207a1 1 0 0 0-1.414-1.414L13 14.536V7.05z"/></svg>`,
     dlLoading: `<svg class="sp-dl-spin-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="rgba(30,215,96,0.28)" stroke-width="2"/><path class="sp-dl-arc" d="M12 2.5a9.5 9.5 0 0 1 9.5 9.5" fill="none" stroke="#1ed760" stroke-width="2.2" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1" fill="#1ed760"/></svg>`,
@@ -46,7 +50,9 @@
     play: `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>`,
     pause: `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>`,
     playLg: `<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>`,
-    pauseLg: `<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>`
+    pauseLg: `<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>`,
+    btnSpinner: `<svg class="sp-btn-spinner" viewBox="0 0 24 24" aria-label="Lädt"><circle cx="12" cy="12" r="9" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="2.6"/><path d="M12 3a9 9 0 0 1 9 9" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/></svg>`,
+    btnSpinnerDark: `<svg class="sp-btn-spinner lg" viewBox="0 0 24 24" aria-label="Lädt"><circle cx="12" cy="12" r="9" fill="none" stroke="rgba(0,0,0,0.22)" stroke-width="2.8"/><path d="M12 3a9 9 0 0 1 9 9" fill="none" stroke="#000000" stroke-width="2.8" stroke-linecap="round"/></svg>`
   };
 
   let shows = [];
@@ -94,29 +100,50 @@
   let currentPlaylist = [];
   let currentIndex = -1;
   let isPlaying = false;
+  let isBuffering = false;
+  let shuffleEnabled = false;
   let shouldBePlaying = false;
   let retryCount = 0;
   let retryTimer = null;
-  let loadingTimer = null;
+  let toastTimer = null;
   let lastHistorySave = 0;
   let isScrubbing = false;
 
   const FALLBACK_COVER_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2318181c'/%3E%3C/svg%3E";
 
-  function showLoading(track, msg = 'Lädt…') {
-    clearTimeout(loadingTimer);
-    loadingTimer = setTimeout(() => {
-      const ov = $('#sp-loading');
-      if (!ov) return;
-      $('#sp-loading-title').textContent = (track && track.title) || 'Audio';
-      $('#sp-loading-msg').textContent = msg;
-      ov.classList.add('visible');
-    }, 180);
+  function showLoading() {
+    isBuffering = true;
+    syncPlayButtons();
   }
 
   function hideLoading() {
-    clearTimeout(loadingTimer);
-    $('#sp-loading')?.classList.remove('visible');
+    isBuffering = false;
+    syncPlayButtons();
+  }
+
+  function syncPlayButtons() {
+    const miniBtn = $('#sp-mini-play-btn');
+    if (miniBtn) miniBtn.innerHTML = isBuffering ? ICONS.btnSpinner : (isPlaying ? ICONS.pause : ICONS.play);
+    const npBtn = $('#sp-np-play-btn');
+    if (npBtn) npBtn.innerHTML = isBuffering ? ICONS.btnSpinnerDark : (isPlaying ? ICONS.pauseLg : ICONS.playLg);
+    const fab = $('#sp-series-fab');
+    if (fab) {
+      const sameShow = currentTrack && currentTrack.showId === activeShowId && (activeBandId === null || currentTrack.bandId === activeBandId);
+      fab.innerHTML = sameShow
+        ? (isBuffering ? ICONS.btnSpinnerDark : (isPlaying ? ICONS.pauseLg : ICONS.playLg))
+        : ICONS.playLg;
+    }
+  }
+
+  function showToast(msg, duration = 2600) {
+    const el = $('#sp-toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('visible');
+    clearTimeout(toastTimer);
+    if (duration > 0) {
+      toastTimer = setTimeout(() => el.classList.remove('visible'), duration);
+    }
   }
 
   function formatTime(sec) {
@@ -351,6 +378,10 @@
           duration: Number(tr.duration) || 0,
           durationStr: tr.duration ? formatTime(tr.duration) : (tr.durationStr || ''),
           size: tr.size,
+          description: tr.description || '',
+          releaseDate: tr.releaseDate || '',
+          year: tr.year || null,
+          publisher: tr.publisher || '',
           cover: normalizeCover(tr.cover, 'kanguru', 'kanguru/cover.jpg'),
           showId: 'kanguru',
           showName: 'Känguru Chroniken'
@@ -515,7 +546,6 @@
     setImgWithFallback($('#sp-mini-cover'), currentTrack.cover, fbCover);
     $('#sp-mini-title').textContent = currentTrack.title;
     $('#sp-mini-sub').textContent = currentTrack.album || currentTrack.showName || 'Hörspielarchiv';
-    $('#sp-mini-play-btn').innerHTML = isPlaying ? ICONS.pause : ICONS.play;
 
     const np = $('#sp-np-overlay');
     np.style.setProperty('--np-tint', tint);
@@ -523,7 +553,7 @@
     setImgWithFallback($('#sp-np-art'), currentTrack.cover, fbCover);
     $('#sp-np-title').textContent = currentTrack.title;
     $('#sp-np-sub').textContent = `${currentTrack.showName || ''}${currentTrack.artist ? ' • ' + currentTrack.artist : ''}`;
-    $('#sp-np-play-btn').innerHTML = isPlaying ? ICONS.pauseLg : ICONS.playLg;
+    syncPlayButtons();
 
     const dlSaved = Boolean(window.ArchivOffline && window.ArchivOffline.isDownloaded(currentTrack.url));
     [$('#sp-mini-dl-btn'), $('#sp-np-dl-btn')].forEach((b) => {
@@ -549,11 +579,7 @@
       const match = (curUrl && row.dataset.url && row.dataset.url === curUrl) || (curTitle && row.dataset.title === curTitle);
       row.classList.toggle('playing', Boolean(match));
     });
-    const fab = $('#sp-series-fab');
-    if (fab) {
-      const sameShow = currentTrack && currentTrack.showId === activeShowId && (activeBandId === null || currentTrack.bandId === activeBandId);
-      fab.innerHTML = sameShow && isPlaying ? ICONS.pauseLg : ICONS.playLg;
-    }
+    syncPlayButtons();
   }
 
   function syncRowDownloadButtons() {
@@ -692,6 +718,12 @@
 
   function advanceGaplessOrPlay() {
     saveHistory(true);
+    if (shuffleEnabled && currentPlaylist.length > 1) {
+      let randIdx = Math.floor(Math.random() * currentPlaylist.length);
+      if (randIdx === currentIndex) randIdx = (randIdx + 1) % currentPlaylist.length;
+      playFromList(currentPlaylist, randIdx);
+      return;
+    }
     const nextIdx = currentIndex + 1;
     if (nextIdx >= currentPlaylist.length) {
       shouldBePlaying = false;
@@ -802,9 +834,13 @@
       updateMediaSession();
       saveHistory(true);
     });
+    audioEl.addEventListener('canplay', () => {
+      if (audioEl !== activeAudio) return;
+      hideLoading();
+    });
     audioEl.addEventListener('waiting', () => {
       if (audioEl !== activeAudio) return;
-      if (isPlaying) showLoading(currentTrack, 'Puffert…');
+      if (shouldBePlaying) showLoading();
     });
     audioEl.addEventListener('error', () => {
       if (audioEl !== activeAudio) return;
@@ -960,58 +996,211 @@
     playFromList([item], 0, targetTime);
   }
 
+  // Group offline downloads into exact audiobooks & episodes (never just the artist!)
+  function getDownloadedDisplayItems() {
+    const allDl = window.ArchivOffline ? window.ArchivOffline.getAll() : [];
+    if (!allDl.length) return [];
+
+    const groups = new Map();
+    for (const d of allDl) {
+      const showId = d.showId || 'ddf';
+      const isMultiBook = (showId === 'greg' || showId === 'hp' || showId === 'tkkg') && d.bandId != null;
+      const key = isMultiBook ? `book:${showId}:${d.bandId}` : `track:${d.url}`;
+
+      if (!groups.has(key)) {
+        if (isMultiBook) {
+          const books = showData[showId] || [];
+          const book = books.find((b) => b.id === Number(d.bandId));
+          const title = book ? (book.shortTitle || book.title) : (d.album || d.title);
+          const cover = book ? book.fullCover : resolveCoverPath(d.cover, showId, 'root');
+          const totalCount = book ? (book.chapters || []).length : 1;
+          groups.set(key, {
+            kind: 'book',
+            id: showId,
+            bandId: Number(d.bandId),
+            title,
+            showName: (shows.find((s) => s.id === showId)?.title) || d.showName || showId.toUpperCase(),
+            cover,
+            fallbackCover: getShowFallbackCover(showId),
+            href: `#show/${showId}/${d.bandId}`,
+            type: SHOW_TYPES[showId] === 'Hörbuch' ? 'hoerbuecher' : 'hoerspiele',
+            downloadedCount: 0,
+            totalCount,
+            bytes: 0,
+            savedAt: d.savedAt || 0,
+            downloaded: true,
+            tracks: book ? book.chapters : []
+          });
+        } else {
+          const showObj = shows.find((s) => s.id === showId);
+          const list = showData[showId];
+          const match = Array.isArray(list) ? list.find((t) => t && t.url === d.url) : null;
+          groups.set(key, {
+            kind: 'track',
+            id: showId,
+            title: match ? match.title : d.title,
+            showName: (showObj && showObj.title) || d.showName || showId.toUpperCase(),
+            cover: match ? match.cover : resolveCoverPath(d.cover, showId, 'root'),
+            fallbackCover: getShowFallbackCover(showId),
+            href: d.bandId ? `#show/${showId}/${d.bandId}` : `#show/${showId}`,
+            type: SHOW_TYPES[showId] === 'Hörbuch' ? 'hoerbuecher' : 'hoerspiele',
+            downloadedCount: 1,
+            totalCount: 1,
+            bytes: Number(d.size) || 0,
+            savedAt: d.savedAt || 0,
+            downloaded: true,
+            track: match || d
+          });
+        }
+      }
+
+      const g = groups.get(key);
+      if (isMultiBook) {
+        g.downloadedCount++;
+        g.bytes += Number(d.size) || 0;
+        if ((d.savedAt || 0) > g.savedAt) g.savedAt = d.savedAt || 0;
+      }
+    }
+
+    return Array.from(groups.values())
+      .sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0))
+      .map((g) => {
+        const sizeStr = window.ArchivOffline ? window.ArchivOffline.formatBytes(g.bytes) : '';
+        if (g.kind === 'book') {
+          g.sub = `${g.showName} • ${g.downloadedCount}/${g.totalCount} Kap.${sizeStr ? ' • ' + sizeStr : ''}`;
+        } else {
+          g.sub = `${g.showName}${sizeStr ? ' • ' + sizeStr : ''}`;
+        }
+        return g;
+      });
+  }
+
+  function syncOfflineUI() {
+    const isOffline = navigator.onLine === false;
+    $('#sp-offline-banner')?.classList.toggle('visible', isOffline);
+    const sec = $('#sp-offline-home-section');
+    const listEl = $('#sp-offline-home-list');
+    if (!sec || !listEl) return;
+
+    if (!isOffline) {
+      sec.classList.add('hidden');
+      return;
+    }
+
+    sec.classList.remove('hidden');
+    const dlItems = getDownloadedDisplayItems();
+    if (!dlItems.length) {
+      listEl.innerHTML = `<div class="sp-coming-soon-card" style="margin:0;">
+        <div style="font-weight:700;font-size:0.95rem;margin-bottom:4px;">Keine Offline-Downloads vorhanden</div>
+        <div style="font-size:0.86rem;color:var(--sp-sub);line-height:1.45;">Sobald du wieder online bist, kannst du Folgen oder ganze Hörbücher über das runde Download-Symbol speichern.</div>
+      </div>`;
+      return;
+    }
+
+    listEl.innerHTML = dlItems.map((it, i) => `
+      <div class="sp-lib-item" data-off-idx="${i}">
+        <img src="${esc(it.cover)}" alt="${esc(it.title)}" ${imgFallbackAttr(it.fallbackCover)} />
+        <div class="sp-lib-item-meta">
+          <div class="sp-lib-item-title">${esc(it.title)}</div>
+          <div class="sp-lib-item-sub">
+            <span class="sp-dl-badge">${ICONS.dlSaved}</span>
+            <span>${esc(it.sub)}</span>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    listEl.querySelectorAll('[data-off-idx]').forEach((el) => {
+      el.onclick = () => {
+        const item = dlItems[Number(el.dataset.offIdx)];
+        if (!item) return;
+        if (item.kind === 'track' && item.track) playFromList([item.track], 0);
+        else location.hash = item.href;
+      };
+    });
+  }
+
   // Render HOME
   function renderHome() {
-    const allDl = window.ArchivOffline ? window.ArchivOffline.getAll() : [];
-    const dlShowIds = new Set(allDl.map((d) => d.showId));
+    syncOfflineUI();
+    const dlItems = getDownloadedDisplayItems();
 
-    const filteredShows = shows.filter((s) => {
-      if (homeFilter === 'hoerspiele') return SHOW_TYPES[s.id] === 'Hörspiel';
-      if (homeFilter === 'hoerbuecher') return SHOW_TYPES[s.id] === 'Hörbuch';
-      if (homeFilter === 'downloads') return dlShowIds.has(s.id);
-      return true;
-    });
-
-    const quickItems = shows.map((s) => ({ title: s.title, cover: s.cover, href: `#show/${s.id}`, showId: s.id }));
-    if (homeFilter === 'all' || homeFilter === 'hoerbuecher' || homeFilter === 'downloads') {
-      const greg21 = catalog.find((c) => c.showId === 'greg' && c.bandId === 21);
-      const hp1 = catalog.find((c) => c.showId === 'hp' && c.bandId === 1);
-      [greg21, hp1].forEach((x) => {
-        if (x) quickItems.push({ title: x.title.replace(/^\d+\s*-\s*/, ''), cover: x.cover, href: x.href, showId: x.showId });
+    if (homeFilter === 'downloads') {
+      const quickEl = $('#sp-quick-grid');
+      quickEl.innerHTML = dlItems.length
+        ? dlItems.slice(0, 8).map((it, i) => `<div class="sp-quick-tile" data-hqdl-idx="${i}" style="cursor:pointer;">
+            <img src="${esc(it.cover)}" alt="${esc(it.title)}" loading="lazy" ${imgFallbackAttr(it.fallbackCover)} />
+            <span class="sp-quick-tile-title">${esc(it.title)}</span>
+          </div>`).join('')
+        : '';
+      quickEl.querySelectorAll('[data-hqdl-idx]').forEach((el) => {
+        el.onclick = () => {
+          const it = dlItems[Number(el.dataset.hqdlIdx)];
+          if (it && it.kind === 'track' && it.track) playFromList([it.track], 0);
+          else if (it) location.hash = it.href;
+        };
       });
-    }
-    const visibleQuick = quickItems
-      .filter((q) => {
-        if (homeFilter === 'all') return true;
-        if (homeFilter === 'hoerspiele') return SHOW_TYPES[q.showId] === 'Hörspiel';
-        if (homeFilter === 'hoerbuecher') return SHOW_TYPES[q.showId] === 'Hörbuch';
-        if (homeFilter === 'downloads') return dlShowIds.has(q.showId);
+
+      const carEl = $('#sp-shows-carousel');
+      carEl.innerHTML = dlItems.length
+        ? dlItems.map((it, i) => `<div class="sp-show-card" data-hcdl-idx="${i}">
+            <img class="sp-show-card-cover" src="${esc(it.cover)}" alt="${esc(it.title)}" loading="lazy" ${imgFallbackAttr(it.fallbackCover)} />
+            <div class="sp-show-card-title">${esc(it.title)}</div>
+            <div class="sp-show-card-sub">${esc(it.sub)}</div>
+          </div>`).join('')
+        : `<div style="color:var(--sp-sub);font-size:0.9rem;padding:8px 0;">Noch keine Hörspiele oder Hörbücher heruntergeladen.</div>`;
+      carEl.querySelectorAll('[data-hcdl-idx]').forEach((el) => {
+        el.onclick = () => {
+          const it = dlItems[Number(el.dataset.hcdlIdx)];
+          if (it && it.kind === 'track' && it.track) playFromList([it.track], 0);
+          else if (it) location.hash = it.href;
+        };
+      });
+    } else {
+      const filteredShows = shows.filter((s) => {
+        if (homeFilter === 'hoerspiele') return SHOW_TYPES[s.id] === 'Hörspiel';
+        if (homeFilter === 'hoerbuecher') return SHOW_TYPES[s.id] === 'Hörbuch';
         return true;
-      })
-      .slice(0, 8);
+      });
 
-    $('#sp-quick-grid').innerHTML = visibleQuick.length
-      ? visibleQuick
-          .map(
-            (q) => `<a href="${q.href}" class="sp-quick-tile">
-              <img src="${esc(q.cover)}" alt="${esc(q.title)}" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(q.showId))} />
-              <span class="sp-quick-tile-title">${esc(q.title)}</span>
-            </a>`
-          )
-          .join('')
-      : '';
+      const quickItems = shows.map((s) => ({ title: s.title, cover: s.cover, href: `#show/${s.id}`, showId: s.id }));
+      if (homeFilter === 'all' || homeFilter === 'hoerbuecher') {
+        const greg21 = catalog.find((c) => c.showId === 'greg' && c.bandId === 21);
+        const hp1 = catalog.find((c) => c.showId === 'hp' && c.bandId === 1);
+        [greg21, hp1].forEach((x) => {
+          if (x) quickItems.push({ title: x.title.replace(/^\d+\s*-\s*/, ''), cover: x.cover, href: x.href, showId: x.showId });
+        });
+      }
+      const visibleQuick = quickItems
+        .filter((q) => {
+          if (homeFilter === 'all') return true;
+          if (homeFilter === 'hoerspiele') return SHOW_TYPES[q.showId] === 'Hörspiel';
+          if (homeFilter === 'hoerbuecher') return SHOW_TYPES[q.showId] === 'Hörbuch';
+          return true;
+        })
+        .slice(0, 8);
 
-    $('#sp-shows-carousel').innerHTML = filteredShows.length
-      ? filteredShows
-          .map(
-            (s) => `<a href="#show/${s.id}" class="sp-show-card">
-              <img class="sp-show-card-cover" src="${esc(s.cover)}" alt="${esc(s.title)}" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(s.id))} />
-              <div class="sp-show-card-title">${esc(s.title)}</div>
-              <div class="sp-show-card-sub">${esc(s.badge || 'p1di')}</div>
-            </a>`
-          )
-          .join('')
-      : `<div style="color:var(--sp-sub);font-size:0.9rem;padding:8px 0;">Keine Treffer für diesen Filter.</div>`;
+      $('#sp-quick-grid').innerHTML = visibleQuick
+        .map(
+          (q) => `<a href="${q.href}" class="sp-quick-tile">
+            <img src="${esc(q.cover)}" alt="${esc(q.title)}" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(q.showId))} />
+            <span class="sp-quick-tile-title">${esc(q.title)}</span>
+          </a>`
+        )
+        .join('');
+
+      $('#sp-shows-carousel').innerHTML = filteredShows.length
+        ? filteredShows
+            .map(
+              (s) => `<a href="#show/${s.id}" class="sp-show-card">
+                <img class="sp-show-card-cover" src="${esc(s.cover)}" alt="${esc(s.title)}" loading="lazy" ${imgFallbackAttr(getShowFallbackCover(s.id))} />
+                <div class="sp-show-card-title">${esc(s.title)}</div>
+                <div class="sp-show-card-sub">${esc(s.badge || 'p1di')}</div>
+              </a>`
+            )
+            .join('')
+        : `<div style="color:var(--sp-sub);font-size:0.9rem;padding:8px 0;">Keine Treffer für diesen Filter.</div>`;
+    }
 
     const history = getListeningHistory();
     const histSec = $('#sp-history-section');
@@ -1115,8 +1304,37 @@
     });
   }
 
-  // Render YOUR LIBRARY (nothing pinned!)
+  // Render YOUR LIBRARY (nothing pinned! Downloads tab shows exact audiobooks/episodes!)
   function renderLibrary() {
+    const container = $('#sp-lib-list');
+    container.classList.toggle('grid', libView === 'grid');
+    $('#sp-sort-label').textContent = libSort === 'alpha' ? 'Alphabetisch' : 'Zuletzt';
+
+    if (libFilter === 'downloads') {
+      const dlItems = getDownloadedDisplayItems();
+      if (libSort === 'alpha') dlItems.sort((a, b) => a.title.localeCompare(b.title));
+      container.innerHTML = dlItems.length
+        ? dlItems.map((i, idx) => `<div class="sp-lib-item" data-libdl-idx="${idx}">
+            <img src="${esc(i.cover)}" alt="${esc(i.title)}" loading="lazy" ${imgFallbackAttr(i.fallbackCover)} />
+            <div class="sp-lib-item-meta">
+              <div class="sp-lib-item-title">${esc(i.title)}</div>
+              <div class="sp-lib-item-sub">
+                <span class="sp-dl-badge">${ICONS.dlSaved}</span>
+                <span>${esc(i.sub)}</span>
+              </div>
+            </div>
+          </div>`).join('')
+        : `<div style="padding:28px 16px;text-align:center;color:var(--sp-sub);">Noch keine Hörbücher oder Folgen heruntergeladen.</div>`;
+      container.querySelectorAll('[data-libdl-idx]').forEach((el) => {
+        el.onclick = () => {
+          const it = dlItems[Number(el.dataset.libdlIdx)];
+          if (it && it.kind === 'track' && it.track) playFromList([it.track], 0);
+          else if (it) location.hash = it.href;
+        };
+      });
+      return;
+    }
+
     const dlAll = window.ArchivOffline ? window.ArchivOffline.getAll() : [];
     const dlShowIds = new Set(dlAll.map((d) => d.showId));
 
@@ -1133,12 +1351,7 @@
 
     if (libFilter === 'hoerspiele') items = items.filter((i) => i.type === 'hoerspiele');
     if (libFilter === 'hoerbuecher') items = items.filter((i) => i.type === 'hoerbuecher');
-    if (libFilter === 'downloads') items = items.filter((i) => i.downloaded);
     if (libSort === 'alpha') items.sort((a, b) => a.title.localeCompare(b.title));
-
-    const container = $('#sp-lib-list');
-    container.classList.toggle('grid', libView === 'grid');
-    $('#sp-sort-label').textContent = libSort === 'alpha' ? 'Alphabetisch' : 'Zuletzt';
 
     container.innerHTML = items.length
       ? items
@@ -1158,11 +1371,92 @@
       : `<div style="padding:28px 16px;text-align:center;color:var(--sp-sub);">Keine Einträge in dieser Ansicht.</div>`;
   }
 
-  // Unified ARTIST VIEW & ALBUM VIEW for ALL 6 shows
+  // Reusable Action Sheet (Export ZIP/MP3, Description, Offline Save/Remove)
+  async function runExport(mode, target) {
+    if (!window.ArchivExporter) {
+      showToast('Exporter nicht geladen.');
+      return;
+    }
+    try {
+      if (mode === 'zip') {
+        showToast('ZIP wird vorbereitet…', 0);
+        const name = await window.ArchivExporter.exportBookAsZip(target, {
+          onProgress: ({ done, total }) => {
+            showToast(`ZIP wird erstellt (${done}/${total})…`, 0);
+          }
+        });
+        showToast(`Gespeichert: ${name}`);
+      } else {
+        showToast('Audio wird exportiert…', 0);
+        const name = await window.ArchivExporter.exportTrackAsMp3(target);
+        showToast(`Gespeichert: ${name}`);
+      }
+    } catch (err) {
+      console.warn('Export fehlgeschlagen:', err);
+      showToast('Export fehlgeschlagen (Netzwerk/CORS).');
+    }
+  }
+
+  function openActionSheet({ cover, fallbackCover, title, sub, description, metaLine, track, book }) {
+    setImgWithFallback($('#sp-action-cover'), cover, fallbackCover);
+    $('#sp-action-title').textContent = title || 'Optionen';
+    $('#sp-action-sub').textContent = sub || '';
+    const body = $('#sp-action-body');
+
+    let html = '';
+    if (description) {
+      html += `<div class="sp-action-desc-box">${esc(description)}${metaLine ? `<div style="margin-top:8px;font-size:0.78rem;color:var(--sp-dim);">${esc(metaLine)}</div>` : ''}</div>`;
+    }
+    if (track && track.url) {
+      const saved = Boolean(window.ArchivOffline && window.ArchivOffline.isDownloaded(track.url));
+      html += `<button type="button" class="sp-action-item" id="sp-act-dl">${saved ? ICONS.dlSaved : ICONS.dlDefault}<span>${saved ? 'Aus Offline-Downloads entfernen' : 'Offline speichern'}</span></button>`;
+      html += `<button type="button" class="sp-action-item" id="sp-act-mp3">${ICONS.exportFile}<span>Als MP3 / Audio exportieren</span></button>`;
+    }
+    if (book && Array.isArray(book.chapters) && book.chapters.length) {
+      html += `<button type="button" class="sp-action-item" id="sp-act-zip">${ICONS.exportFile}<span>Als ZIP exportieren (${book.chapters.length} Dateien)</span></button>`;
+    }
+    body.innerHTML = html || `<div style="color:var(--sp-sub);font-size:0.88rem;padding:8px 0;">Keine weiteren Aktionen verfügbar.</div>`;
+
+    $('#sp-act-dl')?.addEventListener('click', async () => {
+      closeModal('sp-action-modal');
+      if (window.ArchivOffline.isDownloaded(track.url)) {
+        await window.ArchivOffline.removeTrack(track.url);
+        showToast('Aus Downloads entfernt');
+      } else {
+        showToast('Wird heruntergeladen…', 0);
+        try {
+          await window.ArchivOffline.downloadTrack(track);
+          showToast('Offline gespeichert');
+        } catch (_) {
+          showToast('Download fehlgeschlagen');
+        }
+      }
+      syncPlayerUI();
+      syncRowDownloadButtons();
+      renderLibrary();
+      syncOfflineUI();
+    });
+    $('#sp-act-mp3')?.addEventListener('click', () => {
+      closeModal('sp-action-modal');
+      runExport('mp3', track);
+    });
+    $('#sp-act-zip')?.addEventListener('click', () => {
+      closeModal('sp-action-modal');
+      runExport('zip', book);
+    });
+
+    openModal('sp-action-modal');
+  }
+
+  // Unified ARTIST VIEW & ALBUM VIEW for ALL 6 shows (1:1 Spotify Artist layout)
   function renderRowDlBtn(track) {
     if (!track || !track.url) return '';
     const saved = Boolean(window.ArchivOffline && window.ArchivOffline.isDownloaded(track.url));
     return `<button type="button" class="sp-dl-btn sp-row-dl-btn ${saved ? 'saved' : ''}" data-dl-url="${esc(track.url)}" aria-label="${saved ? 'Offline gespeichert' : 'Herunterladen'}" title="${saved ? 'Offline gespeichert (entfernen)' : 'Herunterladen'}">${saved ? ICONS.dlSaved : ICONS.dlDefault}</button>`;
+  }
+
+  function renderRowMoreBtn(idx) {
+    return `<button type="button" class="sp-icon-btn sp-row-more-btn" data-more-idx="${idx}" aria-label="Optionen" style="width:32px;height:32px;">${ICONS.more}</button>`;
   }
 
   function buildBandTracksHTML(tracks, filtered) {
@@ -1173,15 +1467,16 @@
       return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Keine Kapitel für „${esc(seriesSearch)}“ gefunden.</div>`;
     }
     return filtered.map((t, i) => {
+      const idx = tracks.indexOf(t);
       const playing = currentTrack && currentTrack.url === t.url;
-      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${tracks.indexOf(t)}" data-url="${esc(t.url)}" data-title="${esc(t.title)}">
+      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${idx}" data-url="${esc(t.url)}" data-title="${esc(t.title)}" style="grid-template-columns:28px 1fr auto auto auto;">
         <div class="sp-chapter-num num">${t.num || i + 1}</div>
         <div style="min-width:0;">
           <div class="sp-chapter-title">${esc(t.title)}</div>
-          <div class="sp-chapter-sub">${esc(t.artist)}</div>
+          <div class="sp-chapter-sub">${esc(t.artist)}${t.durationStr ? ' • ' + esc(t.durationStr) : ''}</div>
         </div>
-        <div class="sp-chapter-dur num">${esc(t.durationStr || '')}</div>
         ${renderRowDlBtn(t)}
+        ${renderRowMoreBtn(idx)}
       </div>`;
     }).join('');
   }
@@ -1190,16 +1485,18 @@
     if (!filtered.length) {
       return `<div style="padding:24px 16px;text-align:center;color:var(--sp-sub);">Keine Folgen für „${esc(seriesSearch)}“ gefunden.</div>`;
     }
-    return filtered.map((t) => {
+    return filtered.map((t, i) => {
+      const idx = tracks.indexOf(t);
       const playing = currentTrack && currentTrack.url === t.url;
-      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${tracks.indexOf(t)}" data-url="${esc(t.url)}" data-title="${esc(t.title)}" style="grid-template-columns:46px 1fr auto auto;">
-        <img src="${esc(t.cover)}" alt="" style="width:46px;height:46px;border-radius:4px;object-fit:cover;background:#242424;" loading="lazy" />
+      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${idx}" data-url="${esc(t.url)}" data-title="${esc(t.title)}" style="grid-template-columns:24px 48px 1fr auto auto;">
+        <div class="sp-chapter-num num">${idx + 1}</div>
+        <img src="${esc(t.cover)}" alt="" style="width:48px;height:48px;border-radius:4px;object-fit:cover;background:#242424;" loading="lazy" />
         <div style="min-width:0;">
           <div class="sp-chapter-title">${esc(t.title)}</div>
-          <div class="sp-chapter-sub">ALF</div>
+          <div class="sp-chapter-sub num">ALF${t.durationStr ? ' • ' + esc(t.durationStr) : ''}</div>
         </div>
-        <div class="sp-chapter-dur num">${esc(t.durationStr || '')}</div>
         ${renderRowDlBtn(t)}
+        ${renderRowMoreBtn(idx)}
       </div>`;
     }).join('');
   }
@@ -1210,15 +1507,16 @@
     }
     const isDr3i = ddfCat === 'dr3i';
     return filtered.map((ep) => {
+      const idx = list.indexOf(ep);
       const playing = currentTrack && ep.url && currentTrack.url === ep.url;
-      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-ddf-idx="${list.indexOf(ep)}" data-url="${esc(ep.url || '')}" data-title="${esc(ep.title)}" style="grid-template-columns:${isDr3i ? '46px 1fr auto' : '46px 1fr auto auto'};">
-        <div class="sp-ep-cover-wrap"><img data-src="${esc(ep.cover)}" alt="" decoding="async" /></div>
+      return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-ddf-idx="${idx}" data-url="${esc(ep.url || '')}" data-title="${esc(ep.title)}" style="grid-template-columns:${isDr3i ? '24px 48px 1fr auto' : '24px 48px 1fr auto auto'};">
+        <div class="sp-chapter-num num">${idx + 1}</div>
+        <div class="sp-ep-cover-wrap" style="width:48px;height:48px;"><img data-src="${esc(ep.cover)}" alt="" decoding="async" /></div>
         <div style="min-width:0;">
           <div class="sp-chapter-title">${esc(ep.title)}</div>
           <div class="sp-chapter-sub">${isDr3i ? `${ep.tracks?.length || 0} Teile` : esc(ep.durationStr || ep.artist)}</div>
         </div>
-        <div class="sp-chapter-dur num">${isDr3i ? ICONS.chev : esc(ep.durationStr || '')}</div>
-        ${isDr3i ? '' : renderRowDlBtn(ep)}
+        ${isDr3i ? ICONS.chev : `${renderRowDlBtn(ep)}${renderRowMoreBtn(idx)}`}
       </div>`;
     }).join('');
   }
@@ -1234,6 +1532,28 @@
     });
   }
 
+  function bindRowMoreHandlers(container, list, showId) {
+    container.querySelectorAll('.sp-row-more-btn').forEach((btn) => {
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        const track = (list || [])[Number(btn.dataset.moreIdx)];
+        if (!track) return;
+        const metaParts = [];
+        if (track.year) metaParts.push(String(track.year));
+        if (track.publisher) metaParts.push(track.publisher);
+        openActionSheet({
+          cover: track.cover,
+          fallbackCover: getShowFallbackCover(showId),
+          title: track.title,
+          sub: `${track.showName || ''}${track.year ? ' • ' + track.year : ''}${track.durationStr ? ' • ' + track.durationStr : ''}`,
+          description: track.description || '',
+          metaLine: metaParts.join(' • '),
+          track
+        });
+      };
+    });
+  }
+
   function bindSeriesTrackEvents(container, showId, list) {
     if (!container) return;
     if (showId === 'ddf') {
@@ -1245,33 +1565,41 @@
           else playFromList(list, Number(row.dataset.ddfIdx));
         };
       });
-      if (ddfCat !== 'dr3i') bindRowDownloadHandlers(container, list);
+      if (ddfCat !== 'dr3i') {
+        bindRowDownloadHandlers(container, list);
+        bindRowMoreHandlers(container, list, showId);
+      }
       observeDdfCovers(container);
     } else {
       container.querySelectorAll('[data-play-idx]').forEach((row) => {
         row.onclick = () => playFromList(list, Number(row.dataset.playIdx));
       });
       bindRowDownloadHandlers(container, list);
+      bindRowMoreHandlers(container, list, showId);
     }
   }
 
-  function renderHeroHTML(show, statsLine, heroCover) {
+  function renderHeroHTML(show, statsLine, heroCover, showDdfTabs = false) {
     const followKey = `archiv_follow_${show.id}`;
     const isFollowing = localStorage.getItem(followKey) === '1';
     const sameShowPlaying = currentTrack && currentTrack.showId === show.id && isPlaying;
+    const typeLabel = `${SHOW_TYPES[show.id] || 'Serie'} • Archive.org`;
+    const tabsHTML = showDdfTabs ? `
+      <div class="sp-artist-tabs" role="tablist">
+        <button type="button" class="sp-artist-tab ${ddfCat === 'serie' ? 'active' : ''}" data-ddf-cat="serie" role="tab">Die drei ???</button>
+        <button type="button" class="sp-artist-tab ${ddfCat === 'dr3i' ? 'active' : ''}" data-ddf-cat="dr3i" role="tab">DiE DR3i</button>
+      </div>
+    ` : '';
     return `
       <header class="sp-artist-hero">
         <div class="sp-artist-hero-bg" style="background-image:url('${esc(heroCover)}')"></div>
-        <div class="sp-hero-top">
-          <button type="button" class="sp-circle-back" id="sp-series-back" aria-label="Zurück">${ICONS.back}</button>
-          <span style="font-size:0.78rem;color:rgba(255,255,255,0.88);font-weight:600;">${esc(show.badge || '')}</span>
+        <div class="sp-artist-hero-top">
+          <button type="button" class="sp-hero-circle-btn" id="sp-series-back" aria-label="Zurück">${ICONS.back}</button>
+          <button type="button" class="sp-hero-circle-btn" id="sp-series-more" aria-label="Optionen">${ICONS.more}</button>
         </div>
-        <div class="sp-artist-hero-body">
-          <img class="sp-artist-hero-cover" src="${esc(heroCover)}" alt="${esc(show.title)}" ${imgFallbackAttr(show.cover)} />
-          <div style="min-width:0;">
-            <div class="sp-verified">${ICONS.verified}<span>${esc(SHOW_TYPES[show.id] || 'Serie')}</span></div>
-            <h1 class="sp-artist-title">${esc(show.title)}</h1>
-          </div>
+        <div class="sp-artist-hero-bottom">
+          <h1 class="sp-artist-hero-name">${esc(show.title)}</h1>
+          <div class="sp-verified-below">${ICONS.verified}<span>${esc(typeLabel)}</span></div>
         </div>
       </header>
       <div class="sp-artist-strip">
@@ -1281,10 +1609,12 @@
             <button type="button" id="sp-series-follow" class="sp-follow-pill ${isFollowing ? 'active' : ''}">${isFollowing ? 'Gefolgt' : 'Folgen'}</button>
           </div>
           <div class="sp-action-right">
-            ${show.status !== 'coming_soon' ? `<button type="button" id="sp-series-fab" class="sp-play-fab" aria-label="Abspielen">${sameShowPlaying ? ICONS.pauseLg : ICONS.playLg}</button>` : ''}
+            <button type="button" id="sp-series-shuffle" class="sp-shuffle-btn ${shuffleEnabled ? 'active' : ''}" aria-label="Zufallswiedergabe" title="Zufallswiedergabe">${ICONS.shuffle}</button>
+            ${show.status !== 'coming_soon' ? `<button type="button" id="sp-series-fab" class="sp-play-fab" aria-label="Abspielen">${sameShowPlaying ? (isBuffering ? ICONS.btnSpinnerDark : ICONS.pauseLg) : ICONS.playLg}</button>` : ''}
           </div>
         </div>
       </div>
+      ${tabsHTML}
     `;
   }
 
@@ -1316,8 +1646,15 @@
         ? (book.category === 'adventskalender' ? 'Adventskalender' : 'Folge')
         : `Band ${book.id}`;
       const metaLabel = isTkkg
-        ? `Hörspiel • ${tracks.length === 1 ? '1 Datei' : `${tracks.length} Kapitel`}${book.duration ? ` • ${formatTime(book.duration)}` : ''}`
-        : `Hörbuch • ${tracks.length} Kapitel`;
+        ? `Hörspiel${book.year ? ` • ${book.year}` : ''} • ${tracks.length === 1 ? '1 Datei' : `${tracks.length} Kapitel`}${book.duration ? ` • ${formatTime(book.duration)}` : ''}`
+        : `Hörbuch${book.year ? ` • ${book.year}` : ''} • ${tracks.length} Kapitel`;
+      const descHTML = book.description ? `
+        <div class="sp-desc-card">
+          <div id="sp-album-desc" class="sp-desc-text">${esc(book.description)}</div>
+          <button type="button" id="sp-album-desc-toggle" class="sp-desc-toggle">Mehr anzeigen</button>
+          ${book.publisher ? `<div style="margin-top:6px;font-size:0.76rem;color:var(--sp-dim);">${esc(book.publisher)}</div>` : ''}
+        </div>
+      ` : '';
 
       root.innerHTML = `
         <div style="--hero-tint:${tint}">
@@ -1336,16 +1673,18 @@
             </a>
             <div class="sp-album-meta num">${esc(metaLabel)}</div>
             <div class="sp-action-row">
-              <div class="sp-action-left">
+              <div class="sp-action-left sp-album-actions-row">
                 <button type="button" id="sp-band-dl-btn" class="sp-dl-btn ${allDl ? 'saved' : ''}" aria-label="${allDl ? 'Offline gespeichert' : 'Band herunterladen'}" title="${allDl ? 'Offline gespeichert (entfernen)' : 'Band herunterladen'}">
                   ${allDl ? ICONS.dlSaved : ICONS.dlDefault}
                 </button>
+                ${tracks.length ? `<button type="button" id="sp-band-export-btn" class="sp-export-pill" title="Als ZIP exportieren">${ICONS.exportFile}<span>ZIP</span></button>` : ''}
               </div>
               <div class="sp-action-right">
-                <button type="button" id="sp-series-fab" class="sp-play-fab" aria-label="Abspielen">${isPlayingBook ? ICONS.pauseLg : ICONS.playLg}</button>
+                <button type="button" id="sp-series-fab" class="sp-play-fab" aria-label="Abspielen">${isPlayingBook ? (isBuffering ? ICONS.btnSpinnerDark : ICONS.pauseLg) : ICONS.playLg}</button>
               </div>
             </div>
           </header>
+          ${descHTML}
           <div class="sp-series-search-wrap">
             <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Kapitel suchen…" value="${esc(seriesSearch)}" />
           </div>
@@ -1354,6 +1693,15 @@
       `;
 
       $('#sp-album-back').onclick = () => { seriesSearch = ''; location.hash = `#show/${showId}`; };
+      $('#sp-album-desc-toggle')?.addEventListener('click', (e) => {
+        const dEl = $('#sp-album-desc');
+        if (!dEl) return;
+        const expanded = dEl.classList.toggle('expanded');
+        e.currentTarget.textContent = expanded ? 'Weniger anzeigen' : 'Mehr anzeigen';
+      });
+      $('#sp-band-export-btn')?.addEventListener('click', () => {
+        runExport(tracks.length === 1 ? 'mp3' : 'zip', tracks.length === 1 ? tracks[0] : book);
+      });
       $('#sp-series-fab').onclick = () => {
         if (currentTrack && currentTrack.showId === showId && currentTrack.bandId === book.id) togglePlay();
         else if (tracks.length) playFromList(tracks, 0);
@@ -1439,20 +1787,21 @@
       trackListForBinding = tracks;
       const totalSec = tracks.reduce((s, t) => s + (t.duration || 0), 0);
       statsLine = `${tracks.length} Hörbücher • ${Math.floor(totalSec / 3600)} Std. ${Math.round((totalSec % 3600) / 60)} Min.`;
-      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, 0); };
+      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, shuffleEnabled ? Math.floor(Math.random() * tracks.length) : 0); };
       bodyHTML = `
-        <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Teile</h2></section>
+        <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Popular</h2></section>
         <div id="sp-series-tracks" style="padding:0 8px;">
           ${tracks.map((t, i) => {
             const playing = currentTrack && currentTrack.url === t.url;
-            return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${i}" data-url="${esc(t.url)}" data-title="${esc(t.title)}">
+            return `<div class="sp-chapter-row ${playing ? 'playing' : ''}" data-play-idx="${i}" data-url="${esc(t.url)}" data-title="${esc(t.title)}" style="grid-template-columns:24px 48px 1fr auto auto;">
               <div class="sp-chapter-num num">${i + 1}</div>
+              <img src="${esc(t.cover)}" alt="" style="width:48px;height:48px;border-radius:4px;object-fit:cover;background:#242424;" loading="lazy" ${imgFallbackAttr(show.cover)} />
               <div style="min-width:0;">
                 <div class="sp-chapter-title">${esc(t.title)}</div>
-                <div class="sp-chapter-sub">${esc(t.artist || 'Marc-Uwe Kling')} • Hörbuch</div>
+                <div class="sp-chapter-sub num">${t.year ? t.year + ' • ' : ''}${esc(t.durationStr || '')}</div>
               </div>
-              <div class="sp-chapter-dur num">${esc(t.durationStr || '')}</div>
               ${renderRowDlBtn(t)}
+              ${renderRowMoreBtn(i)}
             </div>`;
           }).join('')}
         </div>
@@ -1463,7 +1812,7 @@
       const q = seriesSearch.trim().toLowerCase();
       const filtered = q ? tracks.filter((t) => t.title.toLowerCase().includes(q)) : tracks;
       statsLine = `${tracks.length} Folgen • Archive.org`;
-      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, 0); };
+      defaultPlayAction = () => { if (tracks.length) playFromList(tracks, shuffleEnabled ? Math.floor(Math.random() * tracks.length) : 0); };
       bodyHTML = `
         <div class="sp-series-search-wrap">
           <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Folge suchen…" value="${esc(seriesSearch)}" />
@@ -1475,17 +1824,14 @@
       trackListForBinding = list;
       const q = seriesSearch.trim().toLowerCase();
       const filtered = q ? list.filter((ep) => ep.title.toLowerCase().includes(q)) : list;
-      statsLine = ddfCat === 'dr3i' ? `Die dr3i • ${list.length} Folgen` : `${list.length} Folgen • Archive.org`;
+      statsLine = ddfCat === 'dr3i' ? `DiE DR3i • ${list.length} Folgen` : `${list.length} Folgen • Archive.org`;
       defaultPlayAction = () => {
         if (!list.length) return;
-        if (ddfCat === 'dr3i' && list[0].tracks?.length) playFromList(list[0].tracks, 0);
-        else playFromList(list, 0);
+        const pick = shuffleEnabled ? Math.floor(Math.random() * list.length) : 0;
+        if (ddfCat === 'dr3i' && list[pick].tracks?.length) playFromList(list[pick].tracks, 0);
+        else playFromList(list, pick);
       };
       bodyHTML = `
-        <div style="padding:4px 16px 6px;" class="sp-chip-row">
-          <button type="button" class="sp-chip ${ddfCat === 'serie' ? 'active' : ''}" data-ddf-cat="serie">Hauptserie</button>
-          <button type="button" class="sp-chip ${ddfCat === 'dr3i' ? 'active' : ''}" data-ddf-cat="dr3i">Die dr3i (${(showData.dr3i || []).length})</button>
-        </div>
         <div class="sp-series-search-wrap">
           <input type="search" id="sp-series-search" class="sp-series-search" placeholder="Folge oder Nummer suchen…" value="${esc(seriesSearch)}" />
         </div>
@@ -1496,8 +1842,9 @@
       const totalCh = books.reduce((s, b) => s + (b.chapters?.length || b.chapterCount || 0), 0);
       statsLine = `${books.length} Folgen & Specials • ${totalCh} Kapitel`;
       defaultPlayAction = () => {
-        const firstPlayable = books.find((b) => b.chapters && b.chapters.length);
-        if (firstPlayable) playFromList(firstPlayable.chapters, 0);
+        const playable = books.filter((b) => b.chapters && b.chapters.length);
+        const pick = playable[shuffleEnabled ? Math.floor(Math.random() * playable.length) : 0];
+        if (pick) playFromList(pick.chapters, 0);
       };
       bodyHTML = `
         <section class="sp-section" style="padding-top:8px;"><h2 class="sp-section-title">Folgen &amp; Adventskalender</h2></section>
@@ -1518,7 +1865,7 @@
                 <div class="sp-album-row-title">${esc(b.shortTitle || b.title)}</div>
                 <div class="sp-album-row-sub num">
                   ${allDl ? `<span class="sp-dl-badge">${ICONS.dlSaved}</span>` : ''}
-                  <span>${esc(catLabel)} • ${esc(detailLabel)}</span>
+                  <span>${b.year ? b.year + ' • ' : ''}${esc(catLabel)} • ${esc(detailLabel)}</span>
                 </div>
               </div>
               <span style="color:var(--sp-sub);">${ICONS.chev}</span>
@@ -1528,9 +1875,24 @@
       `;
     }
 
-    root.innerHTML = `<div style="--hero-tint:${tint}">${renderHeroHTML(show, statsLine, show.cover)}${bodyHTML}</div>`;
+    root.innerHTML = `<div style="--hero-tint:${tint}">${renderHeroHTML(show, statsLine, show.cover, showId === 'ddf')}${bodyHTML}</div>`;
 
     $('#sp-series-back')?.addEventListener('click', () => { seriesSearch = ''; location.hash = '#home'; });
+    $('#sp-series-more')?.addEventListener('click', () => {
+      openActionSheet({
+        cover: show.cover,
+        fallbackCover: show.cover,
+        title: show.title,
+        sub: statsLine,
+        description: SHOW_SUBTITLES[showId] || '',
+        metaLine: show.badge || ''
+      });
+    });
+    $('#sp-series-shuffle')?.addEventListener('click', (e) => {
+      shuffleEnabled = !shuffleEnabled;
+      e.currentTarget.classList.toggle('active', shuffleEnabled);
+      showToast(shuffleEnabled ? 'Zufallswiedergabe an' : 'Zufallswiedergabe aus', 1500);
+    });
     $('#sp-series-follow')?.addEventListener('click', () => {
       const k = `archiv_follow_${show.id}`;
       localStorage.setItem(k, localStorage.getItem(k) === '1' ? '0' : '1');
@@ -1835,12 +2197,14 @@
       location.hash = currentTrack.bandId ? `#show/${currentTrack.showId}/${currentTrack.bandId}` : `#show/${currentTrack.showId}`;
     }
   };
-  $('#sp-loading-cancel').onclick = () => {
-    shouldBePlaying = false;
-    clearRetryTimer();
-    activeAudio.pause();
-    hideLoading();
-  };
+  $('#sp-offline-jump-dl')?.addEventListener('click', () => {
+    libFilter = 'downloads';
+    document.querySelectorAll('[data-lib-filter]').forEach((x) => x.classList.toggle('active', x.dataset.libFilter === libFilter));
+    switchTab('library');
+  });
+
+  window.addEventListener('offline', () => { syncOfflineUI(); renderLibrary(); });
+  window.addEventListener('online', () => { syncOfflineUI(); renderHome(); renderLibrary(); });
 
   // Global keyboard shortcuts (laptop / desktop)
   window.addEventListener('keydown', (e) => {
@@ -1881,9 +2245,11 @@
 
   window.addEventListener('archiv_offline_updated', () => {
     renderLibrary();
+    syncOfflineUI();
     syncPlayerUI();
     syncRowDownloadButtons();
   });
 
+  syncOfflineUI();
   loadAllData();
 })();

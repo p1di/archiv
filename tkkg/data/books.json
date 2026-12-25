@@ -6,7 +6,7 @@
     "shortTitle": "017: Die Doppelgängerin",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/1.jpg",
     "chapterCount": 1,
     "duration": 2599.46,
     "chapters": [
@@ -18,7 +18,11 @@
         "durationStr": "43:19",
         "size": 42073250
       }
-    ]
+    ],
+    "description": "Inge ist 16 Jahre alt und das Kind armer Eltern. Durch Zufall gerät sie an einen riesigen Schatz: Zwei seltene Briefmarken, die 400 000 DM wert sind - gestohlen und versteckt von zwei Dieben! Inge vertraut sich TKKG an. Doch bevor die vier etwas unternehmen können, versucht einer der Diebe Inge zu entführen. Aber er verwechselt sie mit einer Klassenkameradin: Bärbel ist Inges Doppelgängerin, ihre Eltern sind Millionäre. Eine gefährliche Aufgabe für TKKG, das Mädchen zu befreien und Inge zu helfen…",
+    "releaseDate": "1981-01-01",
+    "year": 1981,
+    "publisher": "℗ 1981 Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 2,
@@ -27,7 +31,7 @@
     "shortTitle": "159: Böses Spiel im Sommercamp",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/2.jpg",
     "chapterCount": 1,
     "duration": 2908.76,
     "chapters": [
@@ -39,7 +43,11 @@
         "durationStr": "48:28",
         "size": 47090961
       }
-    ]
+    ],
+    "description": "Tolle Action für Tim, Karl, Klößchen und Gaby: Im Ferien-Abenteuer-Camp warten Free-Climbing,...",
+    "releaseDate": "2008-06-13",
+    "year": 2008,
+    "publisher": "℗ 2008 Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 3,
@@ -48,7 +56,7 @@
     "shortTitle": "226: Der Täter ist unter uns",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/3.jpg",
     "chapterCount": 1,
     "duration": 4210.73,
     "chapters": [
@@ -60,7 +68,11 @@
         "durationStr": "1:10:10",
         "size": 68103311
       }
-    ]
+    ],
+    "description": "Auf dem Weg zu einer großen Familienfeier, zu der Klößchen seine Freunde Tim, Karl und Gaby mitbringen darf, bleibt der Sauerlich-Jaguar in...",
+    "releaseDate": "2023-02-10",
+    "year": 2023,
+    "publisher": "℗ 2023 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 4,
@@ -69,7 +81,7 @@
     "shortTitle": "237: K.I. Kriminelle Illusion",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/4.jpg",
     "chapterCount": 40,
     "duration": 3652.94,
     "chapters": [
@@ -393,7 +405,11 @@
         "durationStr": "1:18",
         "size": 3370365
       }
-    ]
+    ],
+    "description": "Lasse Hendrichs Referat über Influencer war gut, fast schon zu gut. Denn die Schülerin Lisa Fuchs erkennt die Handschrift einer künstlichen Intelligenz ...",
+    "releaseDate": "2025-06-06",
+    "year": 2025,
+    "publisher": "℗ 2025 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 5,
@@ -402,7 +418,7 @@
     "shortTitle": "238: Nur Tote schlafen länger",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/5.jpg",
     "chapterCount": 45,
     "duration": 4052.89,
     "chapters": [
@@ -766,7 +782,11 @@
         "durationStr": "1:39",
         "size": 4199924
       }
-    ]
+    ],
+    "description": "„Bitte hilf mir!\", flüstert eine Frau Tim in der U-Bahn zu, bevor sie von einem Mann in weißem Kittel aus der Bahn geführt wird. Nur einen Augenblick später ruft ein Fahrgast, dass sein Portemonnaie gestohlen wurde.",
+    "releaseDate": "2025-08-29",
+    "year": 2025,
+    "publisher": "℗ 2025 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 6,
@@ -775,7 +795,7 @@
     "shortTitle": "239: Vollgas ins Verderben",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/6.jpg",
     "chapterCount": 44,
     "duration": 3915.49,
     "chapters": [
@@ -1131,7 +1151,11 @@
         "durationStr": "1:23",
         "size": 3582214
       }
-    ]
+    ],
+    "description": "Endlich hatte Tim seinen Freund Klößchen dazu überredet, mit ihm joggen zu gehen, als sie auf der abendlichen Zubringerstraße ein plötzlich heranschiessender Sportwagen beinahe erfasst, bevor er von der Straße abkommt und sich krachend um einen Baum wickelt.",
+    "releaseDate": "2026-01-30",
+    "year": 2026,
+    "publisher": "℗ 2026 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 7,
@@ -1140,7 +1164,7 @@
     "shortTitle": "240: Das verschollene Zepter von Gizeh",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/7.jpg",
     "chapterCount": 73,
     "duration": 6609.18,
     "chapters": [
@@ -1728,7 +1752,11 @@
         "durationStr": "1:25",
         "size": 3665160
       }
-    ]
+    ],
+    "description": "Die rote Sonne verschwindet hinter der Cheopspyramide und zieht die Schatten der Kamele im Wüstensand grotesk in die Länge, die große Gizeh-Show kann beginnen: Auftritt der geheimnisvollen Königin Kleopatra!",
+    "releaseDate": "2026-03-13",
+    "year": 2026,
+    "publisher": "℗ 2026 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 8,
@@ -1737,7 +1765,7 @@
     "shortTitle": "241: Das Rätsel der Gruselvilla",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/8.jpg",
     "chapterCount": 44,
     "duration": 3923.54,
     "chapters": [
@@ -2093,7 +2121,11 @@
         "durationStr": "1:12",
         "size": 3164327
       }
-    ]
+    ],
+    "description": "Das Wochenende steht vor der Tür und testhalber schlägt Klößchen sein neues Zelt im Sauerlich-Garten auf. Seine Freunde Tim, Karl und Gaby sind natürlich mit von der Partie. Im völlig verwilderten Nachbargarten kämpft ein Gärtner unterdessen tapfer gegen den Wildwuchs.",
+    "releaseDate": "2026-05-08",
+    "year": 2026,
+    "publisher": "℗ 2026 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 9,
@@ -2102,7 +2134,7 @@
     "shortTitle": "242: Verbrechen live im Radio",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/9.jpg",
     "chapterCount": 46,
     "duration": 4080.4,
     "chapters": [
@@ -2474,7 +2506,11 @@
         "durationStr": "1:05",
         "size": 2819731
       }
-    ]
+    ],
+    "description": "Leise säuselt Klößchens Schnarchen, während Tim im Adlernest die 23-Uhr-Nachrichten aus dem Kofferradio seines verstorbenen Vaters verfolgt. Plötzlich verstummt der Nachrichtensprecher Roland Blum, Schritte sind zu hören. Blum räuspert sich und fährt fort.",
+    "releaseDate": "2026-07-10",
+    "year": 2026,
+    "publisher": "℗ 2026 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 10,
@@ -2483,7 +2519,7 @@
     "shortTitle": "243: Die Fährte des Hehlers",
     "category": "folge",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/10.jpg",
     "chapterCount": 44,
     "duration": 3954.54,
     "chapters": [
@@ -2839,7 +2875,11 @@
         "durationStr": "0:47",
         "size": 4801261
       }
-    ]
+    ],
+    "description": "Durch einen Fahrradunfall kommen Klößchen und seine Freunde Tim, Karl und Gaby auf die Spur eines raffinierten Einbrechers, der bei Frau Weisbrod einen für sie wichtigen Armreif gestohlen hat.",
+    "releaseDate": "2026-09-11",
+    "year": 2026,
+    "publisher": "℗ 2026 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 11,
@@ -2848,7 +2888,7 @@
     "shortTitle": "Die Jagd nach dem Luxusadventskalender",
     "category": "adventskalender",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/11.jpg",
     "chapterCount": 90,
     "duration": 8943.44,
     "chapters": [
@@ -3572,7 +3612,11 @@
         "durationStr": "1:32",
         "size": 4062226
       }
-    ]
+    ],
+    "description": "Im Auftrag des Schweizer Millionärs Fred Süsli und mit freundlicher Unterstützung der Firma Sauerlich erschafft die exzentrische Künstlerin Saga Söderström den teuersten Adventskalender aller Zeiten: ein Lebkuchenhaus, hinter dessen Türchen Schätze im Gesamtwert von 25 Millionen Euro stecken.",
+    "releaseDate": "2026-11-13",
+    "year": 2026,
+    "publisher": "℗ 2026 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   },
   {
     "id": 12,
@@ -3581,7 +3625,7 @@
     "shortTitle": "Die Weihnachtsgeiseln",
     "category": "adventskalender",
     "narrator": "TKKG",
-    "cover": "cover.jpg",
+    "cover": "covers/12.jpg",
     "chapterCount": 1,
     "duration": 12082.53,
     "chapters": [
@@ -3593,6 +3637,10 @@
         "durationStr": "3:21:22",
         "size": 195568388
       }
-    ]
+    ],
+    "description": "Oben auf dem Kaufhaus Paradies blinkt ein riesiger Weihnachtsstern – unten auf der Straße vor dem Kaufhaus blinkt ein Meer von Blaulichtern.",
+    "releaseDate": "2025-11-07",
+    "year": 2025,
+    "publisher": "℗ 2025 EUROPA - a division of Sony Music Entertainment Germany GmbH"
   }
 ]

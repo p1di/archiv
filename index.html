@@ -16,6 +16,22 @@
 </head>
 <body>
   <div class="sp-shell">
+    <div id="sp-offline-banner" class="sp-offline-banner" role="status" aria-live="polite">
+      <div class="sp-offline-banner-left">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="1" y1="1" x2="23" y2="23"></line>
+          <path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"></path>
+          <path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"></path>
+          <path d="M10.71 5.05A16 16 0 0 1 22.58 9"></path>
+          <path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"></path>
+          <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+          <line x1="12" y1="20" x2="12.01" y2="20"></line>
+        </svg>
+        <span>Du scheinst offline zu sein</span>
+      </div>
+      <button id="sp-offline-jump-dl" type="button" class="sp-offline-banner-btn">Downloads</button>
+    </div>
+
     <!-- HOME VIEW (Screenshot 1) -->
     <section id="view-home" class="sp-view active">
       <header class="sp-topbar">
@@ -27,6 +43,11 @@
           <button type="button" class="sp-chip" data-home-filter="downloads">Downloads</button>
         </div>
       </header>
+
+      <div id="sp-offline-home-section" class="sp-section hidden">
+        <h2 class="sp-section-title">Offline verfügbar</h2>
+        <div id="sp-offline-home-list" class="sp-lib-list" style="padding:0;"></div>
+      </div>
 
       <div id="sp-quick-grid" class="sp-quick-grid"></div>
 
@@ -362,16 +383,25 @@
     </div>
   </div>
 
-  <!-- LOADING OVERLAY -->
-  <div id="sp-loading" class="sp-loading-overlay" role="status" aria-live="polite">
-    <div class="sp-loading-card">
-      <div class="sp-spinner"></div>
-      <div id="sp-loading-title" style="font-weight:600;font-size:0.95rem;"></div>
-      <div id="sp-loading-msg" style="font-size:0.82rem;color:var(--sp-sub);"></div>
-      <button id="sp-loading-cancel" type="button" style="margin-top:4px;padding:7px 16px;border-radius:9999px;border:1px solid #555;font-size:0.82rem;font-weight:600;">Abbrechen</button>
+  <!-- ACTION / EXPORT / DESCRIPTION BOTTOM SHEET -->
+  <div id="sp-action-modal" class="sp-modal" role="dialog" aria-modal="true">
+    <div class="sp-modal-card">
+      <div class="sp-action-sheet-head">
+        <img id="sp-action-cover" src="assets/icons/icon-192.png" alt="" />
+        <div style="min-width:0;flex:1;">
+          <div id="sp-action-title" class="sp-action-sheet-title"></div>
+          <div id="sp-action-sub" class="sp-action-sheet-sub"></div>
+        </div>
+        <button type="button" class="sp-icon-btn" data-close-modal="sp-action-modal" aria-label="Schließen">✕</button>
+      </div>
+      <div id="sp-action-body"></div>
     </div>
   </div>
 
+  <!-- EXPORT PROGRESS TOAST -->
+  <div id="sp-toast" class="sp-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/exporter.js"></script>
   <script src="assets/js/offline.js"></script>
   <script src="assets/js/spotify-home.js"></script>
 </body>
